@@ -1,70 +1,78 @@
 Daily Brief — RSS Fetcher
 
-Cutoff: 2026-11-18 15:43 UTC  (MAX_AGE_HOURS=240)
+Cutoff: 2026-11-18 20:25 UTC  (MAX_AGE_HOURS=240)
   [     legal] fetching https://www.livelaw.in/rss/top-stories
     HTTP 404 — skipping  https://www.livelaw.in/rss/top-stories
   [     legal] fetching https://www.barandbench.com/feed
-    OK  (58,309 bytes)
-    + [legal] Sonia Gandhi's name was included in voters' list before she became Indian citize
-    + [legal] How did IndianOil-Adani Gas access affidavit not part of court record? Delhi Hig
-    + [legal] Karnataka High Court introduces RFID-based case file tracking system
-    + [legal] Justice constrained to legal formality: Pushing citizens back to the law of Karm
-    + [legal] Karnataka High Court directs courts to accept digital copies of HC orders withou
-    + [legal] Bombay High Court recognises Mumbai traders’ rights over ‘Le Shark’ trademark, r
-    + [legal] RGNUL adopts 8rney’s Agentic Legal Workspace
-    + [legal] Judges do not deserve praise for merely doing their duty: Jharkhand High Court C
-    → 9 items: 8 accepted, 0 too old, 0 no-date
-  [     legal] SKIP (section full) https://www.scconline.com/blog/feed/
+    OK  (17,111 bytes)
+    + [legal] No relief for Tata Trusts as Bombay High Court refuses to halt Tata Sons' Novemb
+    → 1 items: 1 accepted, 0 too old, 0 no-date
+  [     legal] fetching https://www.scconline.com/blog/feed/
+    OK  (259,489 bytes)
+    + [legal] Justice Satish Chandra Sharma Retires from Supreme Court: A judicial record of b
+    + [legal] HNLU Commemorates Constitution Day with a Summit on Implementation of New Crimin
+    + [legal] Shardul Amarchand Mangaldas & Co advises Diamond Plaza Mall Private Limited and 
+    + [legal] Data-Driven Governance: Experts discuss use of tech in governance, need for resp
+    + [legal] Cyril Amarchand Mangaldas advises the Placement Agents on the INR 2500 Crore QIP
+    + [legal] ICA Symposium on India–Singapore: CJI calls for greater cooperation in instituti
+    + [legal] President appoints Justice Sujit Narayan Prasad as Acting Chief Justice of Jhark
+    → 10 items: 7 accepted, 0 too old, 0 no-date
   [     legal] SKIP (section full) https://feeds.feedburner.com/ndtvnews-law
   [     legal] SKIP (section full) https://theprint.in/category/judiciary/feed/
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=Supreme+Court+India+OR+High+Court+India&hl=en&gl=US&ceid=US:en
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=India+law+legal+court+judgment&hl=en&gl=US&ceid=US:en
   [  business] fetching https://news.google.com/rss/search?q=India+business+economy+market&hl=en&gl=US&ceid=US:en
-    OK  (207,825 bytes)
-    + [business] Modi urges Indian Inc to shed domestic-market comfort, step up manufacturing and
-    + [business] India's Job Market: More Businesses, Fewer Hired Jobs? What NSO's Survey Says
+    OK  (40,689 bytes)
+    + [business] FTA impact: India’s preferential access to global markets likely to reach $85 tr
+    ↳ dual-tag [reliance] FTA impact: India’s preferential access to global markets likely to re
     + [business] India's micro business credit market expands to Rs 29.6 lakh crore: Report
-    → 100 items: 3 accepted, 97 too old, 0 no-date
+    + [business] When Governance Fails.
+    + [business] FII inflows in Indian markets reach Rs 1,29,579 crore in November
+    → 32 items: 4 accepted, 28 too old, 0 no-date
   [  business] fetching https://news.google.com/rss/search?q=India+economy+finance+corporate+BSE+NSE&hl=en&gl=US&ceid=US:en
-    OK  (39,091 bytes)
+    OK  (69,872 bytes)
     + [business] IRFC fined ₹10.38 lakh by BSE and NSE for board composition norms
-    + [business] Top Losers Today - NSE Top Losers Stocks Live, BSE Top Losers Shares Today
-    + [business] GIC Re fined ₹11.92 lakh each by BSE and NSE for governance lapses
     + [business] NSE Shares Rally 35% in a Month; RBI Clears Corporate Bond Index Futures
-    + [business] NSE share price rallies 9% in two days; market capitalisation nears ₹6 trn
-    → 27 items: 5 accepted, 6 too old, 0 no-date
-  [  business] SKIP (section full) https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms
+    → 42 items: 2 accepted, 40 too old, 0 no-date
+  [  business] fetching https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms
+    OK  (40,297 bytes)
+    + [business] Dalal Street Week Ahead: Nifty faces crucial 26,000–26,300 hurdle; eyes further 
+    + [business] Jaiprakash Power Ventures, CarTrade Tech among 11 smallcap stocks that plunged t
+    → 50 items: 2 accepted, 0 too old, 0 no-date
   [  business] SKIP (section full) https://economictimes.indiatimes.com/industry/rssfeeds/13352306.cms
   [  business] SKIP (section full) https://www.thehindubusinessline.com/feeder/default.rss
   [  business] SKIP (section full) https://www.business-standard.com/rss/home_page_top_stories.rss
   [  business] SKIP (section full) https://www.livemint.com/rss/companies
   [  business] SKIP (section full) https://www.indiatoday.in/rss/1206514
   [  reliance] fetching https://news.google.com/rss/search?q=Reliance+Industries+OR+Jio+OR+Mukesh+Ambani&hl=en&gl=US&ceid=US:en
-    OK  (105,614 bytes)
+    OK  (141,614 bytes)
+    + [reliance] Media Release
     + [reliance] Shein’s Slow India Start Lays Bare Limits of Billionaire Ambani’s Retail Might
     + [reliance] #TIME100Next comes to India for the first time, and #Reliance is proud to partne
-    + [reliance] Anant Ambani performs Govardhan Parikrama in Vrindavan, credits grandparents' bl
+    + [reliance] Anant Ambani completes 21-km Govardhan pilgrimage, Reliance announces Rs 18 cror
     + [reliance] Mukesh Ambani's Boeing 737 MAX 9 BBJ VT-AKV makes one-minute, 23-nautical-mile M
-    + [reliance] Asia's Premier News Agency - India News, Business & Political, National & Intern
-    + [reliance] Reports of Shah Rukh Khan suing over Anant Ambani video are false
-    + [reliance] Mukesh Ambani's Bombardier Global 7500 VT-ASR flies 25 nm from Navi Mumbai to Mu
-    + [reliance] Mukesh Ambani plans $1.6bn biogas investment
-    → 66 items: 8 accepted, 46 too old, 0 no-date
-  [  reliance] SKIP (section full) https://economictimes.indiatimes.com/topic/reliance-industries/rssfeeds/52857114.cms
-  [  reliance] SKIP (section full) https://retail.economictimes.indiatimes.com/rss/topstories
+    + [reliance] Anant Ambani performs Govardhan Parikrama in Vrindavan, credits grandparents' bl
+    → 100 items: 6 accepted, 94 too old, 0 no-date
+  [  reliance] fetching https://economictimes.indiatimes.com/topic/reliance-industries/rssfeeds/52857114.cms
+    OK  (1,347 bytes)
+    → 1 items: 0 accepted, 1 too old, 0 no-date
+  [  reliance] fetching https://retail.economictimes.indiatimes.com/rss/topstories
+    OK  (10,875 bytes)
+    + [reliance] Weekly expansion recap: Retail and consumer companies expand across stores, dist
+    → 10 items: 1 accepted, 0 too old, 0 no-date
   [    retail] fetching https://news.google.com/rss/search?q=India+retail+FMCG+ecommerce+consumer&hl=en&gl=US&ceid=US:en
-    OK  (61,399 bytes)
+    OK  (62,389 bytes)
     + [retail] Urban India Records 13.1% FMCG Growth as Traditional Trade Holds 80% Market Shar
     → 34 items: 1 accepted, 33 too old, 0 no-date
   [    retail] fetching https://retail.economictimes.indiatimes.com/rss/topstories
     OK  (10,875 bytes)
     + [retail] TechnoSport on track to achieve Rs 1,000 crore revenue target in FY27; plans 130
-    + [retail] Weekly expansion recap: Retail and consumer companies expand across stores, dist
     + [retail] Swiggy's Instamart to cut 340 jobs as AI adoption reshapes operations
     + [retail] Sisley re-enters India with GSSBB, eyes India as its top 10 market in 10 years
     + [retail] Bisleri in fresh trouble: After Goa, FSSAI finds bacteria in West Bengal water s
     + [retail] Global brands shift hundreds of millions in orders from Bangladesh to India amid
     + [retail] Puneet Das resigns as chief marketing officer of Britannia Industries
+    + [retail] Tata Sons Leadership Battle: The rules, the rift and what happens next
     → 10 items: 7 accepted, 0 too old, 0 no-date
   [    retail] SKIP (section full) https://www.thehindubusinessline.com/feeder/default.rss
   [    retail] SKIP (section full) https://www.livemint.com/rss/industry
@@ -86,7 +94,7 @@ Cutoff: 2026-11-18 15:43 UTC  (MAX_AGE_HOURS=240)
   [      tech] SKIP (section full) https://techcrunch.com/feed/
   [      tech] SKIP (section full) https://www.ndtv.com/feed/tech-gadgets
   [     world] fetching https://feeds.voanews.com/rss/english/news
-    OK  (49,204 bytes)
+    OK  (49,205 bytes)
   WARN parse: not well-formed (invalid token): line 6, column 154
   [     world] fetching https://feeds.npr.org/1004/rss.xml
     OK  (14,320 bytes)
@@ -106,16 +114,16 @@ Cutoff: 2026-11-18 15:43 UTC  (MAX_AGE_HOURS=240)
   [     world] SKIP (section full) https://feeds.reuters.com/reuters/topNews
   [     world] SKIP (section full) https://www.theguardian.com/world/rss
   [    sports] fetching https://news.google.com/rss/search?q=cricket+India+IPL+Test+match&hl=en&gl=US&ceid=US:en
-    OK  (77,540 bytes)
+    OK  (79,338 bytes)
     + [sports] IPL has fast-tracked New Zealand cricket’s rise: Ross Taylor
     + [sports] India vs New Zealand 2nd Test 2026: Match preview, head-to-head record, telecast
-    + [sports] IND Vs NZ 2nd Test Day 2: Akash Deep's Five-For, India's Batting Struggles Leave
-    + [sports] ‘Heavy White-Ball Diet’: Jacob Duffy Explains Loss Of Rhythm In Wellington Test 
     + [sports] Mushfiqur Rahim To Retire! Bangladesh Legend To Bid Goodbye To Test Cricket In F
+    + [sports] ‘Heavy White-Ball Diet’: Jacob Duffy Explains Loss Of Rhythm In Wellington Test 
+    + [sports] IND Vs NZ 2nd Test Day 2: Akash Deep's Five-For, India's Batting Struggles Leave
     + [sports] Dinesh Karthik Blames India’s Poor Catching As Follow-On Threat Looms In Christc
     + [sports] Former Indian Captain Questions Mohammed Siraj Omission From XI During Test Seri
     + [sports] IND Vs NZ 2nd Test: Akash Deep's Five-For, Dhruv Jurel's Resistance Shape Day 2 
-    → 51 items: 8 accepted, 29 too old, 0 no-date
+    → 52 items: 8 accepted, 29 too old, 0 no-date
   [    sports] SKIP (section full) https://www.espncricinfo.com/rss/content/story/feeds/0.xml
   [    sports] SKIP (section full) https://www.cricbuzz.com/rss-feeds/cricket-news
   [    sports] SKIP (section full) https://news.google.com/rss/search?q=football+soccer+Premier+League+UEFA+Champions+League&hl=en&gl=IN&ceid=IN:en
@@ -123,7 +131,7 @@ Cutoff: 2026-11-18 15:43 UTC  (MAX_AGE_HOURS=240)
   [    sports] SKIP (section full) https://feeds.bbci.co.uk/sport/football/rss.xml
   [    sports] SKIP (section full) https://timesofindia.indiatimes.com/rss/4719148.cms
   [   opinion] fetching https://news.google.com/rss/search?q=India+opinion+editorial+analysis&hl=en&gl=US&ceid=US:en
-    OK  (123,983 bytes)
+    OK  (123,935 bytes)
     + [opinion] Daily Editorial Analysis 24 November 2026
     + [opinion] Constitution Day: When 53,000 Indians Watched Their Constitution Being Written
     → 79 items: 2 accepted, 77 too old, 0 no-date
@@ -133,90 +141,103 @@ Cutoff: 2026-11-18 15:43 UTC  (MAX_AGE_HOURS=240)
     OK  (12,119 bytes)
   WARN parse: syntax error: line 1, column 0
   [   opinion] fetching https://economictimes.indiatimes.com/opinion/rssfeeds/897228639.cms
-    OK  (52,928 bytes)
+    OK  (52,486 bytes)
+    + [opinion] Anthropic is here, and nothing will ever be the same
+    + [opinion] Where, oh where, are India's high-society sex scandals?
     + [opinion] CEO later, alligator
     + [opinion] Pendulum of the mind
     + [opinion] This isn't a swadeshi test: Sarvam using foreign AI models need not come at the 
     + [opinion] AI's 'mathocalypse': Is artificial intelligence ending the era of human mathemat
-    + [opinion] How city-level data can improve urban governance and services
-    + [opinion] Whose company is it anyway? Gender, inheritance and entitlement at play.
     → 50 items: 6 accepted, 0 too old, 0 no-date
   [   opinion] SKIP (section full) https://www.thehindu.com/opinion/feeder/default.rss
   [   opinion] SKIP (section full) https://theprint.in/category/opinion/feed/
 
-── Page fetch (45 stories, 8 workers) ─────────────────────────────
+── Page fetch (42 stories, 8 workers) ─────────────────────────────
+   ✗ [  business] FTA impact: India’s preferential access to global markets li: no og:image/twitter:image tag found
    ✗ [  business] India's micro business credit market expands to Rs 29.6 lakh: no og:image/twitter:image tag found
+   ✗ [  business] When Governance Fails.: no og:image/twitter:image tag found
+   ✗ [  business] FII inflows in Indian markets reach Rs 1,29,579 crore in Nov: no og:image/twitter:image tag found
    ✗ [  business] IRFC fined ₹10.38 lakh by BSE and NSE for board composition : no og:image/twitter:image tag found
-   ✗ [  business] Modi urges Indian Inc to shed domestic-market comfort, step : no og:image/twitter:image tag found
-   ✗ [  business] India's Job Market: More Businesses, Fewer Hired Jobs? What : no og:image/twitter:image tag found
    ✗ [  business] NSE Shares Rally 35% in a Month; RBI Clears Corporate Bond I: no og:image/twitter:image tag found
-   ✗ [  business] GIC Re fined ₹11.92 lakh each by BSE and NSE for governance : no og:image/twitter:image tag found
-   ✗ [  business] NSE share price rallies 9% in two days; market capitalisatio: no og:image/twitter:image tag found
-   ✗ [  business] Top Losers Today - NSE Top Losers Stocks Live, BSE Top Loser: no og:image/twitter:image tag found
-   ✗ [  reliance] Anant Ambani performs Govardhan Parikrama in Vrindavan, cred: no og:image/twitter:image tag found
+   ✗ [  reliance] FTA impact: India’s preferential access to global markets li: no og:image/twitter:image tag found
+   ✗ [  reliance] Media Release: no og:image/twitter:image tag found
    ✗ [  reliance] Shein’s Slow India Start Lays Bare Limits of Billionaire Amb: no og:image/twitter:image tag found
-   ✗ [  reliance] Reports of Shah Rukh Khan suing over Anant Ambani video are : no og:image/twitter:image tag found
-   ✗ [  reliance] Asia's Premier News Agency - India News, Business & Politica: no og:image/twitter:image tag found
-   ✗ [  reliance] Mukesh Ambani plans $1.6bn biogas investment: no og:image/twitter:image tag found
-   ✗ [  reliance] Mukesh Ambani's Boeing 737 MAX 9 BBJ VT-AKV makes one-minute: no og:image/twitter:image tag found
    ✗ [  reliance] #TIME100Next comes to India for the first time, and #Relianc: no og:image/twitter:image tag found
-   ✗ [  reliance] Mukesh Ambani's Bombardier Global 7500 VT-ASR flies 25 nm fr: no og:image/twitter:image tag found
-   ✓ [     world] An explosion at a school in eastern Afghanistan kills 10, wo
-   ✓ [     world] As UN Secretary General's last day approaches, search for hi
-   ✓ [     world] Sudan's lost generation: War is stealing the childhood of mi
-   ✓ [     world] Strobe Talbott, former Time magazine reporter and deputy sec
+   ✗ [  reliance] Anant Ambani completes 21-km Govardhan pilgrimage, Reliance : no og:image/twitter:image tag found
+   ✓ [     legal] Cyril Amarchand Mangaldas advises the Placement Agents on th
+   ✗ [  reliance] Mukesh Ambani's Boeing 737 MAX 9 BBJ VT-AKV makes one-minute: no og:image/twitter:image tag found
+   ✓ [     legal] President appoints Justice Sujit Narayan Prasad as Acting Ch
+   ✓ [     legal] Data-Driven Governance: Experts discuss use of tech in gover
+   ✓ [     legal] ICA Symposium on India–Singapore: CJI calls for greater coop
+   ✓ [     legal] Shardul Amarchand Mangaldas & Co advises Diamond Plaza Mall 
+   ✓ [     legal] HNLU Commemorates Constitution Day with a Summit on Implemen
+   ✗ [  reliance] Anant Ambani performs Govardhan Parikrama in Vrindavan, cred: no og:image/twitter:image tag found
    ✗ [    retail] Urban India Records 13.1% FMCG Growth as Traditional Trade H: no og:image/twitter:image tag found
+   ✓ [     legal] Justice Satish Chandra Sharma Retires from Supreme Court: A 
+   ✓ [     world] As UN Secretary General's last day approaches, search for hi
+   ✓ [     world] An explosion at a school in eastern Afghanistan kills 10, wo
+   ✓ [     world] Storms disrupt Thanksgiving travel. And, FCC violated ABC's 
+   ✓ [     world] Congo Ebola outbreak reaches 12,000 cases as some responders
+   ✓ [     world] French cinema star Gérard Depardieu ordered to stand trial f
+   ✓ [     world] Sudan's lost generation: War is stealing the childhood of mi
+   ✓ [     world] North Korea's Kim vows to build more nuclear weapons after i
+   ✓ [     world] Strobe Talbott, former Time magazine reporter and deputy sec
+   ✗ [    sports] ‘Heavy White-Ball Diet’: Jacob Duffy Explains Loss Of Rhythm: no og:image/twitter:image tag found
+   ✗ [    sports] Mushfiqur Rahim To Retire! Bangladesh Legend To Bid Goodbye : no og:image/twitter:image tag found
+   ✗ [    sports] IND Vs NZ 2nd Test Day 2: Akash Deep's Five-For, India's Bat: no og:image/twitter:image tag found
    ✗ [    sports] IPL has fast-tracked New Zealand cricket’s rise: Ross Taylor: no og:image/twitter:image tag found
    ✗ [    sports] India vs New Zealand 2nd Test 2026: Match preview, head-to-h: no og:image/twitter:image tag found
-   ✗ [    sports] IND Vs NZ 2nd Test Day 2: Akash Deep's Five-For, India's Bat: no og:image/twitter:image tag found
-   ✗ [    sports] ‘Heavy White-Ball Diet’: Jacob Duffy Explains Loss Of Rhythm: no og:image/twitter:image tag found
-   ✓ [     world] Congo Ebola outbreak reaches 12,000 cases as some responders
-   ✗ [    sports] Mushfiqur Rahim To Retire! Bangladesh Legend To Bid Goodbye : no og:image/twitter:image tag found
-   ✓ [     world] French cinema star Gérard Depardieu ordered to stand trial f
    ✗ [    sports] Dinesh Karthik Blames India’s Poor Catching As Follow-On Thr: no og:image/twitter:image tag found
-   ✓ [     world] North Korea's Kim vows to build more nuclear weapons after i
    ✗ [    sports] Former Indian Captain Questions Mohammed Siraj Omission From: no og:image/twitter:image tag found
    ✗ [    sports] IND Vs NZ 2nd Test: Akash Deep's Five-For, Dhruv Jurel's Res: no og:image/twitter:image tag found
    ✗ [   opinion] Daily Editorial Analysis 24 November 2026: no og:image/twitter:image tag found
    ✗ [   opinion] Constitution Day: When 53,000 Indians Watched Their Constitu: no og:image/twitter:image tag found
-   ✓ [     world] Storms disrupt Thanksgiving travel. And, FCC violated ABC's 
-   images: 8 found, 27 not found  |  page text: 16 stories
+   images: 15 found, 24 not found  |  page text: 12 stories
 
-── AI notes (23 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
-   ✓ [groq] Sonia Gandhi's name was included in voters' list before she 
-   ✓ [groq] How did IndianOil-Adani Gas access affidavit not part of cou
-   ✓ [groq] Karnataka High Court introduces RFID-based case file trackin
-   ✓ [groq] Justice constrained to legal formality: Pushing citizens bac
-   ✓ [groq] Karnataka High Court directs courts to accept digital copies
-   ✓ [groq] RGNUL adopts 8rney’s Agentic Legal Workspace
-   ✓ [groq] Judges do not deserve praise for merely doing their duty: Jh
-   ✓ [groq] #TIME100Next comes to India for the first time, and #Relianc
-   ✓ [groq] Mukesh Ambani's Boeing 737 MAX 9 BBJ VT-AKV makes one-minute
-   ✓ [groq] Reports of Shah Rukh Khan suing over Anant Ambani video are 
-   ✓ [groq] Mukesh Ambani's Bombardier Global 7500 VT-ASR flies 25 nm fr
-   ✓ [groq] Mukesh Ambani plans $1.6bn biogas investment
-   ✓ [groq] Modi urges Indian Inc to shed domestic-market comfort, step 
-   ✓ [groq] India's Job Market: More Businesses, Fewer Hired Jobs? What 
-   ✓ [groq] TechnoSport on track to achieve Rs 1,000 crore revenue targe
+── AI notes (18 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
+   ✓ [groq] No relief for Tata Trusts as Bombay High Court refuses to ha
+   ✓ [groq] FTA impact: India’s preferential access to global markets li
+   ✓ [groq] Media Release
+   ✓ [groq] Anant Ambani completes 21-km Govardhan pilgrimage, Reliance 
+   ✓ [groq] Justice Satish Chandra Sharma Retires from Supreme Court: A 
+   ~ [groq] HNLU Commemorates Constitution Day with a Summit on Implemen  (names no court, regulator or statute)
+      [gemini] busy (HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "Th); retrying once
+      [gemini] error: The read operation timed out
+      [github] error: non-JSON reply (HTTP 200, text/plain, 4 bytes): b'OK\r\n'
+      [anthropic] exhausted: {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_i
+      [anthropic] disabled for the rest of this run (out of quota/credit)
+   ✓ [openai] HNLU Commemorates Constitution Day with a Summit on Implemen
+   ✓ [groq] Shardul Amarchand Mangaldas & Co advises Diamond Plaza Mall 
+   ✓ [groq] Cyril Amarchand Mangaldas advises the Placement Agents on th
+   ✓ [groq] President appoints Justice Sujit Narayan Prasad as Acting Ch
    ✓ [groq] Weekly expansion recap: Retail and consumer companies expand
-   ✓ [groq] Swiggy's Instamart to cut 340 jobs as AI adoption reshapes o
-   ✓ [groq] An explosion at a school in eastern Afghanistan kills 10, wo
-   ✓ [groq] Sudan's lost generation: War is stealing the childhood of mi
-   ✓ [groq] IRFC fined ₹10.38 lakh by BSE and NSE for board composition 
-   ✓ [groq] Top Losers Today - NSE Top Losers Stocks Live, BSE Top Loser
-   ✓ [groq] GIC Re fined ₹11.92 lakh each by BSE and NSE for governance 
-   ✓ [groq] NSE share price rallies 9% in two days; market capitalisatio
+   ✓ [groq] FTA impact: India’s preferential access to global markets li
+   ✓ [groq] When Governance Fails.
+   ~ [groq] FII inflows in Indian markets reach Rs 1,29,579 crore in Nov  (generic hedging language)
+      [gemini] busy (The read operation timed out); retrying once
+      [gemini] error: The read operation timed out
+      [github] error: non-JSON reply (HTTP 200, text/plain, 4 bytes): b'OK\r\n'
+   ✓ [openai] FII inflows in Indian markets reach Rs 1,29,579 crore in Nov
+   ✓ [groq] Dalal Street Week Ahead: Nifty faces crucial 26,000–26,300 h
+   ✓ [groq] Jaiprakash Power Ventures, CarTrade Tech among 11 smallcap s
+   ✓ [groq] Tata Sons Leadership Battle: The rules, the rift and what ha
+   ✓ [groq] Anthropic is here, and nothing will ever be the same
+   ✓ [groq] Where, oh where, are India's high-society sex scandals?
 
-   Enrichment: 64 stories | reused 31 | native brief 2 | AI 23 (groq=23; 23 calls) | kept stale 0 | key points 0 | no brief 0
-   ~65,300 tokens not spent vs. enriching every story with AI
-   Accuracy check: 23 provider answers | 0 rejected (invented figure, hedging or restated headline) | 0 accepted with a minor flaw after trying a stronger provider
+   Enrichment: 64 stories | reused 35 | native brief 3 | AI 18 (groq=16, openai=2; 22 calls) | kept stale 0 | key points 0 | no brief 0
+   ~71,800 tokens not spent vs. enriching every story with AI
+   Accuracy check: 20 provider answers | 1 rejected (invented figure, hedging or restated headline) | 1 accepted with a minor flaw after trying a stronger provider
+   Providers disabled this run: anthropic
 
 ────────────────────────────────────────────────────────────
-Feeds:   11 OK  /  4 failed
+Feeds:   15 OK  /  4 failed
 Stories: 64 total  |  legal: 8, business: 8, reliance: 8, retail: 8, tech: 8, world: 8, sports: 8, opinion: 8
-Edition: 2026-11-28   Hero: legal-a704863e
+Edition: 2026-11-29   Hero: legal-4e005043
 ────────────────────────────────────────────────────────────
 
 Wrote stories.json  (64 stories) ✓
 Wrote stories.fallback.json ✓  (fallback updated)
-Archive: 115 stories for 2026-11-28 | 11 stories continue an earlier one
+Archive: 64 stories for 2026-11-29 | 18 stories continue an earlier one
