@@ -1,12 +1,11 @@
 Daily Brief — RSS Fetcher
 
-Cutoff: 2026-11-19 15:44 UTC  (MAX_AGE_HOURS=240)
+Cutoff: 2026-11-19 20:45 UTC  (MAX_AGE_HOURS=240)
   [     legal] fetching https://www.livelaw.in/rss/top-stories
     HTTP 404 — skipping  https://www.livelaw.in/rss/top-stories
   [     legal] fetching https://www.barandbench.com/feed
-    OK  (5,431 bytes)
-    + [legal] Tata Trusts vs. Tata Sons: Thirteen Senior Advocates, four law firms battle it o
-    → 1 items: 1 accepted, 0 too old, 0 no-date
+    OK  (831 bytes)
+    → 0 items: 0 accepted, 0 too old, 0 no-date
   [     legal] fetching https://www.scconline.com/blog/feed/
     OK  (253,856 bytes)
     + [legal] 2026 SCC Vol. 9 Part 2: Supreme Court rulings on illegal mining, foreign award, 
@@ -16,41 +15,40 @@ Cutoff: 2026-11-19 15:44 UTC  (MAX_AGE_HOURS=240)
     + [legal] Data-Driven Governance: Experts discuss use of tech in governance, need for resp
     + [legal] Cyril Amarchand Mangaldas advises the Placement Agents on the INR 2500 Crore QIP
     + [legal] ICA Symposium on India–Singapore: CJI calls for greater cooperation in instituti
-    → 10 items: 7 accepted, 0 too old, 0 no-date
+    + [legal] President appoints Justice Sujit Narayan Prasad as Acting Chief Justice of Jhark
+    → 10 items: 8 accepted, 0 too old, 0 no-date
   [     legal] SKIP (section full) https://feeds.feedburner.com/ndtvnews-law
   [     legal] SKIP (section full) https://theprint.in/category/judiciary/feed/
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=Supreme+Court+India+OR+High+Court+India&hl=en&gl=US&ceid=US:en
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=India+law+legal+court+judgment&hl=en&gl=US&ceid=US:en
   [  business] fetching https://news.google.com/rss/search?q=India+business+economy+market&hl=en&gl=US&ceid=US:en
-    OK  (203,482 bytes)
-    + [business] Modi urges Indian Inc to shed domestic-market comfort, step up manufacturing and
-    + [business] CII's Market Facilitation Services wins GoGlobal award for MSME development
-    + [business] India's Job Market: More Businesses, Fewer Hired Jobs? What NSO's Survey Says
-    → 98 items: 3 accepted, 95 too old, 0 no-date
+    OK  (42,781 bytes)
+    + [business] India showcases manufacturing and export potential at Lomé International Fair in
+    + [business] India’s cold-pressed oil market is growing. What will drive its next phase of ex
+    + [business] FTA impact: India’s preferential access to global markets likely to reach $85 tr
+    ↳ dual-tag [reliance] FTA impact: India’s preferential access to global markets likely to re
+    → 32 items: 3 accepted, 28 too old, 0 no-date
   [  business] fetching https://news.google.com/rss/search?q=India+economy+finance+corporate+BSE+NSE&hl=en&gl=US&ceid=US:en
-    OK  (75,389 bytes)
+    OK  (73,410 bytes)
+    + [business] Top Losers Today - NSE Top Losers Stocks Live, BSE Top Losers Shares Today
     + [business] BSE, NSE fine JSW Dulux Rs 5.8 lakh over alleged non-compliance with board compo
+    + [business] IRFC fined ₹10.38 lakh by BSE and NSE for board composition norms
     + [business] NSE Shares Rally 35% in a Month; RBI Clears Corporate Bond Index Futures
-    → 44 items: 2 accepted, 40 too old, 0 no-date
-  [  business] fetching https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms
-    OK  (43,608 bytes)
-    + [business] RBI likely to raise rates by 50 bps in December policy: SBI Research
-    + [business] BSE, Hindustan Zinc among 5 stocks with revenue growth of up to 170% in 1 year. 
-    + [business] Options show scepticism in world’s best stock market this month
-    → 50 items: 3 accepted, 0 too old, 0 no-date
+    + [business] Stock Market Live Today: Sensex & Nifty Live Updates, Share Market News And Late
+    → 44 items: 5 accepted, 25 too old, 0 no-date
+  [  business] SKIP (section full) https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms
   [  business] SKIP (section full) https://economictimes.indiatimes.com/industry/rssfeeds/13352306.cms
   [  business] SKIP (section full) https://www.thehindubusinessline.com/feeder/default.rss
   [  business] SKIP (section full) https://www.business-standard.com/rss/home_page_top_stories.rss
   [  business] SKIP (section full) https://www.livemint.com/rss/companies
   [  business] SKIP (section full) https://www.indiatoday.in/rss/1206514
   [  reliance] fetching https://news.google.com/rss/search?q=Reliance+Industries+OR+Jio+OR+Mukesh+Ambani&hl=en&gl=US&ceid=US:en
-    OK  (142,011 bytes)
-    + [reliance] #TIME100Next comes to India for the first time, and #Reliance is proud to partne
-    + [reliance] Vicky Kaushal, Shahid Kapoor and other Bollywood celebs attend Jain Diksha Mahot
+    OK  (141,470 bytes)
     + [reliance] Mukesh Ambani's Boeing 737 MAX 9 BBJ VT-AKV makes one-minute, 23-nautical-mile M
-    + [reliance] Anant Ambani completes 21-km Govardhan pilgrimage, Reliance announces Rs 18 cror
+    + [reliance] Vicky Kaushal, Shahid Kapoor and other Bollywood celebs attend Jain Diksha Mahot
     + [reliance] Anant Ambani performs Govardhan Parikrama in Vrindavan, credits grandparents' bl
-    → 100 items: 5 accepted, 95 too old, 0 no-date
+    + [reliance] Anant Ambani completes 21-km Govardhan pilgrimage, Reliance announces Rs 18 cror
+    → 100 items: 4 accepted, 96 too old, 0 no-date
   [  reliance] fetching https://economictimes.indiatimes.com/topic/reliance-industries/rssfeeds/52857114.cms
     OK  (1,347 bytes)
     → 1 items: 0 accepted, 1 too old, 0 no-date
@@ -61,8 +59,8 @@ Cutoff: 2026-11-19 15:44 UTC  (MAX_AGE_HOURS=240)
     + [reliance] Swiggy's Instamart to cut 340 jobs as AI adoption reshapes operations
     → 10 items: 3 accepted, 0 too old, 0 no-date
   [    retail] fetching https://news.google.com/rss/search?q=India+retail+FMCG+ecommerce+consumer&hl=en&gl=US&ceid=US:en
-    OK  (141,365 bytes)
-    → 75 items: 0 accepted, 75 too old, 0 no-date
+    OK  (137,396 bytes)
+    → 73 items: 0 accepted, 73 too old, 0 no-date
   [    retail] fetching https://retail.economictimes.indiatimes.com/rss/topstories
     OK  (10,875 bytes)
     + [retail] Sisley re-enters India with GSSBB, eyes India as its top 10 market in 10 years
@@ -74,8 +72,8 @@ Cutoff: 2026-11-19 15:44 UTC  (MAX_AGE_HOURS=240)
     + [retail] Retail CEOs more confident on growth, but supply chain risks remain: Report
     → 10 items: 7 accepted, 0 too old, 0 no-date
   [    retail] fetching https://www.thehindubusinessline.com/feeder/default.rss
-    OK  (48,774 bytes)
-    + [retail] SP Group backs share buyback for liquidity, opposes capital reduction plan
+    OK  (48,725 bytes)
+    + [retail] BAT to sell remaining 6.28% stake in ITC Hotels through block deal
     → 60 items: 1 accepted, 0 too old, 0 no-date
   [    retail] SKIP (section full) https://www.livemint.com/rss/industry
   [      tech] fetching https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms
@@ -96,7 +94,7 @@ Cutoff: 2026-11-19 15:44 UTC  (MAX_AGE_HOURS=240)
   [      tech] SKIP (section full) https://techcrunch.com/feed/
   [      tech] SKIP (section full) https://www.ndtv.com/feed/tech-gadgets
   [     world] fetching https://feeds.voanews.com/rss/english/news
-    OK  (49,205 bytes)
+    OK  (49,203 bytes)
   WARN parse: not well-formed (invalid token): line 6, column 154
   [     world] fetching https://feeds.npr.org/1004/rss.xml
     OK  (14,062 bytes)
@@ -116,24 +114,26 @@ Cutoff: 2026-11-19 15:44 UTC  (MAX_AGE_HOURS=240)
   [     world] SKIP (section full) https://feeds.reuters.com/reuters/topNews
   [     world] SKIP (section full) https://www.theguardian.com/world/rss
   [    sports] fetching https://news.google.com/rss/search?q=cricket+India+IPL+Test+match&hl=en&gl=US&ceid=US:en
-    OK  (84,114 bytes)
-    + [sports] India suffer major blow as Akash Deep ruled out of 2nd NZ Test due to concussion
+    OK  (157,693 bytes)
+    + [sports] Shubman Gill captaincy record in all formats - Tests, T20Is, ODIs, IPL and more
+    + [sports] ‘Look at money spent advertising IPL and franchise cricket, Test cricket needs t
+    + [sports] Who is Vaibhav Sooryavanshi? The youngest player and centurion in the IPL
     + [sports] IPL has fast-tracked New Zealand cricket’s rise: Ross Taylor
+    + [sports] India suffer major blow as Akash Deep ruled out of 2nd NZ Test due to concussion
     + [sports] India vs New Zealand 2nd Test 2026: Match preview, head-to-head record, telecast
-    + [sports] Dhruv Jurel And Jasprit Bumrah Keep India Alive on Day 3 As Kiwis Stretch Lead T
-    + [sports] Invest in Test cricket like you do for IPL: Cook
-    + [sports] Dhruv Jurel Joins MS Dhoni, Kiran More In Exclusive No. 7 Or Lower Test Record I
-    + [sports] Why Was Akash Deep Ruled Out Of India Vs New Zealand 2nd Test? Explained
-    + [sports] ‘Heavy White-Ball Diet’: Jacob Duffy Explains Loss Of Rhythm In Wellington Test 
-    → 54 items: 8 accepted, 29 too old, 0 no-date
-  [    sports] SKIP (section full) https://www.espncricinfo.com/rss/content/story/feeds/0.xml
+    + [sports] Vaibhav Sooryavanshi
+    → 100 items: 7 accepted, 90 too old, 0 no-date
+  [    sports] fetching https://www.espncricinfo.com/rss/content/story/feeds/0.xml
+    OK  (89,972 bytes)
+    + [sports] Madushka and last-wicket pair hand Sri Lanka A title after see-saw final
+    → 100 items: 1 accepted, 0 too old, 0 no-date
   [    sports] SKIP (section full) https://www.cricbuzz.com/rss-feeds/cricket-news
   [    sports] SKIP (section full) https://news.google.com/rss/search?q=football+soccer+Premier+League+UEFA+Champions+League&hl=en&gl=IN&ceid=IN:en
   [    sports] SKIP (section full) https://news.google.com/rss/search?q=Indian+Super+League+ISL+Indian+football+soccer&hl=en&gl=US&ceid=US:en
   [    sports] SKIP (section full) https://feeds.bbci.co.uk/sport/football/rss.xml
   [    sports] SKIP (section full) https://timesofindia.indiatimes.com/rss/4719148.cms
   [   opinion] fetching https://news.google.com/rss/search?q=India+opinion+editorial+analysis&hl=en&gl=US&ceid=US:en
-    OK  (123,415 bytes)
+    OK  (124,344 bytes)
     + [opinion] Daily Editorial Analysis 24 November 2026
     + [opinion] Free Legal Aid in India: The Lawyer You Have a Right to but May Not Know About
     → 78 items: 2 accepted, 76 too old, 0 no-date
@@ -143,84 +143,88 @@ Cutoff: 2026-11-19 15:44 UTC  (MAX_AGE_HOURS=240)
     OK  (12,119 bytes)
   WARN parse: syntax error: line 1, column 0
   [   opinion] fetching https://economictimes.indiatimes.com/opinion/rssfeeds/897228639.cms
-    OK  (52,499 bytes)
+    OK  (52,723 bytes)
+    + [opinion] Trump tariffs threaten India again: The tough choice between trade and politics
+    + [opinion] The real measure of parliamentary reform is who gets represented
     + [opinion] The Bard of the Brahmaputra: Remembering Bhupen Da at 100
     + [opinion] Bhupen Hazarika: The voice that gave philosophy a song
     + [opinion] Anthropic is here, and nothing will ever be the same
     + [opinion] Where, oh where, are India's high-society sex scandals?
-    + [opinion] CEO later, alligator
-    + [opinion] Pendulum of the mind
     → 50 items: 6 accepted, 0 too old, 0 no-date
   [   opinion] SKIP (section full) https://www.thehindu.com/opinion/feeder/default.rss
   [   opinion] SKIP (section full) https://theprint.in/category/opinion/feed/
 
-── Page fetch (40 stories, 8 workers) ─────────────────────────────
-   ✗ [  business] Modi urges Indian Inc to shed domestic-market comfort, step : no og:image/twitter:image tag found
-   ✗ [  business] CII's Market Facilitation Services wins GoGlobal award for M: no og:image/twitter:image tag found
-   ✗ [  business] India's Job Market: More Businesses, Fewer Hired Jobs? What : no og:image/twitter:image tag found
-   ✗ [  business] BSE, NSE fine JSW Dulux Rs 5.8 lakh over alleged non-complia: no og:image/twitter:image tag found
-   ✗ [  business] NSE Shares Rally 35% in a Month; RBI Clears Corporate Bond I: no og:image/twitter:image tag found
-   ✗ [  reliance] #TIME100Next comes to India for the first time, and #Relianc: no og:image/twitter:image tag found
-   ✗ [  reliance] Vicky Kaushal, Shahid Kapoor and other Bollywood celebs atte: no og:image/twitter:image tag found
-   ✗ [  reliance] Mukesh Ambani's Boeing 737 MAX 9 BBJ VT-AKV makes one-minute: no og:image/twitter:image tag found
-   ✗ [  reliance] Anant Ambani completes 21-km Govardhan pilgrimage, Reliance : no og:image/twitter:image tag found
-   ✗ [  reliance] Anant Ambani performs Govardhan Parikrama in Vrindavan, cred: no og:image/twitter:image tag found
+── Page fetch (41 stories, 8 workers) ─────────────────────────────
    ✓ [     legal] HNLU Commemorates Constitution Day with a Summit on Implemen
-   ✓ [     legal] ICA Symposium on India–Singapore: CJI calls for greater coop
-   ✓ [     legal] Data-Driven Governance: Experts discuss use of tech in gover
+   ✓ [     legal] President appoints Justice Sujit Narayan Prasad as Acting Ch
    ✓ [     legal] Cyril Amarchand Mangaldas advises the Placement Agents on th
-   ✓ [     legal] 2026 SCC Vol. 9 Part 2: Supreme Court rulings on illegal min
    ✓ [     legal] Shardul Amarchand Mangaldas & Co advises Diamond Plaza Mall 
+   ✓ [     legal] ICA Symposium on India–Singapore: CJI calls for greater coop
+   ✓ [     legal] 2026 SCC Vol. 9 Part 2: Supreme Court rulings on illegal min
+   ✗ [  business] India showcases manufacturing and export potential at Lomé I: no og:image/twitter:image tag found
+   ✓ [     legal] Data-Driven Governance: Experts discuss use of tech in gover
+   ✗ [  business] India’s cold-pressed oil market is growing. What will drive : no og:image/twitter:image tag found
+   ✗ [  business] FTA impact: India’s preferential access to global markets li: no og:image/twitter:image tag found
+   ✗ [  business] Top Losers Today - NSE Top Losers Stocks Live, BSE Top Loser: no og:image/twitter:image tag found
+   ✗ [  business] NSE Shares Rally 35% in a Month; RBI Clears Corporate Bond I: no og:image/twitter:image tag found
+   ✗ [  business] IRFC fined ₹10.38 lakh by BSE and NSE for board composition : no og:image/twitter:image tag found
+   ✗ [  business] Stock Market Live Today: Sensex & Nifty Live Updates, Share : no og:image/twitter:image tag found
+   ✗ [  reliance] FTA impact: India’s preferential access to global markets li: no og:image/twitter:image tag found
+   ✗ [  business] BSE, NSE fine JSW Dulux Rs 5.8 lakh over alleged non-complia: no og:image/twitter:image tag found
+   ✗ [  reliance] Mukesh Ambani's Boeing 737 MAX 9 BBJ VT-AKV makes one-minute: no og:image/twitter:image tag found
+   ✗ [  reliance] Vicky Kaushal, Shahid Kapoor and other Bollywood celebs atte: no og:image/twitter:image tag found
+   ✗ [  reliance] Anant Ambani performs Govardhan Parikrama in Vrindavan, cred: no og:image/twitter:image tag found
+   ✗ [  reliance] Anant Ambani completes 21-km Govardhan pilgrimage, Reliance : no og:image/twitter:image tag found
    ✓ [     world] Israel's Netanyahu and Eisenkot met to discuss forming 'nati
-   ✓ [     world] Why Spain's upcoming election matters to the world
+   ✓ [     legal] Justice Satish Chandra Sharma Retires from Supreme Court: A 
    ✓ [     world] Pakistan to send troops to Saudi Arabia to bolster defenses 
-   ✓ [     world] Taiwan's local elections could have big impact on geopolitic
+   ✓ [     world] Why Spain's upcoming election matters to the world
+   ✓ [     world] An explosion at a school in eastern Afghanistan kills 10, wo
    ✓ [     world] Spaniards vote in contentious election that could see far-ri
    ✓ [     world] Sudan's lost generation: War is stealing the childhood of mi
-   ✓ [     world] An explosion at a school in eastern Afghanistan kills 10, wo
-   ✓ [     legal] Justice Satish Chandra Sharma Retires from Supreme Court: A 
-   ✗ [    sports] India vs New Zealand 2nd Test 2026: Match preview, head-to-h: no og:image/twitter:image tag found
-   ✗ [    sports] India suffer major blow as Akash Deep ruled out of 2nd NZ Te: no og:image/twitter:image tag found
-   ✓ [     world] French cinema star Gérard Depardieu ordered to stand trial f
-   ✗ [    sports] Dhruv Jurel And Jasprit Bumrah Keep India Alive on Day 3 As : no og:image/twitter:image tag found
+   ✗ [    sports] Shubman Gill captaincy record in all formats - Tests, T20Is,: no og:image/twitter:image tag found
    ✗ [    sports] IPL has fast-tracked New Zealand cricket’s rise: Ross Taylor: no og:image/twitter:image tag found
-   ✗ [    sports] Invest in Test cricket like you do for IPL: Cook: no og:image/twitter:image tag found
-   ✗ [    sports] Why Was Akash Deep Ruled Out Of India Vs New Zealand 2nd Tes: no og:image/twitter:image tag found
-   ✗ [    sports] Dhruv Jurel Joins MS Dhoni, Kiran More In Exclusive No. 7 Or: no og:image/twitter:image tag found
-   ✗ [    sports] ‘Heavy White-Ball Diet’: Jacob Duffy Explains Loss Of Rhythm: no og:image/twitter:image tag found
+   ✗ [    sports] Who is Vaibhav Sooryavanshi? The youngest player and centuri: no og:image/twitter:image tag found
+   ✗ [    sports] ‘Look at money spent advertising IPL and franchise cricket, : no og:image/twitter:image tag found
+   ✗ [    sports] India suffer major blow as Akash Deep ruled out of 2nd NZ Te: no og:image/twitter:image tag found
+   ✗ [    sports] India vs New Zealand 2nd Test 2026: Match preview, head-to-h: no og:image/twitter:image tag found
+   ✗ [    sports] Vaibhav Sooryavanshi: no og:image/twitter:image tag found
    ✗ [   opinion] Daily Editorial Analysis 24 November 2026: no og:image/twitter:image tag found
+   ✓ [     world] Taiwan's local elections could have big impact on geopolitic
    ✗ [   opinion] Free Legal Aid in India: The Lawyer You Have a Right to but : no og:image/twitter:image tag found
-   images: 15 found, 20 not found  |  page text: 16 stories
+   ✗ [     world] French cinema star Gérard Depardieu ordered to stand trial f: TimeoutError: The read operation timed out
+   images: 15 found, 23 not found  |  page text: 13 stories
 
-── AI notes (16 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
-   ✓ [groq] Tata Trusts vs. Tata Sons: Thirteen Senior Advocates, four l
-   ~ [groq] Vicky Kaushal, Shahid Kapoor and other Bollywood celebs atte  (names no court, regulator or statute)
-   ✓ [gemini] Vicky Kaushal, Shahid Kapoor and other Bollywood celebs atte
-   ✓ [groq] CII's Market Facilitation Services wins GoGlobal award for M
-   ✓ [groq] BSE, Hindustan Zinc among 5 stocks with revenue growth of up
-   ✓ [groq] Options show scepticism in world’s best stock market this mo
-   ✓ [groq] Black Friday online shopping rises to $13.1 billion in the U
-   ✓ [groq] Bertelsmann India Investments bullish on domestic IPOs; eyes
-   ✓ [groq] Samsung Electronics gears up for debut of its first humanoid
-   ✓ [groq] Israel's Netanyahu and Eisenkot met to discuss forming 'nati
-   ✓ [groq] Pakistan to send troops to Saudi Arabia to bolster defenses 
-   ✓ [groq] Spaniards vote in contentious election that could see far-ri
-   ✓ [groq] BSE, NSE fine JSW Dulux Rs 5.8 lakh over alleged non-complia
-   ✓ [groq] SP Group backs share buyback for liquidity, opposes capital 
-   ✓ [groq] Where, oh where, are India's high-society sex scandals?
-   ✓ [groq] CEO later, alligator
-   ✓ [groq] Pendulum of the mind
+── AI notes (11 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
+   ~ [groq] FTA impact: India’s preferential access to global markets li  (names no court, regulator or statute)
+      [gemini] busy (The read operation timed out); retrying once
+      [gemini] error: The read operation timed out
+      [github] error: non-JSON reply (HTTP 200, text/plain, 4 bytes): b'OK\r\n'
+      [anthropic] exhausted: {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_i
+      [anthropic] disabled for the rest of this run (out of quota/credit)
+   ~ [openai] FTA impact: India’s preferential access to global markets li  (names no court, regulator or statute)
+   ✓ [groq] President appoints Justice Sujit Narayan Prasad as Acting Ch
+   ✓ [groq] India showcases manufacturing and export potential at Lomé I
+   ✓ [groq] India’s cold-pressed oil market is growing. What will drive 
+   ✓ [groq] FTA impact: India’s preferential access to global markets li
+   ✓ [groq] Top Losers Today - NSE Top Losers Stocks Live, BSE Top Loser
+   ✓ [groq] IRFC fined ₹10.38 lakh by BSE and NSE for board composition 
+   ✓ [groq] Stock Market Live Today: Sensex & Nifty Live Updates, Share 
+   ✓ [groq] BAT to sell remaining 6.28% stake in ITC Hotels through bloc
+   ✓ [groq] Trump tariffs threaten India again: The tough choice between
+   ✓ [groq] The real measure of parliamentary reform is who gets represe
 
-   Enrichment: 64 stories | reused 36 | native brief 4 | AI 16 (groq=15, gemini=1; 18 calls) | kept stale 0 | key points 0 | no brief 0
-   ~74,400 tokens not spent vs. enriching every story with AI
-   Accuracy check: 17 provider answers | 0 rejected (invented figure, hedging or restated headline) | 1 accepted with a minor flaw after trying a stronger provider
+   Enrichment: 64 stories | reused 42 | native brief 3 | AI 11 (groq=11; 13 calls) | kept stale 0 | key points 0 | no brief 0
+   ~80,900 tokens not spent vs. enriching every story with AI
+   Accuracy check: 12 provider answers | 0 rejected (invented figure, hedging or restated headline) | 2 accepted with a minor flaw after trying a stronger provider
+   Providers disabled this run: anthropic
 
 ────────────────────────────────────────────────────────────
 Feeds:   16 OK  /  4 failed
 Stories: 64 total  |  legal: 8, business: 8, reliance: 8, retail: 8, tech: 8, world: 8, sports: 8, opinion: 8
-Edition: 2026-11-29   Hero: legal-cd6a5fd3
+Edition: 2026-11-30   Hero: business-a5ae6cf7
 ────────────────────────────────────────────────────────────
 
 Wrote stories.json  (64 stories) ✓
 Wrote stories.fallback.json ✓  (fallback updated)
-Archive: 107 stories for 2026-11-29 | 15 stories continue an earlier one
+Archive: 64 stories for 2026-11-30 | 16 stories continue an earlier one
