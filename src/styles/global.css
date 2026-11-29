@@ -57,6 +57,10 @@
 /* ─── Dark mode variant via [data-theme="dark"] on <html> ──────────────── */
 @custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 
+*::-webkit-scrollbar { width: 5px; height: 5px; }
+*::-webkit-scrollbar-track { background: transparent; }
+*::-webkit-scrollbar-thumb { background: var(--rule); border-radius: 999px; }
+
 /* ─── Base resets ──────────────────────────────────────────────────────── */
 *,
 *::before,
