@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-01T02:52:10+00:00",
+  "updatedAt": "2026-12-01T16:29:33+00:00",
   "stories": 64,
   "notes": {
-    "reused": 35,
-    "native_note": 1,
-    "ai_note": 20,
+    "reused": 21,
+    "native_note": 2,
+    "ai_note": 32,
     "stale": 0,
     "extract": 0,
-    "no_note": 0
+    "no_note": 1
   },
   "providers": {
     "anthropic": {
@@ -23,37 +23,37 @@
       "answered": 0,
       "rejected": 0,
       "minorFlaws": 0,
-      "errors": 1,
-      "dead": null,
-      "lastError": "The read operation timed out",
+      "errors": 3,
+      "dead": "failures",
+      "lastError": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a",
       "lastAnsweredAt": "2026-11-30T19:38:44+00:00"
     },
     "github": {
       "answered": 0,
       "rejected": 0,
       "minorFlaws": 0,
-      "errors": 1,
-      "dead": null,
+      "errors": 3,
+      "dead": "failures",
       "lastError": "non-JSON reply (HTTP 200, text/plain, 4 bytes): b'OK\\r\\n'",
       "lastAnsweredAt": null
     },
     "groq": {
-      "answered": 20,
-      "rejected": 0,
-      "minorFlaws": 1,
+      "answered": 33,
+      "rejected": 1,
+      "minorFlaws": 3,
       "errors": 0,
       "dead": null,
       "lastError": null,
-      "lastAnsweredAt": "2026-12-01T02:52:10+00:00"
+      "lastAnsweredAt": "2026-12-01T16:29:33+00:00"
     },
     "openai": {
-      "answered": 0,
-      "rejected": 0,
-      "minorFlaws": 0,
-      "errors": 1,
+      "answered": 4,
+      "rejected": 1,
+      "minorFlaws": 3,
+      "errors": 0,
       "dead": null,
-      "lastError": "bad JSON: Unterminated string starting at: line 1 column 975 (char 974)",
-      "lastAnsweredAt": "2026-11-30T19:38:44+00:00"
+      "lastError": null,
+      "lastAnsweredAt": "2026-12-01T16:29:33+00:00"
     }
   }
 }
