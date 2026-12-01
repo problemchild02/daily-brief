@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-30T19:38:44+00:00",
+  "updatedAt": "2026-12-01T02:52:10+00:00",
   "stories": 64,
   "notes": {
-    "reused": 26,
+    "reused": 35,
     "native_note": 1,
-    "ai_note": 29,
+    "ai_note": 20,
     "stale": 0,
     "extract": 0,
     "no_note": 0
@@ -20,12 +20,12 @@
       "lastAnsweredAt": null
     },
     "gemini": {
-      "answered": 6,
+      "answered": 0,
       "rejected": 0,
-      "minorFlaws": 1,
-      "errors": 0,
+      "minorFlaws": 0,
+      "errors": 1,
       "dead": null,
-      "lastError": null,
+      "lastError": "The read operation timed out",
       "lastAnsweredAt": "2026-11-30T19:38:44+00:00"
     },
     "github": {
@@ -38,21 +38,21 @@
       "lastAnsweredAt": null
     },
     "groq": {
-      "answered": 29,
+      "answered": 20,
       "rejected": 0,
-      "minorFlaws": 6,
+      "minorFlaws": 1,
       "errors": 0,
       "dead": null,
       "lastError": null,
-      "lastAnsweredAt": "2026-11-30T19:38:44+00:00"
+      "lastAnsweredAt": "2026-12-01T02:52:10+00:00"
     },
     "openai": {
-      "answered": 1,
-      "rejected": 1,
+      "answered": 0,
+      "rejected": 0,
       "minorFlaws": 0,
-      "errors": 0,
+      "errors": 1,
       "dead": null,
-      "lastError": null,
+      "lastError": "bad JSON: Unterminated string starting at: line 1 column 975 (char 974)",
       "lastAnsweredAt": "2026-11-30T19:38:44+00:00"
     }
   }
