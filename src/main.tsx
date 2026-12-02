@@ -3,6 +3,7 @@ import { createRoot } from 'react-dom/client'
 import { HashRouter } from 'react-router-dom'
 import './styles/global.css'
 import App from './App'
+import { startCentralReport } from './lib/central'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
@@ -20,3 +21,5 @@ if ('serviceWorker' in navigator) {
       .catch(err => console.warn('[SW] registration failed:', err))
   })
 }
+
+startCentralReport()
