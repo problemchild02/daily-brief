@@ -43,27 +43,26 @@ function BriefRail({ briefing }: { briefing: BriefingJson | null }) {
   return (
     <div className="pt-6 first:pt-0">
       <p className="type-kicker mb-3 text-ink-3">Today's Brief</p>
-      <ol className="space-y-2.5">
-        {briefing.bullets.map((bullet, i) => {
-          return (
-            <li key={i} className="flex items-baseline gap-2">
-              <span
-                className="shrink-0 font-display font-semibold"
-                style={{ fontSize: '13px', color: 'var(--accent)' }}
-              >
-                {i + 1}
-              </span>
-              <a
-                href={bullet.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="font-reading text-[13px] leading-snug text-ink-2 hover:text-ink transition-colors"
-              >
-                {bullet.text}
-              </a>
-            </li>
-          )
-        })}
+      <ol className="space-y-3">
+        {briefing.bullets.map((bullet, i) => (
+          <li key={i} className="grid grid-cols-[1.25rem_1fr] items-baseline gap-x-1">
+            <span
+              aria-hidden
+              className="font-display text-[15px] font-semibold tabular-nums"
+              style={{ color: 'var(--accent)' }}
+            >
+              {i + 1}
+            </span>
+            <a
+              href={bullet.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-reading text-[13px] leading-snug text-ink-2 hover:text-ink transition-colors"
+            >
+              {bullet.text}
+            </a>
+          </li>
+        ))}
       </ol>
     </div>
   )
@@ -307,7 +306,7 @@ export default function App() {
           {!isLaptop && !isPaperRoute && (
             <div className="border-b border-rule bg-canvas/80 print:hidden">
               <div className="mx-auto max-w-7xl px-4 md:px-6">
-                <div className="flex items-center gap-4 overflow-x-auto whitespace-nowrap py-2.5 [-webkit-overflow-scrolling:touch]">
+                <div className="info-strip flex items-center gap-4 overflow-x-auto whitespace-nowrap py-2.5 [-webkit-overflow-scrolling:touch]">
                   <WeatherStrip className="shrink-0 !flex-nowrap md:pr-5 md:border-r md:border-rule" />
                   <MarketsTicker className="shrink-0 !flex-nowrap md:pl-1" />
                 </div>

@@ -219,3 +219,14 @@ body {
 
 /* Controls inside sheets and dialogs keep a 44px minimum height. */
 [role="dialog"] :is(button:not(.hit-44), input:not([type="file"]), select) { min-height: 44px; }
+
+/* The phone info strip (weather + markets) scrolls sideways; fade its right edge
+   and hide the bar so it reads as "more this way" rather than as clipped text. */
+.info-strip {
+  scrollbar-width: none;
+  padding-right: 2rem;
+  -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 2rem), transparent);
+  mask-image: linear-gradient(to right, #000 calc(100% - 2rem), transparent);
+}
+.info-strip::-webkit-scrollbar { display: none; }
+

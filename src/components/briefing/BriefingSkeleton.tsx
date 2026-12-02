@@ -1,29 +1,30 @@
-// Loading skeleton that exactly mirrors BriefingOfTheDay's content structure.
+// Loading skeleton that mirrors BriefingOfTheDay's structure: rule, title, lede, five numbered rows.
+// The pulse only runs when the device allows motion.
 export function BriefingSkeleton() {
   return (
     <div
-      className="col-span-full bg-surface border border-rule rounded-2xl p-6 mb-2"
-      aria-hidden
-      aria-busy
+      className="col-span-full mb-2 rounded-2xl border border-rule bg-surface p-4 md:p-6 lg:p-8"
+      role="status"
+      aria-busy="true"
+      aria-label="Loading today's brief"
     >
-      {/* Title */}
-      <div className="h-8 w-36 bg-surface-2 rounded-lg animate-pulse mb-4" />
-
-      {/* Editor's summary — 2 lines */}
-      <div className="h-[15px] bg-surface-2 rounded animate-pulse mb-1.5 w-full" />
-      <div className="h-[15px] bg-surface-2 rounded animate-pulse mb-5 w-4/5" />
-
-      {/* 5 bullets */}
-      <div className="space-y-3">
-        {([90, 82, 76, 88, 70] as const).map((w, i) => (
-          <div key={i} className="flex gap-3 items-start">
-            <div className="w-2 h-2 rounded-full bg-surface-2 shrink-0 mt-[7px] animate-pulse" />
-            <div
-              className="h-[17px] bg-surface-2 rounded animate-pulse"
-              style={{ width: `${w}%` }}
-            />
-          </div>
-        ))}
+      <div aria-hidden>
+        <div className="border-t-[3px] border-ink/20" />
+        <div className="mt-[3px] border-t border-ink/10" />
+        <div className="mt-4 mb-5 h-9 w-44 rounded-lg bg-surface-2 motion-safe:animate-pulse" />
+        <div className="mb-2 h-[18px] w-full max-w-[var(--measure)] rounded bg-surface-2 motion-safe:animate-pulse" />
+        <div className="mb-6 h-[18px] w-4/5 max-w-[var(--measure)] rounded bg-surface-2 motion-safe:animate-pulse" />
+        <div className="border-t border-rule">
+          {([90, 82, 76, 88, 70] as const).map((w, i) => (
+            <div key={i} className="grid grid-cols-[2rem_1fr] gap-x-3 border-b border-rule py-4 last:border-b-0 last:pb-0 sm:grid-cols-[2.5rem_1fr] sm:gap-x-4">
+              <div className="h-7 w-5 rounded bg-surface-2 motion-safe:animate-pulse" />
+              <div>
+                <div className="mb-2 h-3 w-20 rounded bg-surface-2 motion-safe:animate-pulse" />
+                <div className="h-5 rounded bg-surface-2 motion-safe:animate-pulse" style={{ width: `${w}%` }} />
+              </div>
+            </div>
+          ))}
+        </div>
       </div>
     </div>
   )
