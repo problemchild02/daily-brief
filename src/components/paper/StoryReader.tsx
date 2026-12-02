@@ -94,7 +94,7 @@ function StoryActions({ story }: { story: Story }) {
         aria-pressed={saved}
         className="inline-flex items-center gap-1.5 rounded-full font-mono text-[12px] text-ink-2 hover:bg-surface-2 hover:text-ink active:scale-95 transition-[background-color,transform]"
         // Inline: the global `button` reset beats the Tailwind padding/border utilities.
-        style={{ padding: '8px 16px', boxShadow: 'inset 0 0 0 1px var(--rule)' }}
+        style={{ padding: '8px 16px', minHeight: 44, boxShadow: 'inset 0 0 0 1px var(--rule)' }}
       >
         {saved ? <BookmarkCheck size={13} /> : <Bookmark size={13} />}
         {saved ? 'Saved' : 'Save'}
@@ -226,7 +226,7 @@ export function StoryReader({ stories, story, onClose }: StoryReaderProps) {
           type="button"
           onClick={() => { haptic('soft'); onClose() }}
           aria-label="Close story"
-          className="flex h-10 w-10 items-center justify-center rounded-full text-ink-2 hover:bg-surface-2 transition-colors"
+          className="flex h-11 w-11 items-center justify-center rounded-full text-ink-2 hover:bg-surface-2 transition-colors"
         >
           <X size={20} />
         </button>
@@ -241,7 +241,7 @@ export function StoryReader({ stories, story, onClose }: StoryReaderProps) {
             onClick={() => { haptic('soft'); bookRef.current?.prev() }}
             disabled={storyIndex === 0}
             aria-label="Previous story"
-            className="flex h-10 w-10 items-center justify-center rounded-full text-ink-2 hover:bg-surface-2 disabled:opacity-30 transition-colors"
+            className="flex h-11 w-11 items-center justify-center rounded-full text-ink-2 hover:bg-surface-2 disabled:opacity-30 transition-colors"
           >
             <ChevronLeft size={20} />
           </button>
@@ -250,7 +250,7 @@ export function StoryReader({ stories, story, onClose }: StoryReaderProps) {
             onClick={() => { haptic('soft'); bookRef.current?.next() }}
             disabled={storyIndex >= stories.length - 1}
             aria-label="Next story"
-            className="flex h-10 w-10 items-center justify-center rounded-full text-ink-2 hover:bg-surface-2 disabled:opacity-30 transition-colors"
+            className="flex h-11 w-11 items-center justify-center rounded-full text-ink-2 hover:bg-surface-2 disabled:opacity-30 transition-colors"
           >
             <ChevronRight size={20} />
           </button>

@@ -27,7 +27,7 @@ export function ViewModeSwitch({ labels = 'always' }: {
           setPreference('pageEffects', value)
         }}
         className={[
-          'relative h-8 rounded-full font-medium transition-colors active:scale-95',
+          'relative h-11 rounded-full font-medium transition-colors active:scale-95',
           active ? '' : 'text-ink-3 hover:text-ink',
         ].join(' ')}
         // Inline, because global.css's unlayered `button { padding: 0; font: inherit }`
@@ -40,7 +40,7 @@ export function ViewModeSwitch({ labels = 'always' }: {
             from ever finishing its route exit, leaving both layouts mounted. */}
         <span
           aria-hidden
-          className="absolute inset-0 rounded-full transition-[opacity,transform] duration-200 ease-out"
+          className="absolute inset-x-0 inset-y-1.5 rounded-full transition-[opacity,transform] duration-200 ease-out"
           style={{
             background: 'var(--ink)',
             boxShadow: '0 1px 3px rgba(0,0,0,.25), inset 0 1px 0 rgba(255,255,255,.12)',
@@ -51,7 +51,7 @@ export function ViewModeSwitch({ labels = 'always' }: {
         <span
           className={[
             'relative flex h-full items-center justify-center gap-1.5',
-            labels === 'always' ? 'px-3' : 'w-8 sm:w-auto sm:px-3',
+            labels === 'always' ? 'px-3' : 'w-11 sm:w-auto sm:px-3',
           ].join(' ')}
         >
           <Icon size={15} aria-hidden />

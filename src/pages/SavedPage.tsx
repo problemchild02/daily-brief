@@ -103,7 +103,7 @@ export function SavedPage() {
                           target="_blank"
                           rel="noopener noreferrer"
                           aria-label="Open in new tab"
-                          className="hover:text-ink transition-colors"
+                          className="inline-flex h-11 w-11 shrink-0 items-center justify-center -my-2 hover:text-ink transition-colors"
                         >
                           <ExternalLink size={12} />
                         </a>
@@ -112,7 +112,7 @@ export function SavedPage() {
                           onClick={() => handleRemove(bm)}
                           aria-label="Remove bookmark"
                           aria-pressed
-                          className="hover:text-accent transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded"
+                          className="inline-flex h-11 w-11 shrink-0 items-center justify-center -my-2 hover:text-accent transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded"
                         >
                           <BookmarkCheck size={13} />
                         </button>

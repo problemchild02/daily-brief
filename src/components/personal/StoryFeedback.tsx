@@ -21,7 +21,7 @@ export function StoryFeedback({ story, compact = false }: { story: Story; compac
         onClick={() => { haptic(on ? 'soft' : 'select'); setFeedback(story, on ? null : dir) }}
         className="inline-flex items-center gap-1.5 rounded-full active:scale-95 transition-transform focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
         style={{
-          fontFamily: 'var(--font-mono)', fontSize: '12px', fontWeight: 500, padding: compact ? '4px 10px' : '6px 12px',
+          fontFamily: 'var(--font-mono)', fontSize: '12px', fontWeight: 500, padding: compact ? '4px 10px' : '6px 12px', minHeight: 44,
           background: on ? 'var(--accent)' : 'transparent', color: on ? 'var(--canvas)' : 'var(--ink-2)',
           boxShadow: on ? 'none' : 'inset 0 0 0 1px var(--rule)',
         }}

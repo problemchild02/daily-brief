@@ -275,7 +275,7 @@ export default function App() {
           'flex flex-col transition-[margin-left] duration-300',
           isPaperRoute ? 'h-[100dvh]' : 'min-h-screen',
           isDesktop ? (sidebarCollapsed || immersive ? 'ml-0' : 'ml-[240px]')
-            : isMedium ? (immersive ? 'ml-0' : 'ml-[calc(4rem+env(safe-area-inset-left))]')
+            : isMedium ? (immersive ? 'ml-0' : 'ml-16')
             : (immersive ? 'pb-0' : 'pb-20 short-landscape-pad'),
         ].join(' ')}>
 

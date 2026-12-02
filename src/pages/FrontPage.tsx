@@ -63,7 +63,7 @@ export function FrontPage() {
               key={section}
               href={`#section-${section}`}
               className={clsx(
-                'relative shrink-0 rounded-full px-3 py-1.5 transition-colors',
+                'relative inline-flex min-h-11 shrink-0 items-center rounded-full px-3 py-1.5 transition-colors',
                 isActive ? 'text-white' : 'text-ink-2 hover:text-ink',
               )}
               style={{

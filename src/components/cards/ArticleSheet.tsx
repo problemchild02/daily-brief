@@ -166,7 +166,7 @@ export function ArticleSheet({ story, onClose, isBookmarked, onBookmark }: Artic
             type="button"
             onClick={onClose}
             aria-label="Close article"
-            className="flex h-9 w-9 items-center justify-center rounded-lg text-ink-3 hover:bg-surface-2 hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent transition-colors"
+            className="flex h-11 w-11 items-center justify-center rounded-lg text-ink-3 hover:bg-surface-2 hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent transition-colors"
           >
             <X size={16} />
           </button>

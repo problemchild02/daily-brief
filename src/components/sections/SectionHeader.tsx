@@ -36,7 +36,7 @@ export function SectionHeader({
 
   return (
     <div className="mb-5">
-      <div className="flex items-center">
+      <div className="flex flex-wrap items-center gap-y-1">
         <h2
           id={`section-${category}`}
           className="type-kicker shrink-0"
@@ -45,9 +45,9 @@ export function SectionHeader({
           {cat.label}
         </h2>
 
-        <div className="flex-1 border-t border-rule mx-3" aria-hidden />
+        <div className="min-w-4 flex-1 border-t border-rule mx-3" aria-hidden />
 
-        <div className="flex items-center gap-3 shrink-0">
+        <div className="ml-auto flex items-center gap-3 shrink-0">
           {(hasFeedHealth || timeAgo) && (
             <div
               style={{ fontFamily: 'var(--font-mono)', fontSize: '12px' }}
@@ -78,7 +78,7 @@ export function SectionHeader({
               type="button"
               onClick={onToggleView}
               aria-label={viewMode === 'grid' ? 'Switch to list view' : 'Switch to grid view'}
-              className="text-ink-3 hover:text-ink transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded"
+              className="inline-flex h-11 w-11 shrink-0 items-center justify-center -my-2 text-ink-3 hover:text-ink transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded"
             >
               {viewMode === 'grid' ? <List size={14} /> : <LayoutGrid size={14} />}
             </button>

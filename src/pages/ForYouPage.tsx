@@ -68,7 +68,7 @@ function PickCard({ item, index }: { item: RankedStory; index?: number }) {
                   aria-label={label}
                   onClick={() => { haptic(on ? 'soft' : 'select'); setFeedback(story, on ? null : dir) }}
                   className="inline-flex items-center gap-1 rounded-full active:scale-95 transition-transform"
-                  style={{ fontFamily: 'var(--font-mono)', fontSize: '12px', padding: '3px 9px', background: on ? 'var(--accent)' : 'transparent', color: on ? 'var(--canvas)' : 'var(--ink-3)', boxShadow: on ? 'none' : 'inset 0 0 0 1px var(--rule)' }}
+                  style={{ fontFamily: 'var(--font-mono)', fontSize: '12px', padding: '3px 9px', minHeight: 44, background: on ? 'var(--accent)' : 'transparent', color: on ? 'var(--canvas)' : 'var(--ink-3)', boxShadow: on ? 'none' : 'inset 0 0 0 1px var(--rule)' }}
                 >
                   <Icon size={10} /> {label}
                 </button>
@@ -141,7 +141,7 @@ export function ForYouPage() {
               aria-selected={view === v.id}
               onClick={() => { haptic('select'); setView(v.id) }}
               className="rounded-full active:scale-95 transition-transform"
-              style={{ fontFamily: 'var(--font-mono)', fontSize: '12px', fontWeight: 500, padding: '6px 14px', background: view === v.id ? 'var(--accent)' : 'var(--surface-2)', color: view === v.id ? 'var(--canvas)' : 'var(--ink-2)' }}
+              style={{ fontFamily: 'var(--font-mono)', fontSize: '12px', fontWeight: 500, padding: '6px 14px', minHeight: 44, background: view === v.id ? 'var(--accent)' : 'var(--surface-2)', color: view === v.id ? 'var(--canvas)' : 'var(--ink-2)' }}
             >
               {v.id === 'picks' ? 'Top picks' : `I have ${v.label}`}
             </button>

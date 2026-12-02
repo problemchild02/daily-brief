@@ -76,7 +76,7 @@ export function BriefingOfTheDay({ briefing, loading = false }: BriefingOfTheDay
             type="button"
             onClick={handleRegenerate}
             disabled={regenStatus === 'running'}
-            className="mt-3 flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-2 text-ink-2 hover:text-ink transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
+            className="mt-3 flex min-h-11 items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-2 text-ink-2 hover:text-ink transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
             style={{ fontFamily: 'var(--font-mono)', fontSize: '12px' }}
           >
             <RefreshCw size={12} className={regenStatus === 'running' ? 'animate-spin' : ''} />
@@ -128,7 +128,7 @@ export function BriefingOfTheDay({ briefing, loading = false }: BriefingOfTheDay
               disabled={regenStatus === 'running'}
               aria-label="Regenerate briefing"
               className={clsx(
-                'flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg transition-colors',
+                'flex min-h-11 items-center gap-1.5 px-2.5 py-1.5 rounded-lg transition-colors',
                 'focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent',
                 regenStatus === 'running'
                   ? 'bg-surface-2 text-ink-3 cursor-not-allowed'

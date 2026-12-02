@@ -52,7 +52,7 @@ function RadioGroup<T extends string>({ value, options, onChange, name }: RadioG
           // background (its canvas-coloured text vanished) and no padding.
           style={{
             fontFamily: 'var(--font-mono)', fontSize: '12px', fontWeight: 500,
-            padding: '6px 12px',
+            padding: '6px 12px', minHeight: 44, minWidth: 44,
             background: value === opt.value ? 'var(--accent)' : 'var(--surface-2)',
             color: value === opt.value ? 'var(--canvas)' : 'var(--ink-2)',
           }}
@@ -97,7 +97,7 @@ function ThemePicker({ value, onChange }: { value: Theme; onChange: (v: Theme) =
             aria-checked={selected}
             onClick={() => { haptic('select'); onChange(t.value) }}
             className="flex flex-col items-center gap-1.5 rounded-xl active:scale-95 transition-transform focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
-            style={{ padding: 6, boxShadow: selected ? 'inset 0 0 0 2px var(--accent)' : 'inset 0 0 0 1px var(--rule)' }}
+            style={{ padding: 6, minWidth: 44, boxShadow: selected ? 'inset 0 0 0 2px var(--accent)' : 'inset 0 0 0 1px var(--rule)' }}
           >
             <span
               aria-hidden="true"
@@ -145,7 +145,7 @@ function LearnedRow() {
           onClick={() => { if (sure) { resetProfile(); setSure(false) } else setSure(true) }}
           onBlur={() => setSure(false)}
           className="mt-2 rounded-lg transition-colors active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
-          style={{ fontFamily: 'var(--font-mono)', fontSize: '12px', fontWeight: 500, padding: '6px 12px', background: sure ? 'var(--accent)' : 'var(--surface-2)', color: sure ? 'var(--canvas)' : 'var(--ink-2)' }}
+          style={{ fontFamily: 'var(--font-mono)', fontSize: '12px', fontWeight: 500, padding: '6px 12px', minHeight: 44, minWidth: 44, background: sure ? 'var(--accent)' : 'var(--surface-2)', color: sure ? 'var(--canvas)' : 'var(--ink-2)' }}
         >
           {sure ? 'Tap again to forget everything' : 'Forget what it learned'}
         </button>
@@ -316,7 +316,7 @@ export function SettingsSheet({ open, onClose }: SettingsSheetProps) {
             type="button"
             onClick={onClose}
             aria-label="Close settings"
-            className="flex h-9 w-9 items-center justify-center rounded-lg text-ink-3 hover:bg-surface-2 hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent transition-colors"
+            className="flex h-11 w-11 items-center justify-center rounded-lg text-ink-3 hover:bg-surface-2 hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent transition-colors"
           >
             <X size={16} />
           </button>
@@ -433,7 +433,7 @@ export function SettingsSheet({ open, onClose }: SettingsSheetProps) {
                 type="button"
                 onClick={() => { haptic('select'); onClose(); enterImmersive() }}
                 className="rounded-lg transition-colors active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
-                style={{ fontFamily: 'var(--font-mono)', fontSize: '12px', fontWeight: 500, padding: '6px 12px', background: 'var(--surface-2)', color: 'var(--ink-2)', alignSelf: 'flex-start' }}
+                style={{ fontFamily: 'var(--font-mono)', fontSize: '12px', fontWeight: 500, padding: '6px 12px', minHeight: 44, minWidth: 44, background: 'var(--surface-2)', color: 'var(--ink-2)', alignSelf: 'flex-start' }}
               >
                 Read full screen
               </button>
@@ -494,7 +494,6 @@ export function SettingsSheet({ open, onClose }: SettingsSheetProps) {
                       padding: '8px 36px 8px 10px',
                       color: 'var(--ink)',
                       width: '100%',
-                      outline: 'none',
                     }}
                     className="focus:border-accent transition-colors"
                     aria-label="GitHub personal access token"
@@ -503,7 +502,7 @@ export function SettingsSheet({ open, onClose }: SettingsSheetProps) {
                     type="button"
                     onClick={() => setShowPat(p => !p)}
                     aria-label={showPat ? 'Hide PAT' : 'Show PAT'}
-                    className="absolute right-2 top-1/2 -translate-y-1/2 text-ink-3 hover:text-ink transition-colors"
+                    className="hit-44 absolute right-2 top-1/2 -translate-y-1/2 text-ink-3 hover:text-ink transition-colors"
                   >
                     {showPat ? <EyeOff size={14} /> : <Eye size={14} />}
                   </button>

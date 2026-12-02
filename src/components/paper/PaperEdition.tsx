@@ -569,7 +569,7 @@ export function PaperEdition() {
             type="button"
             onClick={() => { haptic('select'); exitImmersive() }}
             aria-label="Exit full screen"
-            className="fixed right-2 z-50 flex h-9 w-9 items-center justify-center rounded-full text-ink-3 active:scale-90 transition-transform print:hidden"
+            className="fixed right-2 z-50 flex h-11 w-11 items-center justify-center rounded-full text-ink-3 active:scale-90 transition-transform print:hidden"
             style={{ top: 'max(8px, env(safe-area-inset-top))', background: 'color-mix(in srgb, var(--canvas) 80%, transparent)', backdropFilter: 'blur(6px)' }}
           >
             <Minimize2 size={16} />
@@ -589,7 +589,7 @@ export function PaperEdition() {
           onClick={() => { haptic('soft'); bookRef.current?.prev() }}
           disabled={current === 0}
           aria-label="Previous page"
-          className="flex h-10 w-10 items-center justify-center rounded-full text-ink-2 hover:bg-surface-2 active:scale-90 disabled:opacity-30 transition-[background-color,transform]"
+          className="flex h-11 min-w-11 shrink-0 items-center justify-center rounded-full text-ink-2 hover:bg-surface-2 active:scale-90 disabled:opacity-30 transition-[background-color,transform]"
         >
           <ChevronLeft size={20} />
         </button>
@@ -605,7 +605,7 @@ export function PaperEdition() {
             type="button"
             onClick={() => { haptic('select'); bookRef.current?.goTo(Math.max(0, contentsIndex)) }}
             aria-label="Contents"
-            className="ml-1 flex h-8 w-8 items-center justify-center rounded-full hover:bg-surface-2 hover:text-ink active:scale-90 transition-[background-color,transform]"
+            className="ml-1 flex h-11 min-w-11 shrink-0 items-center justify-center rounded-full hover:bg-surface-2 hover:text-ink active:scale-90 transition-[background-color,transform]"
           >
             <ListOrdered size={15} />
           </button>
@@ -613,7 +613,7 @@ export function PaperEdition() {
             type="button"
             onClick={() => { haptic('select'); enterImmersive() }}
             aria-label="Full screen reading"
-            className="flex h-8 w-8 items-center justify-center rounded-full hover:bg-surface-2 hover:text-ink active:scale-90 transition-[background-color,transform]"
+            className="flex h-11 min-w-11 shrink-0 items-center justify-center rounded-full hover:bg-surface-2 hover:text-ink active:scale-90 transition-[background-color,transform]"
           >
             <Maximize2 size={15} />
           </button>
@@ -624,7 +624,7 @@ export function PaperEdition() {
           onClick={() => { haptic('soft'); bookRef.current?.next() }}
           disabled={current >= pages.length - (spread ? 2 : 1)}
           aria-label="Next page"
-          className="flex h-10 w-10 items-center justify-center rounded-full text-ink-2 hover:bg-surface-2 active:scale-90 disabled:opacity-30 transition-[background-color,transform]"
+          className="flex h-11 min-w-11 shrink-0 items-center justify-center rounded-full text-ink-2 hover:bg-surface-2 active:scale-90 disabled:opacity-30 transition-[background-color,transform]"
         >
           <ChevronRight size={20} />
         </button>
