@@ -236,7 +236,7 @@ export function Card({ story, variant = 'standard', isBookmarked, onBookmark, id
       {practitionerBrief && <WhyItMatters text={practitionerBrief} label={story.noteKind === 'extract' ? 'Key points' : undefined} />}
 
       {/* Meta row — spec §7.2: "JetBrains Mono 11px, ink-3" */}
-      <footer className="font-mono text-[11px] text-ink-3 flex items-center justify-between mt-auto pt-1">
+      <footer className="font-mono text-xs text-ink-3 flex items-center justify-between mt-auto pt-1">
         <span>
           {source}
           {mins > 0 && <span aria-label={`${mins} minute read`}> · {mins} min</span>}

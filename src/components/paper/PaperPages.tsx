@@ -91,7 +91,7 @@ function Meta({ story }: { story: Story }) {
   const { rankedById } = useAppContext()
   const r = rankedById.get(story.id)
   return (
-    <p className="font-mono text-[11px] text-ink-3">
+    <p className="font-mono text-xs text-ink-3">
       {r?.isNew && <><span className="font-semibold" style={{ color: 'var(--accent)' }}>NEW</span> · </>}
       {r && r.developing > 0 && <><span className="font-semibold text-ink-2">DEVELOPING</span> · </>}
       {story.source}
@@ -108,7 +108,7 @@ export function PageShell({ folio, children }: { folio: ReactNode; children: Rea
       {/* A size container, so content can respond to the page's width rather
           than the screen's: one side of a laptop spread is phone-narrow. */}
       <div className="@container flex-1 px-5 pt-5 sm:px-7 sm:pt-7">{children}</div>
-      <footer className="ink mt-4 flex items-center justify-between border-t border-rule px-5 py-2.5 sm:px-7 font-mono text-[10px] uppercase tracking-[0.08em] text-ink-3">
+      <footer className="ink mt-4 flex items-center justify-between border-t border-rule px-5 py-2.5 sm:px-7 font-mono text-xs uppercase tracking-[0.08em] text-ink-3">
         {folio}
       </footer>
     </div>
@@ -141,7 +141,7 @@ export function FrontPageContent({ meta, briefing, onBulletOpen, bulletLimit, co
   return (
     <div className="flex flex-col gap-4">
       <header className="ink border-b-2 border-ink pb-3 text-center">
-        <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-ink-3">
+        <p className="font-mono text-xs uppercase tracking-[0.14em] text-ink-3">
           {meta?.editionNumber ? `Vol. 1 · Edition ${meta.editionNumber}` : 'Your morning paper'}
         </p>
         <h1
@@ -198,7 +198,7 @@ function BriefBullets({ bullets, start, onOpen }: {
               </span>
               <span>
                 {cat && (
-                  <span className="block type-kicker mb-0.5" style={{ color: `var(${cat.colorVar})`, fontSize: '10px' }}>
+                  <span className="block type-kicker mb-0.5" style={{ color: `var(${cat.colorVar})`, fontSize: '12px' }}>
                     {cat.label}
                   </span>
                 )}
@@ -266,7 +266,7 @@ export function ContentsContent({ entries, onGoTo, compact = false, tight = fals
                   <span className="min-w-0 flex-1 truncate font-display font-semibold text-ink" style={{ fontSize: 'calc(16px * var(--reading-scale))' }}>
                     {cat.label}
                   </span>
-                  <span className="shrink-0 font-mono text-[11px] text-ink-3 tabular-nums">p.{entry.page}</span>
+                  <span className="shrink-0 font-mono text-xs text-ink-3 tabular-nums">p.{entry.page}</span>
                 </Tappable>
               </li>
             )
@@ -297,7 +297,7 @@ export function ContentsContent({ entries, onGoTo, compact = false, tight = fals
                 <span className="min-w-0 flex-1">
                   <span className="block font-display font-semibold text-ink" style={{ fontSize: 'calc(17px * var(--reading-scale))' }}>
                     {cat.label}
-                    <span className="ml-2 font-mono text-[10px] font-normal text-ink-3">{entry.count} stories</span>
+                    <span className="ml-2 font-mono text-xs font-normal text-ink-3">{entry.count} stories</span>
                   </span>
                   {entry.lead && (
                     <span className={`mt-0.5 block font-reading text-ink-2 leading-snug ${tight ? 'line-clamp-1' : 'line-clamp-2'}`} style={{ fontSize: 'calc(13.5px * var(--reading-scale))' }}>
@@ -312,7 +312,7 @@ export function ContentsContent({ entries, onGoTo, compact = false, tight = fals
         })}
       </ol>
       {!tight && (
-        <p className="ink font-mono text-[10px] text-ink-3">
+        <p className="ink font-mono text-xs text-ink-3">
           Swipe or drag a corner to turn pages · tap a story to read it
         </p>
       )}
@@ -352,7 +352,7 @@ export function SectionContent({ section, stories, lead, leadFit = 'full', varia
           <h2 className="font-display font-bold text-ink leading-none tracking-[-0.02em]" style={{ fontSize: 'calc(30px * var(--reading-scale))' }}>
             {cat.label}
           </h2>
-          <p className="mt-1.5 font-mono text-[10px] uppercase tracking-[0.08em] text-ink-3">
+          <p className="mt-1.5 font-mono text-xs uppercase tracking-[0.08em] text-ink-3">
             {totalInSection} {totalInSection === 1 ? 'story' : 'stories'}
           </p>
         </header>
@@ -403,7 +403,7 @@ function LeadStory({ story, fit, onOpen, bare = false, measureAs, imageRatio }: 
       )}
       {firstImplication && fit !== 'minimal' && (
         <p className="mt-3 border-l-2 pl-3 font-reading text-ink line-clamp-3" style={{ borderColor: 'var(--accent)', fontSize: 'calc(14px * var(--reading-scale))', lineHeight: 1.55 }}>
-          <span className="type-kicker mr-1.5" style={{ color: 'var(--accent)', fontSize: '10px' }}>{story.noteKind === 'extract' ? 'Key points' : 'Why it matters'}</span>
+          <span className="type-kicker mr-1.5" style={{ color: 'var(--accent)', fontSize: '12px' }}>{story.noteKind === 'extract' ? 'Key points' : 'Why it matters'}</span>
           {firstImplication}
         </p>
       )}
@@ -431,7 +431,7 @@ function WhyTeaser({ text, lines, label = 'Why it matters' }: { text: string; li
       className={`mt-2.5 border-l-2 pl-3 font-reading text-ink ${lines === 3 ? 'line-clamp-3' : 'line-clamp-2'}`}
       style={{ borderColor: 'var(--accent)', fontSize: 'calc(13.5px * var(--reading-scale))', lineHeight: 1.5 }}
     >
-      <span className="type-kicker mr-1.5" style={{ color: 'var(--accent)', fontSize: '10px' }}>{label}</span>
+      <span className="type-kicker mr-1.5" style={{ color: 'var(--accent)', fontSize: '12px' }}>{label}</span>
       {text}
     </p>
   )

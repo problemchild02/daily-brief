@@ -69,7 +69,7 @@ export function SavedPage() {
             return (
               <section key={bucket} aria-label={bucket}>
                 <h2
-                  className="text-[11px] font-semibold uppercase tracking-[0.06em] mb-3"
+                  className="text-xs font-semibold uppercase tracking-[0.06em] mb-3"
                   style={{ fontFamily: 'var(--font-mono)', color: 'var(--ink-3)' }}
                 >
                   {bucket}
@@ -96,7 +96,7 @@ export function SavedPage() {
                       >
                         {bm.headline}
                       </a>
-                      <div className="font-mono text-[11px] text-ink-3 shrink-0 hidden sm:flex items-center gap-2">
+                      <div className="font-mono text-xs text-ink-3 shrink-0 hidden sm:flex items-center gap-2">
                         <span>{bm.source}</span>
                         <a
                           href={bm.url}

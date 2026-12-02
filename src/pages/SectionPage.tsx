@@ -18,7 +18,7 @@ export function SectionPage() {
   return (
     <div className="mx-auto max-w-7xl p-4 md:p-6 lg:p-8">
       <p
-        className="text-[11px] text-ink-3 mb-6 uppercase tracking-[0.06em]"
+        className="text-xs text-ink-3 mb-6 uppercase tracking-[0.06em]"
         style={{ fontFamily: 'var(--font-mono)' }}
       >
         <span style={{ color: `var(${CATEGORIES[catKey].colorVar})` }}>

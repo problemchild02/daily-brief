@@ -68,7 +68,7 @@ export function SectionDeck({
             type="button"
             onClick={retryFeeds}
             className="px-3 py-1.5 rounded-lg bg-surface-2 text-ink-2 hover:text-ink transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
-            style={{ fontFamily: 'var(--font-mono)', fontSize: '11px' }}
+            style={{ fontFamily: 'var(--font-mono)', fontSize: '12px' }}
           >
             Retry
           </button>

@@ -38,7 +38,7 @@ function PickCard({ item, index }: { item: RankedStory; index?: number }) {
             style={{ padding: 0 }}
           >
             <span className="type-kicker block" style={{ color: `var(${cat.colorVar})` }}>
-              {ranked.isNew && <span className="mr-1.5 rounded-sm px-1 py-px text-[9px]" style={{ background: 'var(--accent)', color: 'var(--canvas)' }}>NEW</span>}
+              {ranked.isNew && <span className="mr-1.5 rounded-sm px-1 py-px text-xs" style={{ background: 'var(--accent)', color: 'var(--canvas)' }}>NEW</span>}
               {cat.label}
             </span>
             <span
@@ -53,7 +53,7 @@ function PickCard({ item, index }: { item: RankedStory; index?: number }) {
               </span>
             )}
           </button>
-          <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1.5 font-mono text-[10px] text-ink-3">
+          <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1.5 font-mono text-xs text-ink-3">
             <span>{story.source} · {readMinutes(story)} min · {relativeTime(story.publishedAt)}</span>
             {ranked.reasons.length > 0 && <span className="text-ink-2">▸ {ranked.reasons.join(' · ')}</span>}
           </div>
@@ -68,7 +68,7 @@ function PickCard({ item, index }: { item: RankedStory; index?: number }) {
                   aria-label={label}
                   onClick={() => { haptic(on ? 'soft' : 'select'); setFeedback(story, on ? null : dir) }}
                   className="inline-flex items-center gap-1 rounded-full active:scale-95 transition-transform"
-                  style={{ fontFamily: 'var(--font-mono)', fontSize: '10px', padding: '3px 9px', background: on ? 'var(--accent)' : 'transparent', color: on ? 'var(--canvas)' : 'var(--ink-3)', boxShadow: on ? 'none' : 'inset 0 0 0 1px var(--rule)' }}
+                  style={{ fontFamily: 'var(--font-mono)', fontSize: '12px', padding: '3px 9px', background: on ? 'var(--accent)' : 'transparent', color: on ? 'var(--canvas)' : 'var(--ink-3)', boxShadow: on ? 'none' : 'inset 0 0 0 1px var(--rule)' }}
                 >
                   <Icon size={10} /> {label}
                 </button>
@@ -87,7 +87,7 @@ function Block({ icon: Icon, title, note, children }: { icon: typeof Sparkles; t
       <div className="mb-3 flex flex-wrap items-baseline gap-x-2 gap-y-0.5 border-b-2 border-ink pb-2">
         <Icon size={14} className="translate-y-0.5 text-ink-3" />
         <h2 className="font-display text-[19px] font-semibold text-ink">{title}</h2>
-        {note && <span className="w-full font-mono text-[10px] text-ink-3 sm:ml-auto sm:w-auto">{note}</span>}
+        {note && <span className="w-full font-mono text-xs text-ink-3 sm:ml-auto sm:w-auto">{note}</span>}
       </div>
       {children}
     </section>
@@ -119,7 +119,7 @@ export function ForYouPage() {
   return (
     <div className="mx-auto max-w-2xl px-4 py-8 sm:px-6">
       <h1 className="font-display text-[30px] font-bold leading-none tracking-[-0.02em] text-ink">For you</h1>
-      <p className="mt-2 font-mono text-[10px] leading-relaxed text-ink-3">
+      <p className="mt-2 font-mono text-xs leading-relaxed text-ink-3">
         {personalise
           ? <>Ranked for {lens === 'retail' ? 'a retail & Reliance angle' : 'a balanced legal desk'}, and by what you read. What it learns stays on this device. <Link to="/settings" className="underline">Settings</Link></>
           : <>Personal ranking is off, so the paper keeps the publisher's order. This page still shows what is new. Turn it on in Settings.</>}
@@ -141,7 +141,7 @@ export function ForYouPage() {
               aria-selected={view === v.id}
               onClick={() => { haptic('select'); setView(v.id) }}
               className="rounded-full active:scale-95 transition-transform"
-              style={{ fontFamily: 'var(--font-mono)', fontSize: '11px', fontWeight: 500, padding: '6px 14px', background: view === v.id ? 'var(--accent)' : 'var(--surface-2)', color: view === v.id ? 'var(--canvas)' : 'var(--ink-2)' }}
+              style={{ fontFamily: 'var(--font-mono)', fontSize: '12px', fontWeight: 500, padding: '6px 14px', background: view === v.id ? 'var(--accent)' : 'var(--surface-2)', color: view === v.id ? 'var(--canvas)' : 'var(--ink-2)' }}
             >
               {v.id === 'picks' ? 'Top picks' : `I have ${v.label}`}
             </button>
@@ -151,7 +151,7 @@ export function ForYouPage() {
           {(view === 'picks' ? picks : edition?.items ?? []).map((it, i) => <PickCard key={it.story.id} item={it} index={i + 1} />)}
         </ol>
         {view !== 'picks' && edition && edition.items.length === 0 && (
-          <p className="font-mono text-[11px] text-ink-3">Nothing fits that window yet.</p>
+          <p className="font-mono text-xs text-ink-3">Nothing fits that window yet.</p>
         )}
       </Block>
 

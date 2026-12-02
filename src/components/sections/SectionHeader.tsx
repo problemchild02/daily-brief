@@ -50,7 +50,7 @@ export function SectionHeader({
         <div className="flex items-center gap-3 shrink-0">
           {(hasFeedHealth || timeAgo) && (
             <div
-              style={{ fontFamily: 'var(--font-mono)', fontSize: '10px' }}
+              style={{ fontFamily: 'var(--font-mono)', fontSize: '12px' }}
               className="text-ink-3 flex items-center gap-2"
             >
               {hasFeedHealth && (

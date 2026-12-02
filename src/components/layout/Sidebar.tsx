@@ -110,7 +110,7 @@ export function Sidebar() {
           <Search size={16} />
           <span className="flex-1 text-left">Search</span>
           <kbd
-            className="font-mono text-[10px] text-ink-3 bg-surface-2 border border-rule rounded px-1.5 py-0.5"
+            className="font-mono text-xs text-ink-3 bg-surface-2 border border-rule rounded px-1.5 py-0.5"
             aria-label="Keyboard shortcut Command K"
           >
             ⌘K

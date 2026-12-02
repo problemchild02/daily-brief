@@ -39,7 +39,7 @@ export function WhyItMatters({ text, size = 'card', label = 'Why it matters' }: 
         className="block mb-2.5"
         style={{
           fontFamily: 'var(--font-mono)',
-          fontSize: large ? '12px' : '11px',
+          fontSize: '12px',
           fontWeight: 600,
           letterSpacing: '0.08em',
           textTransform: 'uppercase',
@@ -78,7 +78,7 @@ export function WhyItMatters({ text, size = 'card', label = 'Why it matters' }: 
                   background: 'var(--accent)',
                   color: 'var(--canvas)',
                   fontFamily: 'var(--font-mono)',
-                  fontSize: large ? '11px' : '10px',
+                  fontSize: large ? '12px' : '12px',
                   fontWeight: 600,
                   lineHeight: 1,
                 }}

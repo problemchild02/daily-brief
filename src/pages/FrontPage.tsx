@@ -68,7 +68,7 @@ export function FrontPage() {
               )}
               style={{
                 fontFamily: 'var(--font-mono)',
-                fontSize: '11px',
+                fontSize: '12px',
                 textTransform: 'uppercase',
                 letterSpacing: '0.04em',
               }}

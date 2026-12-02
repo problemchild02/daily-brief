@@ -179,7 +179,7 @@ export function ArticleSheet({ story, onClose, isBookmarked, onBookmark }: Artic
             {headline}
           </h2>
 
-          <footer className="font-mono text-[11px] text-ink-3 flex items-center gap-3">
+          <footer className="font-mono text-xs text-ink-3 flex items-center gap-3">
             <span>{source}</span>
             {mins > 0 && <span>{mins} min read</span>}
             {publishedAt && <time dateTime={publishedAt}>{timeAgo}</time>}

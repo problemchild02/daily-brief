@@ -85,7 +85,7 @@ export function CommandPalette({ open, onClose, stories, onSettingsOpen }: Comma
           style={{ fontFamily: 'var(--font-sans)' }}
         />
         <kbd
-          className="shrink-0 font-mono text-[11px] text-ink-3 bg-surface-2 border border-rule rounded px-1.5 py-0.5"
+          className="shrink-0 font-mono text-xs text-ink-3 bg-surface-2 border border-rule rounded px-1.5 py-0.5"
           aria-label="Press Escape to close"
         >
           esc
@@ -166,7 +166,7 @@ export function CommandPalette({ open, onClose, stories, onSettingsOpen }: Comma
                     >
                       {story.headline}
                     </p>
-                    <p className="text-[11px] text-ink-3 mt-0.5" style={{ fontFamily: 'var(--font-mono)' }}>
+                    <p className="text-xs text-ink-3 mt-0.5" style={{ fontFamily: 'var(--font-mono)' }}>
                       {story.source}
                     </p>
                   </div>

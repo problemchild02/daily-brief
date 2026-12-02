@@ -64,7 +64,7 @@ export function ListRow({ story, isBookmarked, onBookmark }: ListRowProps) {
       </button>
 
       {/* Meta */}
-      <div className="font-mono text-[11px] text-ink-3 shrink-0 hidden sm:flex items-center gap-2">
+      <div className="font-mono text-xs text-ink-3 shrink-0 hidden sm:flex items-center gap-2">
         <span>{source}</span>
         {timeAgo && (
           <>

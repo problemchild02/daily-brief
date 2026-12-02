@@ -80,7 +80,7 @@ function SavedRail({ bookmarksList }: { bookmarksList: BookmarkMeta[] }) {
         <p className="type-kicker text-ink-3">Saved</p>
         <Link
           to="/saved"
-          className="font-mono text-[10px] text-ink-3 hover:text-accent transition-colors"
+          className="font-mono text-xs text-ink-3 hover:text-accent transition-colors"
         >
           View all →
         </Link>
@@ -314,7 +314,7 @@ export default function App() {
                   the same switch). */}
               {isMainRoute && !paperMode && (
                 <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 pt-3 md:px-6 print:hidden">
-                  <p className="min-w-0 font-mono text-[10px] leading-snug text-ink-3">
+                  <p className="min-w-0 font-mono text-xs leading-snug text-ink-3">
                     {prefs.pageEffects === null && reducedMotion
                       ? 'Your phone asks for reduced motion, so pages scroll. Tap Flip to turn them like a paper.'
                       : ''}

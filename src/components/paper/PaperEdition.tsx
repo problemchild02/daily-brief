@@ -575,7 +575,7 @@ export function PaperEdition() {
             <Minimize2 size={16} />
           </button>
           <div
-            className="pointer-events-none fixed left-1/2 z-50 -translate-x-1/2 whitespace-nowrap font-mono text-[10px] tabular-nums text-ink-3 print:hidden"
+            className="pointer-events-none fixed left-1/2 z-50 -translate-x-1/2 whitespace-nowrap font-mono text-xs tabular-nums text-ink-3 print:hidden"
             style={{ bottom: 'max(4px, env(safe-area-inset-bottom))' }}
             aria-live="polite"
           >
@@ -593,7 +593,7 @@ export function PaperEdition() {
         >
           <ChevronLeft size={20} />
         </button>
-        <div className="flex min-w-0 items-center gap-2 font-mono text-[11px] text-ink-3" aria-live="polite">
+        <div className="flex min-w-0 items-center gap-2 font-mono text-xs text-ink-3" aria-live="polite">
           {here?.kind === 'section' && (
             <span aria-hidden className="h-1.5 w-1.5 rounded-full" style={{ background: `var(${CATEGORIES[here.section].colorVar})` }} />
           )}
