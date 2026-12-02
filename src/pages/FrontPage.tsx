@@ -7,9 +7,10 @@ import { CATEGORIES } from '../lib/categories'
 import { CATEGORY_KEYS } from '../lib/types'
 import { useAppContext } from '../contexts/AppContext'
 import type { CategoryKey } from '../lib/types'
+import { FeedErrorState } from '../components/layout/FeedStates'
 
 export function FrontPage() {
-  const { feeds, meta, briefing, loading } = useAppContext()
+  const { feeds, meta, briefing, loading, feedsError } = useAppContext()
   const [activeSection, setActiveSection] = useState<CategoryKey | null>(null)
 
   const orderedSections = (CATEGORY_KEYS as readonly CategoryKey[])
@@ -39,6 +40,8 @@ export function FrontPage() {
     return () => observer.disconnect()
   }, []) // eslint-disable-line react-hooks/exhaustive-deps
 
+  if (feedsError && !feeds && !loading) return <FeedErrorState />
+
   return (
     <div className="mx-auto max-w-7xl p-4 md:p-6 lg:p-8">
       {/* Briefing hero */}
@@ -63,12 +66,12 @@ export function FrontPage() {
               key={section}
               href={`#section-${section}`}
               className={clsx(
-                'relative shrink-0 rounded-full px-3 py-1.5 transition-colors',
+                'relative inline-flex min-h-11 shrink-0 items-center rounded-full px-3 py-1.5 transition-colors',
                 isActive ? 'text-white' : 'text-ink-2 hover:text-ink',
               )}
               style={{
                 fontFamily: 'var(--font-mono)',
-                fontSize: '11px',
+                fontSize: '12px',
                 textTransform: 'uppercase',
                 letterSpacing: '0.04em',
               }}

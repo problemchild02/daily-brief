@@ -18,5 +18,10 @@ export function useMediaQuery(query: string): boolean {
 }
 
 export function useIsDesktop(): boolean {
-  return useMediaQuery('(min-width: 900px)')
+  return useMediaQuery('(min-width: 840px)')
+}
+
+/** Medium window class (600-839px, e.g. iPad portrait): a 64px rail instead of the tab bar. */
+export function useIsMedium(): boolean {
+  return useMediaQuery('(min-width: 600px) and (max-width: 839.98px)')
 }

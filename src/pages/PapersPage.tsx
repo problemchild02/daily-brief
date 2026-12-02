@@ -2,14 +2,17 @@ import { FileText } from 'lucide-react'
 import { Card } from '../components/cards/Card'
 import { CATEGORY_KEYS } from '../lib/types'
 import { useAppContext } from '../contexts/AppContext'
+import { FeedErrorState, FeedSkeleton } from '../components/layout/FeedStates'
 import type { CategoryKey, Story } from '../lib/types'
 
 export function PapersPage() {
-  const { feeds, isBookmarked, toggleBookmark, onSettingsOpen } = useAppContext()
+  const { feeds, isBookmarked, toggleBookmark, onSettingsOpen, feedsError } = useAppContext()
 
   const paperStories: Story[] = feeds
     ? (CATEGORY_KEYS as readonly CategoryKey[]).flatMap(k => feeds.sections[k] ?? []).filter(s => s.fromPaper)
     : []
+
+  if (!feeds) return feedsError ? <FeedErrorState /> : <FeedSkeleton />
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
@@ -25,7 +28,7 @@ export function PapersPage() {
         <button
           type="button"
           onClick={onSettingsOpen}
-          className="shrink-0 flex items-center gap-2 px-4 py-2 rounded-lg bg-surface-2 text-ink-2 hover:text-ink hover:bg-rule transition-colors"
+          className="shrink-0 flex min-h-11 items-center gap-2 px-4 py-2 rounded-lg bg-surface-2 text-ink-2 hover:text-ink hover:bg-rule transition-colors"
           style={{ fontFamily: 'var(--font-sans)', fontSize: '13px', fontWeight: 500 }}
         >
           <FileText size={14} />
@@ -43,7 +46,7 @@ export function PapersPage() {
           <button
             type="button"
             onClick={onSettingsOpen}
-            className="mt-2 px-5 py-2.5 rounded-lg bg-accent text-canvas text-[13px] font-medium hover:opacity-90 transition-opacity"
+            className="mt-2 min-h-11 px-5 py-2.5 rounded-lg bg-accent text-canvas text-[13px] font-medium hover:opacity-90 transition-opacity"
             style={{ fontFamily: 'var(--font-sans)' }}
           >
             Open Settings

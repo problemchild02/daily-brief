@@ -51,8 +51,8 @@ function RadioGroup<T extends string>({ value, options, onChange, name }: RadioG
           // reset beats layered utilities, which left the selected option with no
           // background (its canvas-coloured text vanished) and no padding.
           style={{
-            fontFamily: 'var(--font-mono)', fontSize: '11px', fontWeight: 500,
-            padding: '6px 12px',
+            fontFamily: 'var(--font-mono)', fontSize: '12px', fontWeight: 500,
+            padding: '6px 12px', minHeight: 44, minWidth: 44,
             background: value === opt.value ? 'var(--accent)' : 'var(--surface-2)',
             color: value === opt.value ? 'var(--canvas)' : 'var(--ink-2)',
           }}
@@ -97,7 +97,7 @@ function ThemePicker({ value, onChange }: { value: Theme; onChange: (v: Theme) =
             aria-checked={selected}
             onClick={() => { haptic('select'); onChange(t.value) }}
             className="flex flex-col items-center gap-1.5 rounded-xl active:scale-95 transition-transform focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
-            style={{ padding: 6, boxShadow: selected ? 'inset 0 0 0 2px var(--accent)' : 'inset 0 0 0 1px var(--rule)' }}
+            style={{ padding: 6, minWidth: 44, boxShadow: selected ? 'inset 0 0 0 2px var(--accent)' : 'inset 0 0 0 1px var(--rule)' }}
           >
             <span
               aria-hidden="true"
@@ -111,7 +111,7 @@ function ThemePicker({ value, onChange }: { value: Theme; onChange: (v: Theme) =
               <span style={{ fontFamily: 'var(--font-display)', fontSize: '17px', lineHeight: 1, fontWeight: 600, color: t.value === 'auto' || t.value === 'clock' ? '#B8442A' : t.ink }}>Aa</span>
               <span style={{ height: 8, width: 8, borderRadius: 999, background: t.value === 'auto' || t.value === 'clock' ? '#8EA2FF' : t.accent }} />
             </span>
-            <span style={{ fontFamily: 'var(--font-mono)', fontSize: '10px', fontWeight: 500, color: selected ? 'var(--ink)' : 'var(--ink-3)' }}>
+            <span style={{ fontFamily: 'var(--font-mono)', fontSize: '12px', fontWeight: 500, color: selected ? 'var(--ink)' : 'var(--ink-3)' }}>
               {t.label}
             </span>
           </button>
@@ -130,22 +130,22 @@ function LearnedRow() {
     <SettingRow label="Learned">
       <div className="min-w-0 flex-1">
         {s.storiesRead === 0 && s.votes === 0 ? (
-          <p className="font-mono text-[11px] leading-relaxed text-ink-3">Nothing yet. The paper learns from the stories you open and stay with, and from More / Less like this.</p>
+          <p className="font-mono text-xs leading-relaxed text-ink-3">Nothing yet. The paper learns from the stories you open and stay with, and from More / Less like this.</p>
         ) : (
-          <ul className="space-y-1 font-mono text-[11px] leading-relaxed text-ink-2">
+          <ul className="space-y-1 font-mono text-xs leading-relaxed text-ink-2">
             <li>{s.storiesRead} {s.storiesRead === 1 ? 'story' : 'stories'} read{s.votes ? `, ${s.votes} ${s.votes === 1 ? 'vote' : 'votes'}` : ''}</li>
             {s.topTopics.length > 0 && <li>Leaning towards: {names(s.topTopics)}</li>}
             {s.topSections.length > 0 && <li>Sections you read: {names(s.topSections.map(k => (CATEGORIES as Record<string, { label: string }>)[k]?.label ?? k))}</li>}
             {s.fewer.length > 0 && <li>Showing less of: {names(s.fewer)}</li>}
           </ul>
         )}
-        <p className="mt-2 font-mono text-[10px] leading-relaxed text-ink-3">Stays on this device. Each device learns on its own.</p>
+        <p className="mt-2 font-mono text-xs leading-relaxed text-ink-3">Stays on this device. Each device learns on its own.</p>
         <button
           type="button"
           onClick={() => { if (sure) { resetProfile(); setSure(false) } else setSure(true) }}
           onBlur={() => setSure(false)}
           className="mt-2 rounded-lg transition-colors active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
-          style={{ fontFamily: 'var(--font-mono)', fontSize: '11px', fontWeight: 500, padding: '6px 12px', background: sure ? 'var(--accent)' : 'var(--surface-2)', color: sure ? 'var(--canvas)' : 'var(--ink-2)' }}
+          style={{ fontFamily: 'var(--font-mono)', fontSize: '12px', fontWeight: 500, padding: '6px 12px', minHeight: 44, minWidth: 44, background: sure ? 'var(--accent)' : 'var(--surface-2)', color: sure ? 'var(--canvas)' : 'var(--ink-2)' }}
         >
           {sure ? 'Tap again to forget everything' : 'Forget what it learned'}
         </button>
@@ -159,7 +159,7 @@ function SettingRow({ label, children }: { label: string; children: React.ReactN
     <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4 py-3 border-b border-rule last:border-0">
       <span
         className="shrink-0 sm:w-28"
-        style={{ fontFamily: 'var(--font-mono)', fontSize: '11px', fontWeight: 500, color: 'var(--ink-3)', letterSpacing: '0.06em', textTransform: 'uppercase' }}
+        style={{ fontFamily: 'var(--font-mono)', fontSize: '12px', fontWeight: 500, color: 'var(--ink-3)', letterSpacing: '0.06em', textTransform: 'uppercase' }}
       >
         {label}
       </span>
@@ -172,7 +172,7 @@ function SectionLabel({ children }: { children: React.ReactNode }) {
   return (
     <p
       className="mt-6 mb-2 first:mt-0"
-      style={{ fontFamily: 'var(--font-mono)', fontSize: '10px', fontWeight: 600, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--ink-3)' }}
+      style={{ fontFamily: 'var(--font-mono)', fontSize: '12px', fontWeight: 600, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--ink-3)' }}
     >
       {children}
     </p>
@@ -316,7 +316,7 @@ export function SettingsSheet({ open, onClose }: SettingsSheetProps) {
             type="button"
             onClick={onClose}
             aria-label="Close settings"
-            className="flex h-9 w-9 items-center justify-center rounded-lg text-ink-3 hover:bg-surface-2 hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent transition-colors"
+            className="flex h-11 w-11 items-center justify-center rounded-lg text-ink-3 hover:bg-surface-2 hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent transition-colors"
           >
             <X size={16} />
           </button>
@@ -433,7 +433,7 @@ export function SettingsSheet({ open, onClose }: SettingsSheetProps) {
                 type="button"
                 onClick={() => { haptic('select'); onClose(); enterImmersive() }}
                 className="rounded-lg transition-colors active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
-                style={{ fontFamily: 'var(--font-mono)', fontSize: '11px', fontWeight: 500, padding: '6px 12px', background: 'var(--surface-2)', color: 'var(--ink-2)', alignSelf: 'flex-start' }}
+                style={{ fontFamily: 'var(--font-mono)', fontSize: '12px', fontWeight: 500, padding: '6px 12px', minHeight: 44, minWidth: 44, background: 'var(--surface-2)', color: 'var(--ink-2)', alignSelf: 'flex-start' }}
               >
                 Read full screen
               </button>
@@ -461,12 +461,12 @@ export function SettingsSheet({ open, onClose }: SettingsSheetProps) {
               />
             </SettingRow>
             {!hapticsSupported() && (
-              <p className="pb-3" style={{ fontFamily: 'var(--font-mono)', fontSize: '10px', color: 'var(--ink-3)', lineHeight: 1.5 }}>
+              <p className="pb-3" style={{ fontFamily: 'var(--font-mono)', fontSize: '12px', color: 'var(--ink-3)', lineHeight: 1.5 }}>
                 This browser can't vibrate (iPhone browsers don't allow it), so haptics only work on Android.
               </p>
             )}
             {reducedMotion && prefs.pageEffects === null && (
-              <p className="pb-3" style={{ fontFamily: 'var(--font-mono)', fontSize: '10px', color: 'var(--ink-3)', lineHeight: 1.5 }}>
+              <p className="pb-3" style={{ fontFamily: 'var(--font-mono)', fontSize: '12px', color: 'var(--ink-3)', lineHeight: 1.5 }}>
                 Your device asks for reduced motion, so pages scroll by default. Choose Flip pages to turn them anyway.
               </p>
             )}
@@ -494,7 +494,6 @@ export function SettingsSheet({ open, onClose }: SettingsSheetProps) {
                       padding: '8px 36px 8px 10px',
                       color: 'var(--ink)',
                       width: '100%',
-                      outline: 'none',
                     }}
                     className="focus:border-accent transition-colors"
                     aria-label="GitHub personal access token"
@@ -503,7 +502,7 @@ export function SettingsSheet({ open, onClose }: SettingsSheetProps) {
                     type="button"
                     onClick={() => setShowPat(p => !p)}
                     aria-label={showPat ? 'Hide PAT' : 'Show PAT'}
-                    className="absolute right-2 top-1/2 -translate-y-1/2 text-ink-3 hover:text-ink transition-colors"
+                    className="hit-44 absolute right-2 top-1/2 -translate-y-1/2 text-ink-3 hover:text-ink transition-colors"
                   >
                     {showPat ? <EyeOff size={14} /> : <Eye size={14} />}
                   </button>
@@ -514,7 +513,7 @@ export function SettingsSheet({ open, onClose }: SettingsSheetProps) {
             <div className="py-3">
               <p
                 className="mb-3"
-                style={{ fontFamily: 'var(--font-mono)', fontSize: '10px', color: 'var(--ink-3)', lineHeight: 1.5 }}
+                style={{ fontFamily: 'var(--font-mono)', fontSize: '12px', color: 'var(--ink-3)', lineHeight: 1.5 }}
               >
                 Needs <code>workflow</code> scope. Stored locally in your browser only.
               </p>
@@ -541,12 +540,12 @@ export function SettingsSheet({ open, onClose }: SettingsSheetProps) {
                 </button>
 
                 {workflowStatus === 'ok' && (
-                  <span style={{ fontFamily: 'var(--font-mono)', fontSize: '11px', color: 'var(--ink-3)' }}>
+                  <span style={{ fontFamily: 'var(--font-mono)', fontSize: '12px', color: 'var(--ink-3)' }}>
                     Triggered ✓
                   </span>
                 )}
                 {workflowStatus === 'error' && (
-                  <span style={{ fontFamily: 'var(--font-mono)', fontSize: '11px', color: '#c0392b' }}>
+                  <span style={{ fontFamily: 'var(--font-mono)', fontSize: '12px', color: '#c0392b' }}>
                     {workflowError || 'Failed — check PAT scope.'}
                   </span>
                 )}
@@ -615,7 +614,7 @@ export function SettingsSheet({ open, onClose }: SettingsSheetProps) {
             {pdfName && (
               <p
                 className="mt-2"
-                style={{ fontFamily: 'var(--font-mono)', fontSize: '11px', color: 'var(--ink-3)' }}
+                style={{ fontFamily: 'var(--font-mono)', fontSize: '12px', color: 'var(--ink-3)' }}
               >
                 Selected: {pdfName}
               </p>

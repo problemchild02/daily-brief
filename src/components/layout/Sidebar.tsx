@@ -13,7 +13,7 @@ import type { CategoryKey } from '../../lib/types'
 
 
 const navItem = (active: boolean) => clsx(
-  'flex items-center gap-3 px-3 py-2.5 rounded-lg w-full transition-colors',
+  'flex min-h-11 items-center gap-3 px-3 py-2.5 rounded-lg w-full transition-colors',
   active
     ? 'bg-accent/10 text-accent'
     : 'text-ink-2 hover:bg-surface-2 hover:text-ink',
@@ -68,7 +68,7 @@ export function Sidebar() {
           <button
             type="button"
             onClick={() => setSectionsOpen(v => !v)}
-            className="flex items-center justify-between px-3 py-2.5 rounded-lg w-full text-ink-2 hover:bg-surface-2 hover:text-ink transition-colors"
+            className="flex min-h-11 items-center justify-between px-3 py-2.5 rounded-lg w-full text-ink-2 hover:bg-surface-2 hover:text-ink transition-colors"
             style={NAV_STYLE}
           >
             <span>Sections</span>
@@ -84,7 +84,7 @@ export function Sidebar() {
                   key={key}
                   to={`/sections/${key}`}
                   className={({ isActive }) => clsx(
-                    'flex items-center gap-2 px-2.5 py-2 rounded-md w-full transition-colors',
+                    'flex min-h-11 items-center gap-2 px-2.5 py-2 rounded-md w-full transition-colors',
                     isActive ? 'text-accent' : 'text-ink-3 hover:text-ink',
                   )}
                   style={{ fontFamily: 'var(--font-sans)', fontSize: '12px' }}
@@ -110,7 +110,7 @@ export function Sidebar() {
           <Search size={16} />
           <span className="flex-1 text-left">Search</span>
           <kbd
-            className="font-mono text-[10px] text-ink-3 bg-surface-2 border border-rule rounded px-1.5 py-0.5"
+            className="font-mono text-xs text-ink-3 bg-surface-2 border border-rule rounded px-1.5 py-0.5"
             aria-label="Keyboard shortcut Command K"
           >
             ⌘K

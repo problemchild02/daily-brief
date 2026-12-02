@@ -21,7 +21,7 @@ export function StoryFeedback({ story, compact = false }: { story: Story; compac
         onClick={() => { haptic(on ? 'soft' : 'select'); setFeedback(story, on ? null : dir) }}
         className="inline-flex items-center gap-1.5 rounded-full active:scale-95 transition-transform focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
         style={{
-          fontFamily: 'var(--font-mono)', fontSize: '11px', fontWeight: 500, padding: compact ? '4px 10px' : '6px 12px',
+          fontFamily: 'var(--font-mono)', fontSize: '12px', fontWeight: 500, padding: compact ? '4px 10px' : '6px 12px', minHeight: 44,
           background: on ? 'var(--accent)' : 'transparent', color: on ? 'var(--canvas)' : 'var(--ink-2)',
           boxShadow: on ? 'none' : 'inset 0 0 0 1px var(--rule)',
         }}
@@ -34,7 +34,7 @@ export function StoryFeedback({ story, compact = false }: { story: Story; compac
   return (
     <div className="ink mt-4 flex flex-col gap-2">
       {personalise && reasons.length > 0 && (
-        <p className="font-mono text-[10px] text-ink-3">Here because: {reasons.join(' · ')}</p>
+        <p className="font-mono text-xs text-ink-3">Here because: {reasons.join(' · ')}</p>
       )}
       <div className="flex flex-wrap items-center gap-2" role="group" aria-label="Tell the paper what you think of this story">
         {btn(1, 'More like this', ThumbsUp)}

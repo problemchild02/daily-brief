@@ -69,7 +69,7 @@ export function SavedPage() {
             return (
               <section key={bucket} aria-label={bucket}>
                 <h2
-                  className="text-[11px] font-semibold uppercase tracking-[0.06em] mb-3"
+                  className="text-xs font-semibold uppercase tracking-[0.06em] mb-3"
                   style={{ fontFamily: 'var(--font-mono)', color: 'var(--ink-3)' }}
                 >
                   {bucket}
@@ -96,14 +96,14 @@ export function SavedPage() {
                       >
                         {bm.headline}
                       </a>
-                      <div className="font-mono text-[11px] text-ink-3 shrink-0 hidden sm:flex items-center gap-2">
+                      <div className="font-mono text-xs text-ink-3 shrink-0 hidden sm:flex items-center gap-2">
                         <span>{bm.source}</span>
                         <a
                           href={bm.url}
                           target="_blank"
                           rel="noopener noreferrer"
                           aria-label="Open in new tab"
-                          className="hover:text-ink transition-colors"
+                          className="inline-flex h-11 w-11 shrink-0 items-center justify-center -my-2 hover:text-ink transition-colors"
                         >
                           <ExternalLink size={12} />
                         </a>
@@ -112,7 +112,7 @@ export function SavedPage() {
                           onClick={() => handleRemove(bm)}
                           aria-label="Remove bookmark"
                           aria-pressed
-                          className="hover:text-accent transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded"
+                          className="inline-flex h-11 w-11 shrink-0 items-center justify-center -my-2 hover:text-accent transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded"
                         >
                           <BookmarkCheck size={13} />
                         </button>

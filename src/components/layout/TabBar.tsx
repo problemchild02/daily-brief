@@ -44,7 +44,7 @@ export function TabBar() {
                 onClick={tab.action}
                 aria-label={tab.label}
                 className={clsx(itemBase, 'text-ink-3 hover:text-ink')}
-                style={{ fontFamily: 'var(--font-sans)', fontSize: '10px', fontWeight: 500 }}
+                style={{ fontFamily: 'var(--font-sans)', fontSize: '12px', fontWeight: 500 }}
               >
                 <motion.div
                   className="flex flex-col items-center gap-1"
@@ -66,7 +66,7 @@ export function TabBar() {
                 itemBase,
                 isActive ? 'text-accent' : 'text-ink-3 hover:text-ink',
               )}
-              style={{ fontFamily: 'var(--font-sans)', fontSize: '10px', fontWeight: 500 }}
+              style={{ fontFamily: 'var(--font-sans)', fontSize: '12px', fontWeight: 500 }}
             >
               {({ isActive }) => (
                 <>

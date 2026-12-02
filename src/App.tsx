@@ -8,6 +8,8 @@ import { markOpened, useRankEpoch, useRankProfile } from './hooks/useProfile'
 import { rankSections } from './lib/ranking'
 import { ForYouPage } from './pages/ForYouPage'
 import { TabBar } from './components/layout/TabBar'
+import { Rail } from './components/layout/Rail'
+import { FeedGate, OfflineBanner } from './components/layout/FeedStates'
 import { SettingsSheet } from './components/layout/SettingsSheet'
 import { ArticleSheet } from './components/cards/ArticleSheet'
 import { PaperEdition } from './components/paper/PaperEdition'
@@ -22,7 +24,7 @@ import { PapersPage } from './pages/PapersPage'
 import { AppContext } from './contexts/AppContext'
 import { useDensity } from './hooks/useDensity'
 import { useBookmarks } from './hooks/useBookmarks'
-import { useIsDesktop, useMediaQuery } from './hooks/useMediaQuery'
+import { useIsDesktop, useIsMedium, useMediaQuery } from './hooks/useMediaQuery'
 import { usePaperMode, usePreferences, usePrefersReducedMotion } from './hooks/usePreferences'
 import { ViewModeSwitch } from './components/paper/ViewModeSwitch'
 import { CATEGORIES } from './lib/categories'
@@ -80,7 +82,7 @@ function SavedRail({ bookmarksList }: { bookmarksList: BookmarkMeta[] }) {
         <p className="type-kicker text-ink-3">Saved</p>
         <Link
           to="/saved"
-          className="font-mono text-[10px] text-ink-3 hover:text-accent transition-colors"
+          className="font-mono text-xs text-ink-3 hover:text-accent transition-colors"
         >
           View all →
         </Link>
@@ -143,6 +145,7 @@ export default function App() {
   const { density } = useDensity()
   const { toggle: toggleBookmark, isBookmarked, bookmarksList } = useBookmarks()
   const isDesktop = useIsDesktop()
+  const isMedium = useIsMedium()
   // Laptop breakpoint (≥1024px, matches Tailwind's `lg:`) — at this width the
   // markets/weather strip moves out of the top bar and into a permanent aux rail
   // instead. Gated in JS (not just CSS) so the strip and rail never both mount at
@@ -267,11 +270,14 @@ export default function App() {
     }}>
       <div className={isPaperRoute ? 'h-[100dvh] overflow-hidden bg-canvas text-ink font-sans' : 'min-h-screen bg-canvas text-ink font-sans'}>
         {isDesktop && !immersive && <Sidebar />}
+        {isMedium && !immersive && <Rail />}
 
         <div className={[
           'flex flex-col transition-[margin-left] duration-300',
           isPaperRoute ? 'h-[100dvh]' : 'min-h-screen',
-          isDesktop ? (sidebarCollapsed || immersive ? 'ml-0' : 'ml-[240px]') : (immersive ? 'pb-0' : 'pb-20 short-landscape-pad'),
+          isDesktop ? (sidebarCollapsed || immersive ? 'ml-0' : 'ml-[240px]')
+            : isMedium ? (immersive ? 'ml-0' : 'ml-16')
+            : (immersive ? 'pb-0' : 'pb-20 short-landscape-pad'),
         ].join(' ')}>
 
           {/* Masthead hidden in print. `contents` (not a plain block wrapper) is
@@ -292,6 +298,8 @@ export default function App() {
               forceCompact={isPaperRoute}
             />
           </div>}
+
+          {!immersive && <OfflineBanner />}
 
           {/* Info strip — mobile/tablet only; hidden in print. Below 1024px the
               markets/weather strip scrolls horizontally instead of stacking
@@ -314,7 +322,7 @@ export default function App() {
                   the same switch). */}
               {isMainRoute && !paperMode && (
                 <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 pt-3 md:px-6 print:hidden">
-                  <p className="min-w-0 font-mono text-[10px] leading-snug text-ink-3">
+                  <p className="min-w-0 font-mono text-xs leading-snug text-ink-3">
                     {prefs.pageEffects === null && reducedMotion
                       ? 'Your phone asks for reduced motion, so pages scroll. Tap Flip to turn them like a paper.'
                       : ''}
@@ -339,8 +347,8 @@ export default function App() {
                   transition={{ duration: 0.18, ease: [0.2, 0.8, 0.2, 1] }}
                 >
                   <Routes location={location}>
-                    <Route path="/"                   element={paperMode ? <PaperEdition /> : <FrontPage />} />
-                    <Route path="/sections/:category" element={paperMode ? <PaperEdition /> : <SectionPage />} />
+                    <Route path="/"                   element={paperMode ? <FeedGate><PaperEdition /></FeedGate> : <FrontPage />} />
+                    <Route path="/sections/:category" element={paperMode ? <FeedGate><PaperEdition /></FeedGate> : <SectionPage />} />
                     <Route path="/for-you"            element={<ForYouPage />} />
                     <Route path="/saved"              element={<SavedPage />} />
                     <Route path="/papers"             element={<PapersPage />} />
@@ -381,7 +389,7 @@ export default function App() {
           </div>
         </div>
 
-        {!isDesktop && !immersive && <TabBar />}
+        {!isDesktop && !isMedium && !immersive && <TabBar />}
 
         <SettingsSheet open={settingsOpen} onClose={() => setSettingsOpen(false)} />
         <CommandPalette

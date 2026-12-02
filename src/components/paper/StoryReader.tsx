@@ -37,7 +37,7 @@ function StoryHead({ story }: { story: Story }) {
       >
         {story.headline}
       </h2>
-      <p className="ink mt-3 font-mono text-[11px] text-ink-3">
+      <p className="ink mt-3 font-mono text-xs text-ink-3">
         {story.source} · {mins} min read
         {story.publishedAt && <> · <time dateTime={story.publishedAt}>{relativeTime(story.publishedAt)}</time></>}
       </p>
@@ -46,9 +46,9 @@ function StoryHead({ story }: { story: Story }) {
           {story.facts.slice(0, 5).map((f, i) => (
             <li
               key={i}
-              className="inline-flex max-w-full items-baseline gap-1.5 rounded-full border border-rule bg-surface px-2.5 py-1 text-[11px] leading-tight"
+              className="inline-flex max-w-full items-baseline gap-1.5 rounded-full border border-rule bg-surface px-2.5 py-1 text-xs leading-tight"
             >
-              <span className="font-mono text-[9px] uppercase tracking-[0.1em] text-ink-3">{f.label}</span>
+              <span className="font-mono text-xs uppercase tracking-[0.1em] text-ink-3">{f.label}</span>
               <span className="truncate font-medium text-ink">{f.value}</span>
             </li>
           ))}
@@ -94,7 +94,7 @@ function StoryActions({ story }: { story: Story }) {
         aria-pressed={saved}
         className="inline-flex items-center gap-1.5 rounded-full font-mono text-[12px] text-ink-2 hover:bg-surface-2 hover:text-ink active:scale-95 transition-[background-color,transform]"
         // Inline: the global `button` reset beats the Tailwind padding/border utilities.
-        style={{ padding: '8px 16px', boxShadow: 'inset 0 0 0 1px var(--rule)' }}
+        style={{ padding: '8px 16px', minHeight: 44, boxShadow: 'inset 0 0 0 1px var(--rule)' }}
       >
         {saved ? <BookmarkCheck size={13} /> : <Bookmark size={13} />}
         {saved ? 'Saved' : 'Save'}
@@ -111,7 +111,7 @@ function StoryAnalysis({ story }: { story: Story }) {
         <div className="ink">
           <WhyItMatters text={brief} size="large" label={story.noteKind === 'extract' ? 'Key points' : undefined} />
           {story.enrichedBy && (
-            <p className="mt-2 font-mono text-[10px] text-ink-3">
+            <p className="mt-2 font-mono text-xs text-ink-3">
               {story.noteKind === 'extract'
                 ? 'Pulled from the article by the built-in engine (no AI available for this one) — the facts and figures, not an analysis.'
                 : story.enrichedBy === 'native'
@@ -226,11 +226,11 @@ export function StoryReader({ stories, story, onClose }: StoryReaderProps) {
           type="button"
           onClick={() => { haptic('soft'); onClose() }}
           aria-label="Close story"
-          className="flex h-10 w-10 items-center justify-center rounded-full text-ink-2 hover:bg-surface-2 transition-colors"
+          className="flex h-11 w-11 items-center justify-center rounded-full text-ink-2 hover:bg-surface-2 transition-colors"
         >
           <X size={20} />
         </button>
-        <div className="flex min-w-0 items-center gap-2 font-mono text-[11px] text-ink-3" aria-live="polite">
+        <div className="flex min-w-0 items-center gap-2 font-mono text-xs text-ink-3" aria-live="polite">
           <span aria-hidden className="h-1.5 w-1.5 shrink-0 rounded-full" style={{ background: `var(${cat.colorVar})` }} />
           <span className="truncate uppercase tracking-[0.06em]">{cat.label}</span>
           <span className="tabular-nums">{storyIndex + 1} / {stories.length}</span>
@@ -241,7 +241,7 @@ export function StoryReader({ stories, story, onClose }: StoryReaderProps) {
             onClick={() => { haptic('soft'); bookRef.current?.prev() }}
             disabled={storyIndex === 0}
             aria-label="Previous story"
-            className="flex h-10 w-10 items-center justify-center rounded-full text-ink-2 hover:bg-surface-2 disabled:opacity-30 transition-colors"
+            className="flex h-11 w-11 items-center justify-center rounded-full text-ink-2 hover:bg-surface-2 disabled:opacity-30 transition-colors"
           >
             <ChevronLeft size={20} />
           </button>
@@ -250,7 +250,7 @@ export function StoryReader({ stories, story, onClose }: StoryReaderProps) {
             onClick={() => { haptic('soft'); bookRef.current?.next() }}
             disabled={storyIndex >= stories.length - 1}
             aria-label="Next story"
-            className="flex h-10 w-10 items-center justify-center rounded-full text-ink-2 hover:bg-surface-2 disabled:opacity-30 transition-colors"
+            className="flex h-11 w-11 items-center justify-center rounded-full text-ink-2 hover:bg-surface-2 disabled:opacity-30 transition-colors"
           >
             <ChevronRight size={20} />
           </button>

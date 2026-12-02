@@ -215,7 +215,7 @@ export function Card({ story, variant = 'standard', isBookmarked, onBookmark, id
               target="_blank"
               rel="noopener noreferrer"
               onClick={stop}
-              className="inline-flex w-fit items-center gap-1.5 rounded-full border border-rule px-3 py-1.5 font-mono text-[12px] text-ink-2 transition-colors hover:border-accent hover:text-accent"
+              className="inline-flex min-h-11 w-fit items-center gap-1.5 rounded-full border border-rule px-3 py-1.5 font-mono text-[12px] text-ink-2 transition-colors hover:border-accent hover:text-accent"
             >
               Read full story at {source}
               <ExternalLink size={11} />
@@ -236,7 +236,7 @@ export function Card({ story, variant = 'standard', isBookmarked, onBookmark, id
       {practitionerBrief && <WhyItMatters text={practitionerBrief} label={story.noteKind === 'extract' ? 'Key points' : undefined} />}
 
       {/* Meta row — spec §7.2: "JetBrains Mono 11px, ink-3" */}
-      <footer className="font-mono text-[11px] text-ink-3 flex items-center justify-between mt-auto pt-1">
+      <footer className="font-mono text-xs text-ink-3 flex items-center justify-between mt-auto pt-1">
         <span>
           {source}
           {mins > 0 && <span aria-label={`${mins} minute read`}> · {mins} min</span>}
@@ -250,7 +250,7 @@ export function Card({ story, variant = 'standard', isBookmarked, onBookmark, id
             rel="noopener noreferrer"
             onClick={stop}
             aria-label={`Open ${headline} in new tab`}
-            className="hover:text-ink transition-colors"
+            className="inline-flex h-11 w-11 shrink-0 items-center justify-center -my-2 hover:text-ink transition-colors"
           >
             <ExternalLink size={13} />
           </a>
@@ -260,7 +260,7 @@ export function Card({ story, variant = 'standard', isBookmarked, onBookmark, id
               onClick={e => { stop(e); onBookmark() }}
               aria-label={isBookmarked ? 'Remove bookmark' : 'Bookmark this story'}
               aria-pressed={isBookmarked}
-              className="hover:text-accent transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded"
+              className="inline-flex h-11 w-11 shrink-0 items-center justify-center -my-2 hover:text-accent transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded"
               whileTap={{ scale: 0.85 }}
             >
               <AnimatePresence mode="wait" initial={false}>

@@ -66,7 +66,7 @@ export function Masthead({ meta, onSettingsOpen, onSearchOpen, onSidebarToggle, 
               type="button"
               onClick={onSidebarToggle}
               aria-label="Toggle sidebar"
-              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-ink-3 hover:bg-surface-2 hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent transition-colors"
+              className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg text-ink-3 hover:bg-surface-2 hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent transition-colors"
               whileTap={ICON_TAP}
             >
               <PanelLeft size={18} />

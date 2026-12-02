@@ -69,7 +69,7 @@ export function StoryArtFallback({ story, className = '', style, variant = 'hero
       </span>
       {variant === 'hero' && (
         <span
-          className="absolute bottom-2.5 right-3 max-w-[70%] truncate font-mono text-[10px] uppercase tracking-[0.12em]"
+          className="absolute bottom-2.5 right-3 max-w-[70%] truncate font-mono text-xs uppercase tracking-[0.12em]"
           style={{ color: c }}
         >
           {story.source}

@@ -64,7 +64,7 @@ export function ListRow({ story, isBookmarked, onBookmark }: ListRowProps) {
       </button>
 
       {/* Meta */}
-      <div className="font-mono text-[11px] text-ink-3 shrink-0 hidden sm:flex items-center gap-2">
+      <div className="font-mono text-xs text-ink-3 shrink-0 hidden sm:flex items-center gap-2">
         <span>{source}</span>
         {timeAgo && (
           <>
@@ -77,7 +77,7 @@ export function ListRow({ story, isBookmarked, onBookmark }: ListRowProps) {
           target="_blank"
           rel="noopener noreferrer"
           aria-label={`Open in new tab`}
-          className="hover:text-ink transition-colors"
+          className="inline-flex h-11 w-11 shrink-0 items-center justify-center -my-2 hover:text-ink transition-colors"
         >
           <ExternalLink size={12} />
         </a>
@@ -87,7 +87,7 @@ export function ListRow({ story, isBookmarked, onBookmark }: ListRowProps) {
             onClick={onBookmark}
             aria-label={isBookmarked ? 'Remove bookmark' : 'Bookmark this story'}
             aria-pressed={isBookmarked}
-            className="hover:text-accent transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded"
+            className="inline-flex h-11 w-11 shrink-0 items-center justify-center -my-2 hover:text-accent transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded"
             whileTap={{ scale: 0.85 }}
           >
             <AnimatePresence mode="wait" initial={false}>

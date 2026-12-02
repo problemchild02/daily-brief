@@ -120,7 +120,7 @@ export function ArticleNote({ storyId, sourceUrl, storyTitle }: ArticleNoteProps
         <span
           style={{
             fontFamily: 'var(--font-mono)',
-            fontSize: '11px',
+            fontSize: '12px',
             fontWeight: 500,
             letterSpacing: '0.08em',
             textTransform: 'uppercase',
@@ -134,7 +134,7 @@ export function ArticleNote({ storyId, sourceUrl, storyTitle }: ArticleNoteProps
           <span
             style={{
               fontFamily: 'var(--font-mono)',
-              fontSize: '10px',
+              fontSize: '12px',
               color: 'var(--ink-3)',
               lineHeight: 1,
             }}

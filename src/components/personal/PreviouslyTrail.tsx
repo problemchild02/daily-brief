@@ -21,7 +21,7 @@ export function PreviouslyTrail({ story }: { story: Story }) {
           const cat = CATEGORIES[it.section as CategoryKey]
           return (
             <li key={`${it.id}-${it.date}`} className="flex gap-3">
-              <span className="w-12 shrink-0 pt-0.5 font-mono text-[10px] uppercase tracking-[0.06em] text-ink-3">{fmt(it.date)}</span>
+              <span className="w-12 shrink-0 pt-0.5 font-mono text-xs uppercase tracking-[0.06em] text-ink-3">{fmt(it.date)}</span>
               <span className="min-w-0 flex-1">
                 <a
                   href={it.sourceUrl}
@@ -32,7 +32,7 @@ export function PreviouslyTrail({ story }: { story: Story }) {
                 >
                   {it.headline} <ExternalLink size={10} className="inline align-baseline opacity-60" />
                 </a>
-                <span className="block font-mono text-[10px] text-ink-3">
+                <span className="block font-mono text-xs text-ink-3">
                   {it.source}{cat ? ` · ${cat.label}` : ''}
                 </span>
               </span>

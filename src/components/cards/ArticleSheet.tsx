@@ -166,7 +166,7 @@ export function ArticleSheet({ story, onClose, isBookmarked, onBookmark }: Artic
             type="button"
             onClick={onClose}
             aria-label="Close article"
-            className="flex h-9 w-9 items-center justify-center rounded-lg text-ink-3 hover:bg-surface-2 hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent transition-colors"
+            className="flex h-11 w-11 items-center justify-center rounded-lg text-ink-3 hover:bg-surface-2 hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent transition-colors"
           >
             <X size={16} />
           </button>
@@ -179,7 +179,7 @@ export function ArticleSheet({ story, onClose, isBookmarked, onBookmark }: Artic
             {headline}
           </h2>
 
-          <footer className="font-mono text-[11px] text-ink-3 flex items-center gap-3">
+          <footer className="font-mono text-xs text-ink-3 flex items-center gap-3">
             <span>{source}</span>
             {mins > 0 && <span>{mins} min read</span>}
             {publishedAt && <time dateTime={publishedAt}>{timeAgo}</time>}
