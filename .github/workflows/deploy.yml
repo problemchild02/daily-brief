@@ -28,6 +28,10 @@ jobs:
       - run: npm ci
 
       - run: npm run build
+        env:
+          # Keystone Central reporter: empty unless set as repository variables (Settings > Variables). The report key is write-only and public by design.
+          KEYSTONE_CENTRAL_URL: ${{ vars.KEYSTONE_CENTRAL_URL }}
+          KEYSTONE_REPORT_KEY: ${{ vars.KEYSTONE_REPORT_KEY }}
 
       - name: Copy data files to dist
         run: |
