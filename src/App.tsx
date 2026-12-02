@@ -8,6 +8,7 @@ import { markOpened, useRankEpoch, useRankProfile } from './hooks/useProfile'
 import { rankSections } from './lib/ranking'
 import { ForYouPage } from './pages/ForYouPage'
 import { TabBar } from './components/layout/TabBar'
+import { Rail } from './components/layout/Rail'
 import { SettingsSheet } from './components/layout/SettingsSheet'
 import { ArticleSheet } from './components/cards/ArticleSheet'
 import { PaperEdition } from './components/paper/PaperEdition'
@@ -22,7 +23,7 @@ import { PapersPage } from './pages/PapersPage'
 import { AppContext } from './contexts/AppContext'
 import { useDensity } from './hooks/useDensity'
 import { useBookmarks } from './hooks/useBookmarks'
-import { useIsDesktop, useMediaQuery } from './hooks/useMediaQuery'
+import { useIsDesktop, useIsMedium, useMediaQuery } from './hooks/useMediaQuery'
 import { usePaperMode, usePreferences, usePrefersReducedMotion } from './hooks/usePreferences'
 import { ViewModeSwitch } from './components/paper/ViewModeSwitch'
 import { CATEGORIES } from './lib/categories'
@@ -143,6 +144,7 @@ export default function App() {
   const { density } = useDensity()
   const { toggle: toggleBookmark, isBookmarked, bookmarksList } = useBookmarks()
   const isDesktop = useIsDesktop()
+  const isMedium = useIsMedium()
   // Laptop breakpoint (≥1024px, matches Tailwind's `lg:`) — at this width the
   // markets/weather strip moves out of the top bar and into a permanent aux rail
   // instead. Gated in JS (not just CSS) so the strip and rail never both mount at
@@ -267,11 +269,14 @@ export default function App() {
     }}>
       <div className={isPaperRoute ? 'h-[100dvh] overflow-hidden bg-canvas text-ink font-sans' : 'min-h-screen bg-canvas text-ink font-sans'}>
         {isDesktop && !immersive && <Sidebar />}
+        {isMedium && !immersive && <Rail />}
 
         <div className={[
           'flex flex-col transition-[margin-left] duration-300',
           isPaperRoute ? 'h-[100dvh]' : 'min-h-screen',
-          isDesktop ? (sidebarCollapsed || immersive ? 'ml-0' : 'ml-[240px]') : (immersive ? 'pb-0' : 'pb-20 short-landscape-pad'),
+          isDesktop ? (sidebarCollapsed || immersive ? 'ml-0' : 'ml-[240px]')
+            : isMedium ? (immersive ? 'ml-0' : 'ml-[calc(4rem+env(safe-area-inset-left))]')
+            : (immersive ? 'pb-0' : 'pb-20 short-landscape-pad'),
         ].join(' ')}>
 
           {/* Masthead hidden in print. `contents` (not a plain block wrapper) is
@@ -381,7 +386,7 @@ export default function App() {
           </div>
         </div>
 
-        {!isDesktop && !immersive && <TabBar />}
+        {!isDesktop && !isMedium && !immersive && <TabBar />}
 
         <SettingsSheet open={settingsOpen} onClose={() => setSettingsOpen(false)} />
         <CommandPalette
