@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { Bookmark, BookmarkCheck, ExternalLink } from 'lucide-react'
 import { CATEGORIES } from '../lib/categories'
 import { useAppContext } from '../contexts/AppContext'
@@ -54,12 +55,19 @@ export function SavedPage() {
       </div>
 
       {bookmarksList.length === 0 ? (
-        <div className="flex flex-col items-center justify-center py-24 gap-4 text-center">
-          <Bookmark size={40} className="text-ink-3" strokeWidth={1.5} />
-          <p className="font-serif text-step-1 text-ink-2">No saved stories yet</p>
-          <p className="text-[14px] text-ink-3 max-w-xs" style={{ fontFamily: 'var(--font-sans)' }}>
-            Tap the bookmark icon on any story card to save it here.
+        <div className="mx-auto flex max-w-sm flex-col items-center gap-3 py-20 text-center">
+          <Bookmark size={36} className="text-ink-3" strokeWidth={1.5} aria-hidden />
+          <p className="font-serif text-step-1 text-ink-2">Nothing saved yet</p>
+          <p className="text-[14px] leading-relaxed text-ink-3" style={{ fontFamily: 'var(--font-sans)' }}>
+            Tap the bookmark on any story and it will wait for you here. Saved stories stay on this device only.
           </p>
+          <Link
+            to="/"
+            className="mt-2 inline-flex min-h-11 items-center rounded-lg bg-accent px-5 text-[14px] font-medium text-canvas transition-opacity hover:opacity-90"
+            style={{ fontFamily: 'var(--font-sans)' }}
+          >
+            Back to the front page
+          </Link>
         </div>
       ) : (
         <div className="space-y-10">
@@ -78,43 +86,51 @@ export function SavedPage() {
                   {items.map(bm => (
                     <article
                       key={bm.urlHash}
-                      className="flex items-center gap-3 border-b border-rule py-2.5 hover:bg-surface-2 px-1 -mx-1 rounded transition-colors"
+                      className="flex items-center gap-3 border-b border-rule px-1 -mx-1 py-3 transition-colors hover:bg-surface-2 sm:py-2.5"
                       style={{ minHeight: '52px' }}
                       aria-label={bm.headline}
                     >
                       <span
-                        className="type-kicker shrink-0 w-[5.5rem] text-right hidden sm:block"
+                        className="type-kicker hidden w-[5.5rem] shrink-0 text-right sm:block"
                         style={{ color: `var(${CATEGORIES[bm.category].colorVar})` }}
                       >
                         {CATEGORIES[bm.category].label}
                       </span>
-                      <a
-                        href={bm.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="flex-1 font-serif text-step-0 font-semibold text-ink hover:text-accent leading-snug"
-                      >
-                        {bm.headline}
-                      </a>
-                      <div className="font-mono text-xs text-ink-3 shrink-0 hidden sm:flex items-center gap-2">
-                        <span>{bm.source}</span>
+                      <div className="min-w-0 flex-1">
+                        {/* On a phone the section and source sit under the headline,
+                            so the remove button has somewhere to live. */}
+                        <p className="type-kicker mb-1 sm:hidden" style={{ color: `var(${CATEGORIES[bm.category].colorVar})` }}>
+                          {CATEGORIES[bm.category].label}
+                          <span className="font-mono font-normal normal-case tracking-normal text-ink-3"> · {bm.source}</span>
+                        </p>
+                        <a
+                          href={bm.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="font-serif text-step-0 font-semibold leading-snug text-ink hover:text-accent"
+                        >
+                          {bm.headline}
+                        </a>
+                      </div>
+                      <div className="flex shrink-0 items-center gap-2 font-mono text-xs text-ink-3">
+                        <span className="hidden sm:inline">{bm.source}</span>
                         <a
                           href={bm.url}
                           target="_blank"
                           rel="noopener noreferrer"
                           aria-label="Open in new tab"
-                          className="inline-flex h-11 w-11 shrink-0 items-center justify-center -my-2 hover:text-ink transition-colors"
+                          className="hidden h-11 w-11 shrink-0 items-center justify-center -my-2 transition-colors hover:text-ink sm:inline-flex"
                         >
                           <ExternalLink size={12} />
                         </a>
                         <button
                           type="button"
                           onClick={() => handleRemove(bm)}
-                          aria-label="Remove bookmark"
+                          aria-label={`Remove bookmark: ${bm.headline}`}
                           aria-pressed
-                          className="inline-flex h-11 w-11 shrink-0 items-center justify-center -my-2 hover:text-accent transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded"
+                          className="inline-flex h-11 w-11 shrink-0 items-center justify-center -my-2 rounded transition-colors hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
                         >
-                          <BookmarkCheck size={13} />
+                          <BookmarkCheck size={16} />
                         </button>
                       </div>
                     </article>

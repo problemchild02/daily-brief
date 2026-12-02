@@ -1,5 +1,5 @@
 import { useCallback, useState } from 'react'
-import { RefreshCw } from 'lucide-react'
+import { RefreshCw, Check, AlertCircle, Newspaper } from 'lucide-react'
 import { clsx } from 'clsx'
 import { CATEGORIES } from '../../lib/categories'
 import { relativeTime } from '../../lib/dateFormat'
@@ -10,24 +10,6 @@ import type { BriefingJson, CategoryKey } from '../../lib/types'
 interface BriefingOfTheDayProps {
   briefing: BriefingJson | null
   loading?: boolean
-}
-
-function CategoryDot({ category }: { category: CategoryKey }) {
-  const cat = CATEGORIES[category]
-  return (
-    <span
-      style={{
-        display: 'inline-block',
-        width: 8,
-        height: 8,
-        borderRadius: '50%',
-        background: `var(${cat.colorVar})`,
-        flexShrink: 0,
-        marginTop: 8,
-      }}
-      aria-hidden
-    />
-  )
 }
 
 type RegenerateStatus = 'idle' | 'running' | 'ok' | 'error'
@@ -56,47 +38,64 @@ export function BriefingOfTheDay({ briefing, loading = false }: BriefingOfTheDay
     return <BriefingSkeleton />
   }
 
-  // Empty state — briefing hasn't been generated yet
+  // Empty state: the brief is written by the refresh job, so say when it will appear.
   if (!hasBullets) {
     return (
-      <div className="col-span-full bg-surface border border-rule rounded-2xl p-4 md:p-6 lg:p-8 mb-2">
-        <div className="flex items-center justify-between mb-1">
-          <h2
-            className="font-display font-semibold text-ink"
-            style={{ fontSize: '28px', letterSpacing: '-0.02em', lineHeight: 1.1 }}
-          >
-            Today's Brief
-          </h2>
+      <section aria-labelledby="brief-title" className="col-span-full mb-2 rounded-2xl border border-rule bg-surface p-4 md:p-6 lg:p-8">
+        <div className="mb-4 border-t-[3px] border-ink" aria-hidden />
+        <h2
+          id="brief-title"
+          className="font-display font-semibold text-ink"
+          style={{ fontSize: 'var(--step-3)', letterSpacing: '-0.02em', lineHeight: 1.1 }}
+        >
+          Today's Brief
+        </h2>
+        <div className="mt-4 flex items-start gap-3 text-ink-3">
+          <Newspaper size={20} strokeWidth={1.5} className="mt-0.5 shrink-0" aria-hidden />
+          <p className="max-w-prose font-reading text-[15px] leading-relaxed text-ink-2">
+            Today's brief has not been written yet. It appears after the next refresh
+            {hasPat ? ', or you can write it now.' : '.'}
+          </p>
         </div>
-        <p className="font-mono text-[12px] text-ink-3 mt-2">
-          No briefing yet.{hasPat ? ' Click Regenerate to create one.' : ' Run the refresh workflow to generate today’s briefing.'}
-        </p>
         {hasPat && (
           <button
             type="button"
             onClick={handleRegenerate}
             disabled={regenStatus === 'running'}
-            className="mt-3 flex min-h-11 items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-2 text-ink-2 hover:text-ink transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
+            className="mt-4 inline-flex min-h-11 items-center gap-2 rounded-lg bg-surface-2 px-3.5 text-ink-2 transition-colors hover:text-ink disabled:cursor-not-allowed disabled:opacity-60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
             style={{ fontFamily: 'var(--font-mono)', fontSize: '12px' }}
           >
-            <RefreshCw size={12} className={regenStatus === 'running' ? 'animate-spin' : ''} />
-            {regenStatus === 'running' ? 'Triggering…' : 'Regenerate'}
+            <RefreshCw size={13} aria-hidden className={regenStatus === 'running' ? 'motion-safe:animate-spin' : ''} />
+            {regenStatus === 'running' ? 'Starting…' : 'Write it now'}
           </button>
         )}
-      </div>
+        <span role="status" className="sr-only">{regenStatus === 'ok' ? 'Started. The brief will appear after the next refresh.' : ''}</span>
+        {regenStatus === 'error' && (
+          <p role="alert" className="mt-3 flex items-center gap-1.5 font-mono text-xs text-accent">
+            <AlertCircle size={13} aria-hidden /> {regenError || 'That did not work. Try again in a minute.'}
+          </p>
+        )}
+      </section>
     )
   }
 
   const timeAgo = briefing.generatedAt ? relativeTime(briefing.generatedAt) : null
 
   return (
-    <div className="col-span-full bg-surface border border-rule rounded-2xl p-4 md:p-6 lg:p-8 mb-2">
+    <section aria-labelledby="brief-title" className="col-span-full mb-2 rounded-2xl border border-rule bg-surface p-4 md:p-6 lg:p-8">
+      {/* Newspaper double rule: heavy over hairline */}
+      <div aria-hidden>
+        <div className="border-t-[3px] border-ink" />
+        <div className="mt-[3px] border-t border-ink/60" />
+      </div>
+
       {/* Header */}
-      <div className="flex items-baseline justify-between mb-4">
+      <div className="mt-4 mb-5 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2">
         <div className="flex items-baseline gap-3">
           <h2
+            id="brief-title"
             className="font-display font-semibold text-ink"
-            style={{ fontSize: '28px', letterSpacing: '-0.02em', lineHeight: 1.1 }}
+            style={{ fontSize: 'var(--step-3)', letterSpacing: '-0.02em', lineHeight: 1.1 }}
           >
             Today's Brief
           </h2>
@@ -111,15 +110,13 @@ export function BriefingOfTheDay({ briefing, loading = false }: BriefingOfTheDay
         </div>
 
         {hasPat && (
-          <div className="flex items-center gap-2 shrink-0">
-            {regenStatus === 'ok' && (
-              <span style={{ fontFamily: 'var(--font-mono)', fontSize: '12px', color: 'var(--ink-3)' }}>
-                Triggered ✓
-              </span>
-            )}
+          <div className="flex shrink-0 items-center gap-2">
+            <span role="status" className="flex items-center gap-1 font-mono text-xs text-ink-3">
+              {regenStatus === 'ok' && (<><Check size={13} aria-hidden /> Started</>)}
+            </span>
             {regenStatus === 'error' && (
-              <span style={{ fontFamily: 'var(--font-mono)', fontSize: '12px', color: '#c0392b' }}>
-                {regenError || 'Failed'}
+              <span role="alert" className="flex items-center gap-1 font-mono text-xs text-accent">
+                <AlertCircle size={13} aria-hidden /> {regenError || 'Failed'}
               </span>
             )}
             <button
@@ -128,51 +125,65 @@ export function BriefingOfTheDay({ briefing, loading = false }: BriefingOfTheDay
               disabled={regenStatus === 'running'}
               aria-label="Regenerate briefing"
               className={clsx(
-                'flex min-h-11 items-center gap-1.5 px-2.5 py-1.5 rounded-lg transition-colors',
+                'flex min-h-11 items-center gap-1.5 rounded-lg px-2.5 py-1.5 transition-colors',
                 'focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent',
                 regenStatus === 'running'
-                  ? 'bg-surface-2 text-ink-3 cursor-not-allowed'
-                  : 'bg-surface-2 text-ink-2 hover:text-ink hover:bg-surface-2',
+                  ? 'cursor-not-allowed bg-surface-2 text-ink-3'
+                  : 'bg-surface-2 text-ink-2 hover:text-ink',
               )}
               style={{ fontFamily: 'var(--font-mono)', fontSize: '12px' }}
             >
-              <RefreshCw size={12} className={regenStatus === 'running' ? 'animate-spin' : ''} />
+              <RefreshCw size={12} aria-hidden className={regenStatus === 'running' ? 'motion-safe:animate-spin' : ''} />
               Regenerate
             </button>
           </div>
         )}
       </div>
 
-      {/* Editor's summary */}
+      {/* Editor's summary: the lede, set a size up from body copy */}
       {briefing.summary && (
         <p
-          className="mb-4 text-ink-2 md:max-w-prose"
-          style={{ fontFamily: 'var(--font-reading)', fontSize: '15px', lineHeight: 1.7 }}
+          className="mb-6 max-w-[var(--measure)] text-ink-2"
+          style={{ fontFamily: 'var(--font-reading)', fontSize: 'clamp(1rem, 0.97rem + 0.15vw, 1.0625rem)', lineHeight: 1.65 }}
         >
           {briefing.summary}
         </p>
       )}
 
-      {/* Bullets */}
-      <ol className="space-y-3">
-        {briefing.bullets.map((bullet, i) => (
-          <li key={i} className="flex items-start gap-3">
-            <CategoryDot category={bullet.category as CategoryKey} />
-            <a
-              href={bullet.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-ink hover:text-accent transition-colors leading-snug"
-              style={{ fontFamily: 'var(--font-serif)', fontSize: '17px' }}
-            >
-              <span className="mr-2" style={{ fontFamily: 'var(--font-serif)', fontSize: '20px', fontWeight: 600, color: 'var(--accent)', lineHeight: 1 }}>
-                {i + 1}.
+      {/* The five items: a hanging numeral, the section as a small label, then the line */}
+      <ol className="border-t border-rule">
+        {briefing.bullets.map((bullet, i) => {
+          const cat = CATEGORIES[bullet.category as CategoryKey]
+          return (
+            <li key={i} className="grid grid-cols-[2rem_1fr] gap-x-3 border-b border-rule py-4 last:border-b-0 last:pb-0 sm:grid-cols-[2.5rem_1fr] sm:gap-x-4">
+              <span
+                aria-hidden
+                className="font-display font-semibold tabular-nums"
+                style={{ fontSize: 'var(--step-2)', lineHeight: 1, color: 'var(--accent)' }}
+              >
+                {i + 1}
               </span>
-              {bullet.text}
-            </a>
-          </li>
-        ))}
+              <div className="min-w-0 max-w-[var(--measure)]">
+                {cat && (
+                  <p className="type-kicker mb-1.5" style={{ color: `var(${cat.colorVar})` }}>
+                    {cat.label}
+                  </p>
+                )}
+                <a
+                  href={bullet.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-ink underline decoration-transparent decoration-1 underline-offset-4 transition-colors hover:text-accent hover:decoration-current focus-visible:decoration-current"
+                  style={{ fontFamily: 'var(--font-serif)', fontSize: 'clamp(1.0625rem, 1.02rem + 0.2vw, 1.1875rem)', lineHeight: 1.4, fontWeight: 500 }}
+                >
+                  {bullet.text}
+                  <span className="sr-only"> (opens the story in a new tab)</span>
+                </a>
+              </div>
+            </li>
+          )
+        })}
       </ol>
-    </div>
+    </section>
   )
 }

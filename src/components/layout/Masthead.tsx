@@ -19,6 +19,19 @@ const IST_FORMATTER = new Intl.DateTimeFormat('en-IN', {
   timeZone: 'Asia/Kolkata',
 })
 
+// Short form for phones, where the full date was clipped by the icon buttons.
+const IST_SHORT = new Intl.DateTimeFormat('en-IN', {
+  weekday: 'short',
+  day: 'numeric',
+  month: 'short',
+  year: 'numeric',
+  timeZone: 'Asia/Kolkata',
+})
+
+function todayShortIST(): string {
+  return IST_SHORT.format(new Date())
+}
+
 function todayIST(): string {
   return IST_FORMATTER.format(new Date())
 }
@@ -110,9 +123,10 @@ export function Masthead({ meta, onSettingsOpen, onSearchOpen, onSidebarToggle, 
                 className="overflow-hidden"
               >
                 <p className="font-sans font-medium text-[13px] text-ink-3 mt-1.5 truncate">
-                  {todayIST()}
+                  <span className="sm:hidden">{todayShortIST()}</span>
+                  <span className="hidden sm:inline">{todayIST()}</span>
                   {editionLine && (
-                    <span className="ml-2 opacity-70">· {editionLine}</span>
+                    <span className="ml-2 hidden opacity-70 sm:inline">· {editionLine}</span>
                   )}
                 </p>
               </motion.div>

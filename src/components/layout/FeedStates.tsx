@@ -33,14 +33,15 @@ export function OfflineBanner() {
   )
 }
 
-export function StateMessage({ icon, title, children, action }: {
+export function StateMessage({ icon, title, children, action, alert = false }: {
+  alert?: boolean
   icon: ReactNode
   title: string
   children?: ReactNode
   action?: { label: string; onClick: () => void }
 }) {
   return (
-    <div role="status" className="mx-auto flex max-w-md flex-col items-center gap-3 px-6 py-16 text-center">
+    <div role={alert ? 'alert' : 'status'} className="mx-auto flex max-w-md flex-col items-center gap-3 px-6 py-16 text-center">
       <div className="text-ink-3" aria-hidden>{icon}</div>
       <p className="font-serif text-step-1 text-ink-2">{title}</p>
       {children && <p className="font-sans text-sm leading-relaxed text-ink-3">{children}</p>}
@@ -48,7 +49,7 @@ export function StateMessage({ icon, title, children, action }: {
         <button
           type="button"
           onClick={action.onClick}
-          className="mt-1 inline-flex min-h-11 items-center gap-2 rounded-lg bg-accent px-5 text-canvas hover:opacity-90 transition-opacity"
+          className="mt-1 inline-flex min-h-11 items-center gap-2 rounded-lg bg-accent px-5 text-canvas transition-opacity hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
           style={{ fontFamily: 'var(--font-sans)', fontSize: '14px', fontWeight: 500 }}
         >
           <RefreshCw size={14} aria-hidden />
@@ -64,6 +65,7 @@ export function FeedErrorState() {
   const online = useOnline()
   return (
     <StateMessage
+      alert
       icon={online ? <AlertTriangle size={40} strokeWidth={1.5} /> : <WifiOff size={40} strokeWidth={1.5} />}
       title={online ? 'The stories did not load' : 'You are offline'}
       action={{ label: 'Try again', onClick: retryFeeds }}

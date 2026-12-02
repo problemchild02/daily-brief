@@ -202,7 +202,7 @@ export function Card({ story, variant = 'standard', isBookmarked, onBookmark, id
             <p
               className={clsx(
                 'font-reading text-[15px] leading-[1.7] text-ink-2 md:max-w-prose',
-                isHero && 'first-letter:font-display first-letter:text-[2.75rem] first-letter:font-semibold first-letter:leading-[0.8] first-letter:float-left first-letter:mr-2 first-letter:mt-1 first-letter:text-ink',
+                isHero && 'first-letter:font-display first-letter:text-[3.4rem] first-letter:font-semibold first-letter:leading-[0.74] first-letter:float-left first-letter:mr-1 first-letter:mt-1.5 first-letter:text-ink',
               )}
             >
               {dek}
