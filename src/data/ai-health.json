@@ -1,59 +1,50 @@
 {
-  "updatedAt": "2026-12-01T16:29:33+00:00",
+  "updatedAt": "2026-12-02T03:14:30+00:00",
   "stories": 64,
   "notes": {
-    "reused": 21,
-    "native_note": 2,
-    "ai_note": 32,
+    "reused": 34,
+    "native_note": 5,
+    "ai_note": 17,
     "stale": 0,
     "extract": 0,
-    "no_note": 1
+    "no_note": 0
   },
   "providers": {
-    "anthropic": {
-      "answered": 0,
-      "rejected": 0,
-      "minorFlaws": 0,
-      "errors": 1,
-      "dead": "quota",
-      "lastError": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to u",
-      "lastAnsweredAt": null
-    },
     "gemini": {
       "answered": 0,
       "rejected": 0,
       "minorFlaws": 0,
-      "errors": 3,
-      "dead": "failures",
-      "lastError": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a",
+      "errors": 1,
+      "dead": null,
+      "lastError": "bad JSON: Unterminated string starting at: line 1 column 17 (char 16)",
       "lastAnsweredAt": "2026-11-30T19:38:44+00:00"
     },
     "github": {
       "answered": 0,
       "rejected": 0,
       "minorFlaws": 0,
-      "errors": 3,
-      "dead": "failures",
+      "errors": 1,
+      "dead": null,
       "lastError": "non-JSON reply (HTTP 200, text/plain, 4 bytes): b'OK\\r\\n'",
       "lastAnsweredAt": null
     },
     "groq": {
-      "answered": 33,
+      "answered": 17,
       "rejected": 1,
-      "minorFlaws": 3,
+      "minorFlaws": 0,
       "errors": 0,
       "dead": null,
       "lastError": null,
-      "lastAnsweredAt": "2026-12-01T16:29:33+00:00"
+      "lastAnsweredAt": "2026-12-02T03:14:30+00:00"
     },
     "openai": {
-      "answered": 4,
-      "rejected": 1,
-      "minorFlaws": 3,
+      "answered": 1,
+      "rejected": 0,
+      "minorFlaws": 0,
       "errors": 0,
       "dead": null,
       "lastError": null,
-      "lastAnsweredAt": "2026-12-01T16:29:33+00:00"
+      "lastAnsweredAt": "2026-12-02T03:14:30+00:00"
     }
   }
 }
