@@ -9,6 +9,7 @@ import { rankSections } from './lib/ranking'
 import { ForYouPage } from './pages/ForYouPage'
 import { TabBar } from './components/layout/TabBar'
 import { Rail } from './components/layout/Rail'
+import { FeedGate, OfflineBanner } from './components/layout/FeedStates'
 import { SettingsSheet } from './components/layout/SettingsSheet'
 import { ArticleSheet } from './components/cards/ArticleSheet'
 import { PaperEdition } from './components/paper/PaperEdition'
@@ -298,6 +299,8 @@ export default function App() {
             />
           </div>}
 
+          {!immersive && <OfflineBanner />}
+
           {/* Info strip — mobile/tablet only; hidden in print. Below 1024px the
               markets/weather strip scrolls horizontally instead of stacking
               vertically and pushing the news down the fold. */}
@@ -344,8 +347,8 @@ export default function App() {
                   transition={{ duration: 0.18, ease: [0.2, 0.8, 0.2, 1] }}
                 >
                   <Routes location={location}>
-                    <Route path="/"                   element={paperMode ? <PaperEdition /> : <FrontPage />} />
-                    <Route path="/sections/:category" element={paperMode ? <PaperEdition /> : <SectionPage />} />
+                    <Route path="/"                   element={paperMode ? <FeedGate><PaperEdition /></FeedGate> : <FrontPage />} />
+                    <Route path="/sections/:category" element={paperMode ? <FeedGate><PaperEdition /></FeedGate> : <SectionPage />} />
                     <Route path="/for-you"            element={<ForYouPage />} />
                     <Route path="/saved"              element={<SavedPage />} />
                     <Route path="/papers"             element={<PapersPage />} />

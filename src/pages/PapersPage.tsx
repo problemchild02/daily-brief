@@ -2,14 +2,17 @@ import { FileText } from 'lucide-react'
 import { Card } from '../components/cards/Card'
 import { CATEGORY_KEYS } from '../lib/types'
 import { useAppContext } from '../contexts/AppContext'
+import { FeedErrorState, FeedSkeleton } from '../components/layout/FeedStates'
 import type { CategoryKey, Story } from '../lib/types'
 
 export function PapersPage() {
-  const { feeds, isBookmarked, toggleBookmark, onSettingsOpen } = useAppContext()
+  const { feeds, isBookmarked, toggleBookmark, onSettingsOpen, feedsError } = useAppContext()
 
   const paperStories: Story[] = feeds
     ? (CATEGORY_KEYS as readonly CategoryKey[]).flatMap(k => feeds.sections[k] ?? []).filter(s => s.fromPaper)
     : []
+
+  if (!feeds) return feedsError ? <FeedErrorState /> : <FeedSkeleton />
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6">

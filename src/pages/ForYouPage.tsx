@@ -9,6 +9,7 @@ import { relativeTime } from '../lib/dateFormat'
 import { storyDek } from '../lib/storyText'
 import { buildEdition, dedupe, readMinutes, scoreStory, topPicks, type RankedStory } from '../lib/ranking'
 import { haptic } from '../lib/haptics'
+import { FeedErrorState, FeedSkeleton, StateMessage } from '../components/layout/FeedStates'
 
 type View = 'picks' | 5 | 10 | 20
 const VIEWS: { id: View; label: string }[] = [
@@ -96,7 +97,7 @@ function Block({ icon: Icon, title, note, children }: { icon: typeof Sparkles; t
 
 /** Everything the paper has worked out for this reader, on one scrolling page. */
 export function ForYouPage() {
-  const { feeds, threads, loading } = useAppContext()
+  const { feeds, threads, loading, feedsError } = useAppContext()
   const { personalise, lens } = usePreferences()
   const profile = useProfile()
   const [view, setView] = useState<View>('picks')
@@ -114,7 +115,10 @@ export function ForYouPage() {
   const edition = useMemo(() => (view === 'picks' ? null : buildEdition(items, view)), [items, view])
   const picks = useMemo(() => topPicks(items, 8), [items])
 
-  if (loading && !feeds) return <p className="px-6 py-16 text-center font-mono text-[12px] text-ink-3">Loading…</p>
+  if (!feeds) return feedsError ? <FeedErrorState /> : <FeedSkeleton />
+  if (!loading && items.length === 0) {
+    return <StateMessage icon={<Sparkles size={40} strokeWidth={1.5} />} title="Nothing to rank yet">The next refresh will bring stories; this page then fills with picks for you.</StateMessage>
+  }
 
   return (
     <div className="mx-auto max-w-2xl px-4 py-8 sm:px-6">
