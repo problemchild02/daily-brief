@@ -217,6 +217,35 @@ body {
   padding-right: env(safe-area-inset-right);
 }
 
+/* Voice input mic button (src/components/voice/MicButton.tsx). 44px target;
+   while listening it fills with the accent and gains a soft accent ring.
+   Transitions use --dur-fast and are cut by the reduced-motion rule above.
+   Tokens only. */
+.mic-btn {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  min-height: 44px;
+  border-radius: 9999px;
+  color: var(--ink-3);
+  background: transparent;
+  border: 1px solid var(--rule);
+  transition: background-color var(--dur-fast) var(--ease),
+              color var(--dur-fast) var(--ease),
+              border-color var(--dur-fast) var(--ease),
+              box-shadow var(--dur-fast) var(--ease);
+}
+.mic-btn:hover { color: var(--ink); background: var(--surface-2); }
+.mic-btn[data-listening] {
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px var(--accent-soft);
+}
+
 /* Controls inside sheets and dialogs keep a 44px minimum height. */
 [role="dialog"] :is(button:not(.hit-44), input:not([type="file"]), select) { min-height: 44px; }
 

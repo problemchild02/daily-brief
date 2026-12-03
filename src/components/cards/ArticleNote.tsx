@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, useCallback } from 'react'
+import { MicButton } from '../voice/MicButton'
 
 interface ArticleNoteProps {
   storyId: string    // used for legacy key migration
@@ -144,7 +145,9 @@ export function ArticleNote({ storyId, sourceUrl, storyTitle }: ArticleNoteProps
         )}
       </div>
 
-      {/* Textarea — field-sizing:content is progressive enhancement; JS grow is the fallback */}
+      {/* Textarea — field-sizing:content is progressive enhancement; JS grow is the fallback.
+          The mic beside it dictates into the same onChange path, so autosave applies. */}
+      <div style={{ display: 'flex', alignItems: 'flex-start', gap: '8px' }}>
       <textarea
         ref={textareaRef}
         value={value}
@@ -154,6 +157,8 @@ export function ArticleNote({ storyId, sourceUrl, storyTitle }: ArticleNoteProps
         style={{
           display: 'block',
           width: '100%',
+          minWidth: 0,
+          flex: '1 1 auto',
           fontFamily: 'var(--font-serif)',
           fontSize: '14px',
           lineHeight: 1.6,
@@ -171,6 +176,8 @@ export function ArticleNote({ storyId, sourceUrl, storyTitle }: ArticleNoteProps
         } as React.CSSProperties}
         aria-label="Add a personal note for this story"
       />
+      <MicButton targetRef={textareaRef} label="your note" continuous />
+      </div>
     </div>
   )
 }
