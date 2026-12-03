@@ -1,4 +1,4 @@
-import { useEffect, useState, useCallback } from 'react'
+import { useEffect, useState, useCallback, useRef } from 'react'
 import { Command } from 'cmdk'
 import { Search, Moon, Sun, RefreshCw, Settings, Clock, Sparkles } from 'lucide-react'
 import { useNavigate } from 'react-router-dom'
@@ -7,6 +7,7 @@ import { useTheme } from '../../hooks/useTheme'
 import { dispatchWorkflow, readPat } from '../../lib/githubWorkflow'
 import { CATEGORIES } from '../../lib/categories'
 import { CATEGORY_KEYS } from '../../lib/types'
+import { MicButton } from '../voice/MicButton'
 import type { Story, CategoryKey } from '../../lib/types'
 
 const RECENT_KEY = 'daily-brief:recent-searches'
@@ -41,6 +42,7 @@ export function CommandPalette({ open, onClose, stories, onSettingsOpen }: Comma
   const { isDark, toggle: toggleTheme } = useTheme()
   const [recent, setRecent] = useState<string[]>([])
   const [search, setSearch] = useState('')
+  const searchInputRef = useRef<HTMLInputElement>(null)
 
   useEffect(() => {
     if (open) {
@@ -78,12 +80,15 @@ export function CommandPalette({ open, onClose, stories, onSettingsOpen }: Comma
       <div className="flex items-center gap-3 px-4 border-b border-rule">
         <Search size={16} className="text-ink-3 shrink-0" aria-hidden />
         <Command.Input
+          ref={searchInputRef}
           value={search}
           onValueChange={setSearch}
           placeholder="Search stories or type a command…"
           className="flex-1 py-4 bg-transparent text-ink text-[15px] placeholder:text-ink-3 outline-none"
           style={{ fontFamily: 'var(--font-sans)' }}
         />
+        {/* Results filter live as words arrive, so no extra step runs after speech. */}
+        <MicButton targetRef={searchInputRef} label="your search" />
         <kbd
           className="shrink-0 font-mono text-xs text-ink-3 bg-surface-2 border border-rule rounded px-1.5 py-0.5"
           aria-label="Press Escape to close"
