@@ -1,61 +1,63 @@
 Daily Brief — RSS Fetcher
 
-Cutoff: 2026-11-24 15:09 UTC  (MAX_AGE_HOURS=240)
+Cutoff: 2026-11-24 21:03 UTC  (MAX_AGE_HOURS=240)
   [     legal] fetching https://www.livelaw.in/rss/top-stories
     HTTP 404 — skipping  https://www.livelaw.in/rss/top-stories
   [     legal] fetching https://www.barandbench.com/feed
-    OK  (294,117 bytes)
-    + [legal] Christian cross can't miraculously surface unlike swayambu idol: Madras High Cou
-    + [legal] Trap orders and manufactured jurisdiction: Where does evidence end and forum sho
-    + [legal] TwinCafe launches secured dedicated AI-Powered spaces for lawyers and clients at
-    + [legal] CJI Surya Kant to inaugurate new ₹56 crore office building of Odisha Advocate Ge
-    + [legal] Trilegal, CMS INDUSLAW act on Foodlink ₹360 crore IPO
-    + [legal] HSF Kramer, Schellenberg Wittmer, Niederer Kraft Frey act on Zydus Pharma's acqu
-    + [legal] If environmental protection groups don't object, public will suffer: Bombay High
-    + [legal] Salman Khan's Maatrubhumi cannot be released with 'Madirapan' song: Punjab & Har
-    → 51 items: 8 accepted, 0 too old, 0 no-date
-  [     legal] SKIP (section full) https://www.scconline.com/blog/feed/
+    OK  (831 bytes)
+    → 0 items: 0 accepted, 0 too old, 0 no-date
+  [     legal] fetching https://www.scconline.com/blog/feed/
+    OK  (144,690 bytes)
+    + [legal] Post-award interim relief & asset tracing: Experts discuss challenges and enforc
+    + [legal] Cyril Amarchand Mangaldas advises Shortgun Team Pvt. Ltd. in connection with cel
+    + [legal] What Defects in the Loan Extended by Money Lenders Can Defeat a Cheque-Dishonour
+    + [legal] Supreme Court dismisses NHAI’s SLP against Allahabad HC Order setting aside term
+    + [legal] Shardul Amarchand Mangaldas & Co advises Samara Capital on the acquisition of a 
+    + [legal] Is Ola pre-ride tipping prompt ’a deceptive nudge or a benefitting option? NCDRC
+    + [legal] Digital investment platform cannot hold consumer’s savings ‘hostage’ under guise
+    + [legal] Delhi High Court: Female candidates entitled to consideration against unfilled m
+    → 10 items: 8 accepted, 0 too old, 0 no-date
   [     legal] SKIP (section full) https://feeds.feedburner.com/ndtvnews-law
   [     legal] SKIP (section full) https://theprint.in/category/judiciary/feed/
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=Supreme+Court+India+OR+High+Court+India&hl=en&gl=US&ceid=US:en
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=India+law+legal+court+judgment&hl=en&gl=US&ceid=US:en
   [  business] fetching https://news.google.com/rss/search?q=India+business+economy+market&hl=en&gl=US&ceid=US:en
-    OK  (43,610 bytes)
-    + [business] Navigating India’s Diverse Business Landscape: EIU India State BER
+    OK  (204,693 bytes)
+    + [business] India's economy to reach $19.5 trillion by 2050, emerging markets set to dominat
+    ↳ dual-tag [reliance] India's economy to reach $19.5 trillion by 2050, emerging markets set 
     + [business] Warren Buffett's India Playbook: The Bets He Made, The Businesses He Backed
-    + [business] India-Israel FTA Talks To Resume In Jerusalem: Tariffs, Market Access And IP On 
-    → 33 items: 3 accepted, 30 too old, 0 no-date
+    → 99 items: 2 accepted, 97 too old, 0 no-date
   [  business] fetching https://news.google.com/rss/search?q=India+economy+finance+corporate+BSE+NSE&hl=en&gl=US&ceid=US:en
-    OK  (80,589 bytes)
-    + [business] NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updat
-    → 50 items: 1 accepted, 49 too old, 0 no-date
+    OK  (81,376 bytes)
+    → 50 items: 0 accepted, 50 too old, 0 no-date
   [  business] fetching https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms
-    OK  (38,503 bytes)
-    + [business] IREDA board approves Rs 2,994 cr fundraise via QIP
-    + [business] Tax dept issues uniform, clear procedures for foreign investors to claim tax tre
-    ↳ dual-tag [reliance] Tax dept issues uniform, clear procedures for foreign investors to cla
-    + [business] Chris Wood's India portfolio gets a shake-up. Check top 10 stocks with highest w
-    + [business] Nasdaq tumbles over 1% at open as Nvidia falls on report of delayed quarterly fi
-    → 50 items: 4 accepted, 0 too old, 0 no-date
+    OK  (41,161 bytes)
+    + [business] Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings
+    ↳ dual-tag [reliance] Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings
+    + [business] Carl Icahn's firm hits record low after report bondholders hire advisers amid de
+    + [business] Oracle's five-year CDS widens to new peak, bond yield hits record high
+    + [business] Blackstone private credit fund redemption requests dip in fourth quarter
+    + [business] Nasdaq to pay $8 mln to settle US SEC charges over microcap IPOs
+    + [business] Nasdaq to pay $8million to settle US SEC charges over microcap IPO applications
+    → 50 items: 6 accepted, 0 too old, 0 no-date
   [  business] SKIP (section full) https://economictimes.indiatimes.com/industry/rssfeeds/13352306.cms
   [  business] SKIP (section full) https://www.thehindubusinessline.com/feeder/default.rss
   [  business] SKIP (section full) https://www.business-standard.com/rss/home_page_top_stories.rss
   [  business] SKIP (section full) https://www.livemint.com/rss/companies
   [  business] SKIP (section full) https://www.indiatoday.in/rss/1206514
   [  reliance] fetching https://news.google.com/rss/search?q=Reliance+Industries+OR+Jio+OR+Mukesh+Ambani&hl=en&gl=US&ceid=US:en
-    OK  (150,049 bytes)
+    OK  (148,168 bytes)
     + [reliance] Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Acce
-    + [reliance] India's Jio to form $480 million enterprise AI venture with Accenture
+    + [reliance] Reliance and Jio to invest Rs 10 lakh crore over seven years for India’s AI tran
     + [reliance] Musk's Starlink says met India security norms amid Ambani rivalry
-    + [reliance] Why Accenture and Jio Built a US$480m Autonomous AI Firm
     + [reliance] Accenture and Jio to Establish a New Business to Bring Autonomy to Enterprises W
     + [reliance] Mrs. Nita Mukesh Ambani captivates audiences with her graceful dance performance
-    + [reliance] Accenture and Reliance's Jio Commit $480 Million to Joint Autonomous-Operations 
-    → 92 items: 7 accepted, 0 too old, 0 no-date
+    + [reliance] Why Accenture and Jio Built a US$480m Autonomous AI Firm
+    → 100 items: 6 accepted, 0 too old, 0 no-date
   [  reliance] SKIP (section full) https://economictimes.indiatimes.com/topic/reliance-industries/rssfeeds/52857114.cms
   [  reliance] SKIP (section full) https://retail.economictimes.indiatimes.com/rss/topstories
   [    retail] fetching https://news.google.com/rss/search?q=India+retail+FMCG+ecommerce+consumer&hl=en&gl=US&ceid=US:en
-    OK  (149,382 bytes)
+    OK  (149,741 bytes)
     + [retail] Urban India drives global FMCG growth, while kirana stores continue to rule the 
     → 76 items: 1 accepted, 75 too old, 0 no-date
   [    retail] fetching https://retail.economictimes.indiatimes.com/rss/topstories
@@ -88,18 +90,18 @@ Cutoff: 2026-11-24 15:09 UTC  (MAX_AGE_HOURS=240)
   [      tech] SKIP (section full) https://techcrunch.com/feed/
   [      tech] SKIP (section full) https://www.ndtv.com/feed/tech-gadgets
   [     world] fetching https://feeds.voanews.com/rss/english/news
-    OK  (48,005 bytes)
+    OK  (47,317 bytes)
   WARN parse: not well-formed (invalid token): line 6, column 154
   [     world] fetching https://feeds.npr.org/1004/rss.xml
-    OK  (15,200 bytes)
-    + [world] Senators subpoena Nvidia's board. And, the Gulf war could expand after recent st
+    OK  (15,186 bytes)
+    + [world] Planes drop leaflets over Havana calling for free Cuban elections
+    + [world] Moscow demands the release of a Russian TV journalist in ICE custody
+    + [world] Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of thi
+    + [world] Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after 
     + [world] They left Iraq for a better life. They died on the front lines of Russia's war
     + [world] Head of Nobel Peace Prize committee won't get second term in rare move
     + [world] Edmundo González, Venezuela's election winner, returns from exile in Spain
     + [world] Greetings from Bahrain, whose ancient fort stands as empires come and go
-    + [world] India's parliament expansion draws scrutiny over gerrymandering, Modi gains
-    + [world] SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answer
-    + [world] Marco Rubio says Russia-Ukraine war could spill into other countries
     → 10 items: 8 accepted, 0 too old, 0 no-date
   [     world] SKIP (section full) https://news.google.com/rss/search?q=India+world+news+international&hl=en&gl=US&ceid=US:en
   [     world] SKIP (section full) https://news.google.com/rss/search?q=world+news+geopolitics&hl=en&gl=US&ceid=US:en
@@ -108,134 +110,128 @@ Cutoff: 2026-11-24 15:09 UTC  (MAX_AGE_HOURS=240)
   [     world] SKIP (section full) https://feeds.reuters.com/reuters/topNews
   [     world] SKIP (section full) https://www.theguardian.com/world/rss
   [    sports] fetching https://news.google.com/rss/search?q=cricket+India+IPL+Test+match&hl=en&gl=US&ceid=US:en
-    OK  (66,118 bytes)
-    + [sports] 'Pitches will always be flat': Ex-cricketer's conspiracy theory on India's overs
-    + [sports] Pat Cummins says winning in India means more than the Ashes
-    + [sports] 'No issue with players making such decisions': Ben Stokes reacts to Marco Jansen
-    + [sports] No Bangladeshi player in final list for IPL auction
-    + [sports] Sunil Gavaskar: India’s young cricketers must learn to win with dignity
-    + [sports] INDW vs ENGW, 11th Match, ICC Womens T20 World Cup Warm-up Matches 2026 - Commen
-    + [sports] IPL 2027 Auction: 2 Indian Players Dropped From Final List, One Made Debut Recen
-    + [sports] India have 'zero fear' without Kohli, Rohit, but Australia bank on experience: T
-    → 48 items: 8 accepted, 29 too old, 0 no-date
-  [    sports] SKIP (section full) https://www.espncricinfo.com/rss/content/story/feeds/0.xml
+    OK  (157,344 bytes)
+    + [sports] ‘Look at money spent advertising IPL and franchise cricket, Test cricket needs t
+    + [sports] Shubman Gill captaincy record in all formats - Tests, T20Is, ODIs, IPL and more
+    + [sports] India vs New Zealand 2nd Test 2026: Match preview, head-to-head record, telecast
+    → 100 items: 3 accepted, 95 too old, 0 no-date
+  [    sports] fetching https://www.espncricinfo.com/rss/content/story/feeds/0.xml
+    OK  (90,903 bytes)
+    + [sports] Pretorius, Stubbs blow Bangladesh away in windy Gqeberha
+    + [sports] Shoriful Islam set to be ruled out of the South Africa ODI series
+    + [sports] Smog nearly wipes out second day of Quaid-e-Azam Trophy Silver League final
+    + [sports] India leave out Samson in T20Is against Sri Lanka, retain Siraj for ODIs
+    + [sports] Aliss Al Islam suspended for illegal bowling action
+    → 100 items: 5 accepted, 0 too old, 0 no-date
   [    sports] SKIP (section full) https://www.cricbuzz.com/rss-feeds/cricket-news
   [    sports] SKIP (section full) https://news.google.com/rss/search?q=football+soccer+Premier+League+UEFA+Champions+League&hl=en&gl=IN&ceid=IN:en
   [    sports] SKIP (section full) https://news.google.com/rss/search?q=Indian+Super+League+ISL+Indian+football+soccer&hl=en&gl=US&ceid=US:en
   [    sports] SKIP (section full) https://feeds.bbci.co.uk/sport/football/rss.xml
   [    sports] SKIP (section full) https://timesofindia.indiatimes.com/rss/4719148.cms
   [   opinion] fetching https://news.google.com/rss/search?q=India+opinion+editorial+analysis&hl=en&gl=US&ceid=US:en
-    OK  (43,148 bytes)
+    OK  (123,504 bytes)
     + [opinion] Daily Editorial Analysis 3 December 2026
-    + [opinion] Inclusion And Sustainable Development In India’s New Trade Agreements – Analysis
-    + [opinion] tripura jail minister holds review meeting on jail administration directs strict
-    + [opinion] Daily Editorial Analysis 2 December 2026
-    + [opinion] Daily Editorial Analysis 4 December 2026
+    + [opinion] Palwal varsity professor secures patent for novel pharmaceutical analysis method
     + [opinion] What Do the Six Digits of Your PIN Code Actually Mean?
-    → 34 items: 6 accepted, 27 too old, 0 no-date
+    → 78 items: 3 accepted, 75 too old, 0 no-date
   [   opinion] fetching https://scroll.in/rss
     HTTP 404 — skipping  https://scroll.in/rss
   [   opinion] fetching https://thewire.in/feed
     OK  (12,119 bytes)
   WARN parse: syntax error: line 1, column 0
   [   opinion] fetching https://economictimes.indiatimes.com/opinion/rssfeeds/897228639.cms
-    OK  (54,460 bytes)
+    OK  (54,185 bytes)
+    + [opinion] Real capital: Our past
+    + [opinion] A little push isn't rubbish: Visual cues and informational nudges can spur civic
+    + [opinion] Trump policies make US less attractive to foreign students
     + [opinion] Good time to dole down? The tough choice between welfare and growth
     + [opinion] Maslow and transcendence
-    → 50 items: 2 accepted, 0 too old, 0 no-date
+    → 50 items: 5 accepted, 0 too old, 0 no-date
   [   opinion] SKIP (section full) https://www.thehindu.com/opinion/feeder/default.rss
   [   opinion] SKIP (section full) https://theprint.in/category/opinion/feed/
 
-── Page fetch (46 stories, 8 workers) ─────────────────────────────
-   ✗ [  business] India-Israel FTA Talks To Resume In Jerusalem: Tariffs, Mark: no og:image/twitter:image tag found
-   ✗ [  business] Warren Buffett's India Playbook: The Bets He Made, The Busin: no og:image/twitter:image tag found
-   ✗ [  business] NSE - National Stock Exchange of India Ltd: Live Share/Stock: no og:image/twitter:image tag found
+── Page fetch (40 stories, 8 workers) ─────────────────────────────
+   ✓ [     legal] What Defects in the Loan Extended by Money Lenders Can Defea
+   ✓ [     legal] Shardul Amarchand Mangaldas & Co advises Samara Capital on t
+   ✓ [     legal] Cyril Amarchand Mangaldas advises Shortgun Team Pvt. Ltd. in
+   ✓ [     legal] Post-award interim relief & asset tracing: Experts discuss c
+   ✗ [  business] India's economy to reach $19.5 trillion by 2050, emerging ma: no og:image/twitter:image tag found
+   ✗ [  reliance] India's economy to reach $19.5 trillion by 2050, emerging ma: no og:image/twitter:image tag found
    ✗ [  reliance] Ambani’s Jio takes aim at the US enterprise AI market in $48: no og:image/twitter:image tag found
-   ✗ [  reliance] India's Jio to form $480 million enterprise AI venture with : no og:image/twitter:image tag found
-   ✗ [  business] Navigating India’s Diverse Business Landscape: EIU India Sta: no og:image/twitter:image tag found
+   ✗ [  reliance] Reliance and Jio to invest Rs 10 lakh crore over seven years: no og:image/twitter:image tag found
    ✗ [  reliance] Musk's Starlink says met India security norms amid Ambani ri: no og:image/twitter:image tag found
-   ✗ [  reliance] Why Accenture and Jio Built a US$480m Autonomous AI Firm: no og:image/twitter:image tag found
+   ✓ [     legal] Is Ola pre-ride tipping prompt ’a deceptive nudge or a benef
+   ✓ [     legal] Supreme Court dismisses NHAI’s SLP against Allahabad HC Orde
    ✗ [  reliance] Accenture and Jio to Establish a New Business to Bring Auton: no og:image/twitter:image tag found
+   ✗ [  business] Warren Buffett's India Playbook: The Bets He Made, The Busin: no og:image/twitter:image tag found
    ✗ [  reliance] Mrs. Nita Mukesh Ambani captivates audiences with her gracef: no og:image/twitter:image tag found
-   ✗ [  reliance] Accenture and Reliance's Jio Commit $480 Million to Joint Au: no og:image/twitter:image tag found
+   ✗ [  reliance] Why Accenture and Jio Built a US$480m Autonomous AI Firm: no og:image/twitter:image tag found
    ✗ [    retail] Urban India drives global FMCG growth, while kirana stores c: no og:image/twitter:image tag found
-   ✓ [     world] Edmundo González, Venezuela's election winner, returns from 
-   ✓ [     world] India's parliament expansion draws scrutiny over gerrymander
-   ✓ [     world] Greetings from Bahrain, whose ancient fort stands as empires
+   ✓ [     legal] Digital investment platform cannot hold consumer’s savings ‘
+   ✓ [     legal] Delhi High Court: Female candidates entitled to consideratio
+   ✓ [     world] Planes drop leaflets over Havana calling for free Cuban elec
+   ✓ [     world] Moscow demands the release of a Russian TV journalist in ICE
    ✓ [     world] They left Iraq for a better life. They died on the front lin
-   ✓ [     world] Senators subpoena Nvidia's board. And, the Gulf war could ex
    ✓ [     world] Head of Nobel Peace Prize committee won't get second term in
-   ✓ [     world] SCOTUS skeptical in gun case. And, Nolan Wells' parents disc
-   ✓ [     world] Marco Rubio says Russia-Ukraine war could spill into other c
-   ✗ [    sports] Pat Cummins says winning in India means more than the Ashes: no og:image/twitter:image tag found
-   ✗ [    sports] 'Pitches will always be flat': Ex-cricketer's conspiracy the: no og:image/twitter:image tag found
-   ✗ [    sports] No Bangladeshi player in final list for IPL auction: no og:image/twitter:image tag found
-   ✗ [    sports] 'No issue with players making such decisions': Ben Stokes re: no og:image/twitter:image tag found
-   ✗ [    sports] INDW vs ENGW, 11th Match, ICC Womens T20 World Cup Warm-up M: no og:image/twitter:image tag found
-   ✗ [    sports] Sunil Gavaskar: India’s young cricketers must learn to win w: no og:image/twitter:image tag found
-   ✗ [    sports] IPL 2027 Auction: 2 Indian Players Dropped From Final List, : no og:image/twitter:image tag found
+   ✓ [     world] Edmundo González, Venezuela's election winner, returns from 
+   ✓ [     world] Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right 
+   ✓ [     world] Greetings from Bahrain, whose ancient fort stands as empires
+   ✗ [    sports] Shubman Gill captaincy record in all formats - Tests, T20Is,: no og:image/twitter:image tag found
+   ✗ [    sports] India vs New Zealand 2nd Test 2026: Match preview, head-to-h: no og:image/twitter:image tag found
+   ✓ [     world] Senators call for subpoenas of Nvidia's board. And, Gulf war
    ✗ [   opinion] Daily Editorial Analysis 3 December 2026: no og:image/twitter:image tag found
-   ✗ [   opinion] Inclusion And Sustainable Development In India’s New Trade A: no og:image/twitter:image tag found
-   ✗ [    sports] India have 'zero fear' without Kohli, Rohit, but Australia b: no og:image/twitter:image tag found
-   ✗ [   opinion] tripura jail minister holds review meeting on jail administr: no og:image/twitter:image tag found
+   ✗ [   opinion] Palwal varsity professor secures patent for novel pharmaceut: no og:image/twitter:image tag found
    ✗ [   opinion] What Do the Six Digits of Your PIN Code Actually Mean?: no og:image/twitter:image tag found
-   ✗ [   opinion] Daily Editorial Analysis 4 December 2026: no og:image/twitter:image tag found
-   ✗ [   opinion] Daily Editorial Analysis 2 December 2026: no og:image/twitter:image tag found
-   images: 8 found, 26 not found  |  page text: 14 stories
+   ✗ [    sports] ‘Look at money spent advertising IPL and franchise cricket, : no og:image/twitter:image tag found
+   images: 16 found, 16 not found  |  page text: 10 stories
 
-── AI notes (39 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
-   ✓ [groq] Christian cross can't miraculously surface unlike swayambu i
-   ✓ [groq] Trap orders and manufactured jurisdiction: Where does eviden
-   ✓ [groq] TwinCafe launches secured dedicated AI-Powered spaces for la
-   ~ [groq] CJI Surya Kant to inaugurate new ₹56 crore office building o  (names no court, regulator or statute)
-   ✓ [gemini] CJI Surya Kant to inaugurate new ₹56 crore office building o
-   ✓ [groq] Trilegal, CMS INDUSLAW act on Foodlink ₹360 crore IPO
-   ✓ [groq] HSF Kramer, Schellenberg Wittmer, Niederer Kraft Frey act on
-   ✓ [groq] If environmental protection groups don't object, public will
-   ✓ [groq] Salman Khan's Maatrubhumi cannot be released with 'Madirapan
-   ✓ [groq] Musk's Starlink says met India security norms amid Ambani ri
-   ~ [groq] Mrs. Nita Mukesh Ambani captivates audiences with her gracef  (names no court, regulator or statute)
-   ✓ [gemini] Mrs. Nita Mukesh Ambani captivates audiences with her gracef
-   ✓ [groq] Navigating India’s Diverse Business Landscape: EIU India Sta
-   ✓ [groq] India-Israel FTA Talks To Resume In Jerusalem: Tariffs, Mark
-   ✓ [groq] IREDA board approves Rs 2,994 cr fundraise via QIP
-   ✓ [groq] Chris Wood's India portfolio gets a shake-up. Check top 10 s
-   ✓ [groq] Nasdaq tumbles over 1% at open as Nvidia falls on report of 
-   ✓ [groq] Sleepy Owl takes on carbonated beverage brands with sparklin
-   ✓ [groq] From occasional treats to everyday choices: How changing lif
-   ✓ [groq] FDA tightens packaged drinking water norms; mandates monthly
-   ✓ [groq] New Shop invests Rs 10 crore in 10 brands under The Most Ama
-   ✓ [groq] Northern Irish spirits brands eye India entry as UK FTA halv
-   ✓ [groq] The future of e-commerce operations: Balancing speed, scale 
-   ✓ [groq] Trump calls for end to Jensen Huang's Senate hearing, says h
-   ✓ [groq] OpenAI trails internal fourth-quarter revenue targets
-   ✓ [groq] Fear AI could break encryption sends investors chasing quant
-   ✓ [groq] AI can unlock cash tied up in operations to fund next wave o
-   ✓ [groq] Dumbphones offer Gen Z solution to 'AI fatigue'
-   ✓ [groq] US administration officials meet with signers of AI accord
-   ✓ [groq] AI startup Cognition valued at $78 billion in $3 billion fun
-   ✓ [groq] Takeaways from a combative Senate hearing for Nvidia CEO Jen
-   ✓ [groq] Senators subpoena Nvidia's board. And, the Gulf war could ex
-   ✓ [groq] They left Iraq for a better life. They died on the front lin
-   ✓ [groq] Head of Nobel Peace Prize committee won't get second term in
-   ✓ [groq] Edmundo González, Venezuela's election winner, returns from 
-   ✓ [groq] Inclusion And Sustainable Development In India’s New Trade A
-   ✓ [groq] tripura jail minister holds review meeting on jail administr
-   ✓ [groq] Daily Editorial Analysis 2 December 2026
-   ✓ [groq] Daily Editorial Analysis 4 December 2026
+── AI notes (25 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
+   ~ [groq] India's economy to reach $19.5 trillion by 2050, emerging ma  (names no court, regulator or statute)
+      [gemini] bad JSON: Unterminated string starting at: line 1 column 17 (char 16)
+      [github] error: non-JSON reply (HTTP 200, text/plain, 4 bytes): b'OK\r\n'
+      [anthropic] exhausted: {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_i
+      [anthropic] disabled for the rest of this run (out of quota/credit)
+   ✓ [openai] India's economy to reach $19.5 trillion by 2050, emerging ma
+   ✓ [groq] Crypto rout unlikely to fuel unwind of stablecoin Treasury h
+   ~ [groq] Reliance and Jio to invest Rs 10 lakh crore over seven years  (names no court, regulator or statute)
+      [gemini] busy (The read operation timed out); retrying once
+      [gemini] error: The read operation timed out
+      [github] error: non-JSON reply (HTTP 200, text/plain, 4 bytes): b'OK\r\n'
+   ✓ [openai] Reliance and Jio to invest Rs 10 lakh crore over seven years
+   ✓ [groq] Cyril Amarchand Mangaldas advises Shortgun Team Pvt. Ltd. in
+   ✓ [groq] What Defects in the Loan Extended by Money Lenders Can Defea
+   ✓ [groq] Supreme Court dismisses NHAI’s SLP against Allahabad HC Orde
+   ✓ [groq] Shardul Amarchand Mangaldas & Co advises Samara Capital on t
+   ✓ [groq] Digital investment platform cannot hold consumer’s savings ‘
+   ✓ [groq] Delhi High Court: Female candidates entitled to consideratio
+   ✓ [groq] India's economy to reach $19.5 trillion by 2050, emerging ma
+   ✓ [groq] Crypto rout unlikely to fuel unwind of stablecoin Treasury h
+   ✓ [groq] Carl Icahn's firm hits record low after report bondholders h
+   ✓ [groq] Oracle's five-year CDS widens to new peak, bond yield hits r
+   ✓ [groq] Blackstone private credit fund redemption requests dip in fo
+   ✓ [groq] Nasdaq to pay $8 mln to settle US SEC charges over microcap 
+   ✓ [groq] Nasdaq to pay $8million to settle US SEC charges over microc
+   ✓ [groq] Planes drop leaflets over Havana calling for free Cuban elec
+   ✓ [groq] Moscow demands the release of a Russian TV journalist in ICE
+   ✓ [groq] Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right 
+   ✓ [groq] Senators call for subpoenas of Nvidia's board. And, Gulf war
+   ✓ [groq] Palwal varsity professor secures patent for novel pharmaceut
    ✓ [groq] What Do the Six Digits of Your PIN Code Actually Mean?
-   ✓ [groq] NSE - National Stock Exchange of India Ltd: Live Share/Stock
+   ✓ [groq] Real capital: Our past
+   ✓ [groq] A little push isn't rubbish: Visual cues and informational n
+   ✓ [groq] Trump policies make US less attractive to foreign students
 
-   Enrichment: 64 stories | reused 15 | native brief 2 | AI 39 (groq=37, gemini=2; 44 calls) | kept stale 0 | key points 0 | no brief 0
-   ~44,500 tokens not spent vs. enriching every story with AI
-   Accuracy check: 41 provider answers | 0 rejected (invented figure, hedging or restated headline) | 2 accepted with a minor flaw after trying a stronger provider
+   Enrichment: 64 stories | reused 29 | native brief 2 | AI 25 (openai=2, groq=23; 29 calls) | kept stale 0 | key points 0 | no brief 0
+   ~62,700 tokens not spent vs. enriching every story with AI
+   Accuracy check: 27 provider answers | 0 rejected (invented figure, hedging or restated headline) | 2 accepted with a minor flaw after trying a stronger provider
+   Providers disabled this run: anthropic
 
 ────────────────────────────────────────────────────────────
-Feeds:   12 OK  /  4 failed
+Feeds:   14 OK  /  4 failed
 Stories: 64 total  |  legal: 8, business: 8, reliance: 8, retail: 8, tech: 8, world: 8, sports: 8, opinion: 8
-Edition: 2026-12-04   Hero: legal-e8418d92
+Edition: 2026-12-05   Hero: business-a6c36fa8
 ────────────────────────────────────────────────────────────
 
 Wrote stories.json  (64 stories) ✓
 Wrote stories.fallback.json ✓  (fallback updated)
-Archive: 109 stories for 2026-12-04 | 10 stories continue an earlier one
+Archive: 64 stories for 2026-12-05 | 9 stories continue an earlier one
