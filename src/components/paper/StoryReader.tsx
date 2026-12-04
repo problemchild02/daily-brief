@@ -17,6 +17,7 @@ import { CATEGORIES } from '../../lib/categories'
 import { readingTime } from '../../lib/readingTime'
 import { relativeTime } from '../../lib/dateFormat'
 import { storyDek, storyBrief } from '../../lib/storyText'
+import { openSource, storyKeyAction } from '../../lib/storyKeys'
 import type { Story } from '../../lib/types'
 
 const PROVIDER_NAMES: Record<string, string> = {
@@ -188,15 +189,30 @@ export function StoryReader({ stories, story, onClose }: StoryReaderProps) {
     ]
   }), [stories, spread])
 
+  const current = stories[storyIndex] ?? story
+  const cat = CATEGORIES[current.section]
+  const { isBookmarked, toggleBookmark } = useAppContext()
+  const saved = isBookmarked(current.sourceUrl)
+  const currentRef = useRef(current)
+  currentRef.current = current
+  const toggleSave = () => {
+    haptic(isBookmarked(currentRef.current.sourceUrl) ? 'soft' : 'success')
+    toggleBookmark(currentRef.current)
+  }
+  const toggleSaveRef = useRef(toggleSave)
+  toggleSaveRef.current = toggleSave
+
   useEffect(() => {
     const t = setTimeout(() => closeRef.current?.focus(), 60)
-    function onKey(e: KeyboardEvent) { if (e.key === 'Escape') onClose() }
+    function onKey(e: KeyboardEvent) {
+      if (e.key === 'Escape') { onClose(); return }
+      const act = storyKeyAction(e)
+      if (act === 'save') { e.preventDefault(); toggleSaveRef.current() }
+      if (act === 'open') { e.preventDefault(); openSource(currentRef.current.sourceUrl) }
+    }
     window.addEventListener('keydown', onKey)
     return () => { clearTimeout(t); window.removeEventListener('keydown', onKey) }
   }, [onClose])
-
-  const current = stories[storyIndex] ?? story
-  const cat = CATEGORIES[current.section]
 
   // Turning to a story is reading it; staying on it for a while is a stronger signal.
   useEffect(() => {
@@ -233,9 +249,21 @@ export function StoryReader({ stories, story, onClose }: StoryReaderProps) {
         <div className="flex min-w-0 items-center gap-2 font-mono text-xs text-ink-3" aria-live="polite">
           <span aria-hidden className="h-1.5 w-1.5 shrink-0 rounded-full" style={{ background: `var(${cat.colorVar})` }} />
           <span className="truncate uppercase tracking-[0.06em]">{cat.label}</span>
-          <span className="tabular-nums">{storyIndex + 1} / {stories.length}</span>
+          <span className="shrink-0 whitespace-nowrap tabular-nums">{storyIndex + 1} / {stories.length}</span>
         </div>
         <div className="flex items-center">
+          {/* Save without scrolling to the end of the story (S on a keyboard). */}
+          <button
+            type="button"
+            onClick={toggleSave}
+            aria-pressed={saved}
+            aria-label={saved ? 'Remove from Saved (S)' : 'Save this story (S)'}
+            title={saved ? 'Saved (S)' : 'Save (S)'}
+            className="flex h-11 w-11 items-center justify-center rounded-full text-ink-2 hover:bg-surface-2 transition-colors"
+            style={saved ? { color: 'var(--accent)' } : undefined}
+          >
+            {saved ? <BookmarkCheck size={19} /> : <Bookmark size={19} />}
+          </button>
           <button
             type="button"
             onClick={() => { haptic('soft'); bookRef.current?.prev() }}

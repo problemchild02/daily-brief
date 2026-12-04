@@ -4,6 +4,7 @@ import type { LucideIcon } from 'lucide-react'
 import { clsx } from 'clsx'
 import { motion } from 'motion/react'
 import { useAppContext } from '../../contexts/AppContext'
+import { useSectionsHref } from '../../lib/remember'
 
 type TabDef =
   | { label: string; icon: LucideIcon; to: string; action?: never }
@@ -13,9 +14,11 @@ export function TabBar() {
   const { rankedById } = useAppContext()
   // A quiet dot on "For you" when there is something new since your last visit.
   const hasNew = [...rankedById.values()].some(r => r.isNew)
+  // Sections opens the section you last read (Legal the first time).
+  const sectionsHref = useSectionsHref()
   const TABS: TabDef[] = [
     { label: 'Front',    icon: Home,        to: '/' },
-    { label: 'Sections', icon: LayoutGrid,  to: '/sections/legal' },
+    { label: 'Sections', icon: LayoutGrid,  to: sectionsHref },
     { label: 'For you',  icon: Sparkles,    to: '/for-you' },
     { label: 'Saved',    icon: Bookmark,    to: '/saved' },
     { label: 'Papers',   icon: FileText,    to: '/papers' },

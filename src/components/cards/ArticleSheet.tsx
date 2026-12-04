@@ -13,6 +13,7 @@ import { StoryFeedback } from '../personal/StoryFeedback'
 import { PreviouslyTrail } from '../personal/PreviouslyTrail'
 import { markEngaged, markOpened } from '../../hooks/useProfile'
 import { ENGAGED_SECONDS } from '../../lib/profile'
+import { openSource, storyKeyAction } from '../../lib/storyKeys'
 
 interface ArticleSheetProps {
   story: Story | null
@@ -69,6 +70,10 @@ export function ArticleSheet({ story, onClose, isBookmarked, onBookmark }: Artic
     if (!open) return
     function onKeyDown(e: KeyboardEvent) {
       if (e.key === 'Escape') { onClose(); return }
+      // S saves, O opens the full story (not while typing a note).
+      const act = storyKeyAction(e)
+      if (act === 'save' && onBookmark) { e.preventDefault(); onBookmark(); return }
+      if (act === 'open' && story) { e.preventDefault(); openSource(story.sourceUrl); return }
       if (e.key !== 'Tab') return
       const el = panelRef.current
       if (!el) return
@@ -88,7 +93,7 @@ export function ArticleSheet({ story, onClose, isBookmarked, onBookmark }: Artic
     }
     document.addEventListener('keydown', onKeyDown)
     return () => document.removeEventListener('keydown', onKeyDown)
-  }, [open, onClose])
+  }, [open, onClose, onBookmark, story])
 
   useEffect(() => {
     if (!open) return
