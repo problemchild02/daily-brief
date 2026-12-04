@@ -1,43 +1,41 @@
 Daily Brief — RSS Fetcher
 
-Cutoff: 2026-11-24 01:19 UTC  (MAX_AGE_HOURS=240)
+Cutoff: 2026-11-24 15:09 UTC  (MAX_AGE_HOURS=240)
   [     legal] fetching https://www.livelaw.in/rss/top-stories
     HTTP 404 — skipping  https://www.livelaw.in/rss/top-stories
   [     legal] fetching https://www.barandbench.com/feed
-    OK  (831 bytes)
-    → 0 items: 0 accepted, 0 too old, 0 no-date
-  [     legal] fetching https://www.scconline.com/blog/feed/
-    OK  (119,097 bytes)
-    + [legal] Vidhi-Manthan 3.0: Modern Law College, Pune to host National Legal Fest featurin
-    + [legal] Section 16 of the Arbitration Act: The Procedural Asymmetry of Jurisdictional Ch
-    + [legal] Maharashtra implements Social Security Code through comprehensive Rules
-    + [legal] Jet Airways liquidation: NCLAT directs release of employees’ gratuity and PF due
-    + [legal] Shardul Amarchand Mangaldas & Co. advises consortium of lenders led by State Ban
-    + [legal] Quashed CBIC Instruction cannot be a basis for rejecting MOOWR licence applicati
-    + [legal] 28th D. M. Harish Memorial Government Law College International Moot Court Compe
-    + [legal] Cyril Amarchand Mangaldas advises Ripik Technology on its USD 14 million Series 
-    → 10 items: 8 accepted, 0 too old, 0 no-date
+    OK  (294,117 bytes)
+    + [legal] Christian cross can't miraculously surface unlike swayambu idol: Madras High Cou
+    + [legal] Trap orders and manufactured jurisdiction: Where does evidence end and forum sho
+    + [legal] TwinCafe launches secured dedicated AI-Powered spaces for lawyers and clients at
+    + [legal] CJI Surya Kant to inaugurate new ₹56 crore office building of Odisha Advocate Ge
+    + [legal] Trilegal, CMS INDUSLAW act on Foodlink ₹360 crore IPO
+    + [legal] HSF Kramer, Schellenberg Wittmer, Niederer Kraft Frey act on Zydus Pharma's acqu
+    + [legal] If environmental protection groups don't object, public will suffer: Bombay High
+    + [legal] Salman Khan's Maatrubhumi cannot be released with 'Madirapan' song: Punjab & Har
+    → 51 items: 8 accepted, 0 too old, 0 no-date
+  [     legal] SKIP (section full) https://www.scconline.com/blog/feed/
   [     legal] SKIP (section full) https://feeds.feedburner.com/ndtvnews-law
   [     legal] SKIP (section full) https://theprint.in/category/judiciary/feed/
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=Supreme+Court+India+OR+High+Court+India&hl=en&gl=US&ceid=US:en
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=India+law+legal+court+judgment&hl=en&gl=US&ceid=US:en
   [  business] fetching https://news.google.com/rss/search?q=India+business+economy+market&hl=en&gl=US&ceid=US:en
-    OK  (201,234 bytes)
-    + [business] NDTV Profit Live TV: Watch Live Business News, Stock Market Live TV, Free Live N
-    + [business] India's economy to reach $19.5 trillion by 2050, emerging markets set to dominat
-    ↳ dual-tag [reliance] India's economy to reach $19.5 trillion by 2050, emerging markets set 
+    OK  (43,610 bytes)
+    + [business] Navigating India’s Diverse Business Landscape: EIU India State BER
     + [business] Warren Buffett's India Playbook: The Bets He Made, The Businesses He Backed
-    + [business] India's Job Market: More Businesses, Fewer Hired Jobs? What NSO's Survey Says
-    → 98 items: 4 accepted, 94 too old, 0 no-date
+    + [business] India-Israel FTA Talks To Resume In Jerusalem: Tariffs, Market Access And IP On 
+    → 33 items: 3 accepted, 30 too old, 0 no-date
   [  business] fetching https://news.google.com/rss/search?q=India+economy+finance+corporate+BSE+NSE&hl=en&gl=US&ceid=US:en
-    OK  (79,301 bytes)
-    → 49 items: 0 accepted, 49 too old, 0 no-date
+    OK  (80,589 bytes)
+    + [business] NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updat
+    → 50 items: 1 accepted, 49 too old, 0 no-date
   [  business] fetching https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms
-    OK  (36,883 bytes)
-    + [business] Global Market Today: Asian stocks to track US chip rally, Bitcoin sinks
-    + [business] Mapping the Market: Goldman shares ready to rebound
-    + [business] American Eagle falls as concerns around women's denim business linger
-    + [business] IEX incorporates wholly-owned subsidiary for mineral trading
+    OK  (38,503 bytes)
+    + [business] IREDA board approves Rs 2,994 cr fundraise via QIP
+    + [business] Tax dept issues uniform, clear procedures for foreign investors to claim tax tre
+    ↳ dual-tag [reliance] Tax dept issues uniform, clear procedures for foreign investors to cla
+    + [business] Chris Wood's India portfolio gets a shake-up. Check top 10 stocks with highest w
+    + [business] Nasdaq tumbles over 1% at open as Nvidia falls on report of delayed quarterly fi
     → 50 items: 4 accepted, 0 too old, 0 no-date
   [  business] SKIP (section full) https://economictimes.indiatimes.com/industry/rssfeeds/13352306.cms
   [  business] SKIP (section full) https://www.thehindubusinessline.com/feeder/default.rss
@@ -45,43 +43,43 @@ Cutoff: 2026-11-24 01:19 UTC  (MAX_AGE_HOURS=240)
   [  business] SKIP (section full) https://www.livemint.com/rss/companies
   [  business] SKIP (section full) https://www.indiatoday.in/rss/1206514
   [  reliance] fetching https://news.google.com/rss/search?q=Reliance+Industries+OR+Jio+OR+Mukesh+Ambani&hl=en&gl=US&ceid=US:en
-    OK  (140,049 bytes)
+    OK  (150,049 bytes)
     + [reliance] Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Acce
-    + [reliance] Why Accenture and Jio Built a US$480m Autonomous AI Firm
-    + [reliance] Reliance Industries Limited. . A heartfelt tribute from a daughter to her mother
     + [reliance] India's Jio to form $480 million enterprise AI venture with Accenture
-    + [reliance] Accenture and Jio joint venture to provide enterprise autonomy
+    + [reliance] Musk's Starlink says met India security norms amid Ambani rivalry
+    + [reliance] Why Accenture and Jio Built a US$480m Autonomous AI Firm
     + [reliance] Accenture and Jio to Establish a New Business to Bring Autonomy to Enterprises W
+    + [reliance] Mrs. Nita Mukesh Ambani captivates audiences with her graceful dance performance
     + [reliance] Accenture and Reliance's Jio Commit $480 Million to Joint Autonomous-Operations 
-    → 85 items: 7 accepted, 2 too old, 0 no-date
+    → 92 items: 7 accepted, 0 too old, 0 no-date
   [  reliance] SKIP (section full) https://economictimes.indiatimes.com/topic/reliance-industries/rssfeeds/52857114.cms
   [  reliance] SKIP (section full) https://retail.economictimes.indiatimes.com/rss/topstories
   [    retail] fetching https://news.google.com/rss/search?q=India+retail+FMCG+ecommerce+consumer&hl=en&gl=US&ceid=US:en
-    OK  (65,456 bytes)
+    OK  (149,382 bytes)
     + [retail] Urban India drives global FMCG growth, while kirana stores continue to rule the 
-    → 34 items: 1 accepted, 33 too old, 0 no-date
+    → 76 items: 1 accepted, 75 too old, 0 no-date
   [    retail] fetching https://retail.economictimes.indiatimes.com/rss/topstories
-    OK  (11,204 bytes)
-    + [retail] Panasonic to invest Rs 470 cr in India to expand wiring devices manufacturing ca
-    + [retail] US trade deal may leave Indian textile exporters less competitive than 52 econom
+    OK  (11,760 bytes)
+    + [retail] Sleepy Owl takes on carbonated beverage brands with sparkling coffee; targets 10
+    + [retail] From occasional treats to everyday choices: How changing lifestyles are reshapin
+    + [retail] FDA tightens packaged drinking water norms; mandates monthly tests
+    + [retail] New Shop invests Rs 10 crore in 10 brands under The Most Amazing Brands
     + [retail] Northern Irish spirits brands eye India entry as UK FTA halves import duty to 75
-    + [retail] Apple stores face shortage of replacement screens for $2,000 foldable iPhone Duo
-    + [retail] Priya Gold biscuit makers, brand ambassadors get notices over use of cattle feed
-    + [retail] Iconix targets 24 pc growth in India; plans to introduce two brands annually ove
-    + [retail] Walmart taps former BlackRock executive Rohit Bhagat to lead Flipkart
+    + [retail] Panasonic to invest Rs 470 cr in India to expand wiring devices manufacturing ca
+    + [retail] The future of e-commerce operations: Balancing speed, scale and reliability
     → 10 items: 7 accepted, 0 too old, 0 no-date
   [    retail] SKIP (section full) https://www.thehindubusinessline.com/feeder/default.rss
   [    retail] SKIP (section full) https://www.livemint.com/rss/industry
   [      tech] fetching https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms
-    OK  (47,714 bytes)
-    + [tech] Suspected spy, China chip trail and 'willful blindness': What the closed-door Nv
-    + [tech] AI to impact up to 75% of Indian IT business by FY27-end, growth recovery likely
-    + [tech] US Commerce Secretary Lutnick to sit for 'transcribed interview' about Nvidia be
-    + [tech] Tesla scraps AI4.5 chip over memory bandwidth issues
-    + [tech] Nvidia showed 'disregard' for national security, endangered US AI lead: US House
-    + [tech] AI math breakthroughs raise fears of cracking encryption
-    + [tech] OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models
-    + [tech] Google launches Gemini 4 Live, Live Translate with support for over 70 languages
+    OK  (47,458 bytes)
+    + [tech] Trump calls for end to Jensen Huang's Senate hearing, says he should return to w
+    + [tech] OpenAI trails internal fourth-quarter revenue targets
+    + [tech] Fear AI could break encryption sends investors chasing quantum-safe assets
+    + [tech] AI can unlock cash tied up in operations to fund next wave of automation: McKins
+    + [tech] Dumbphones offer Gen Z solution to 'AI fatigue'
+    + [tech] US administration officials meet with signers of AI accord
+    + [tech] AI startup Cognition valued at $78 billion in $3 billion funding round
+    + [tech] Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang
     → 50 items: 8 accepted, 0 too old, 0 no-date
   [      tech] SKIP (section full) https://news.google.com/rss/search?q=India+tech+DPDP+MeitY+startup+AI+regulation&hl=en&gl=US&ceid=US:en
   [      tech] SKIP (section full) https://www.medianama.com/feed/
@@ -90,18 +88,18 @@ Cutoff: 2026-11-24 01:19 UTC  (MAX_AGE_HOURS=240)
   [      tech] SKIP (section full) https://techcrunch.com/feed/
   [      tech] SKIP (section full) https://www.ndtv.com/feed/tech-gadgets
   [     world] fetching https://feeds.voanews.com/rss/english/news
-    OK  (48,006 bytes)
+    OK  (48,005 bytes)
   WARN parse: not well-formed (invalid token): line 6, column 154
   [     world] fetching https://feeds.npr.org/1004/rss.xml
-    OK  (14,705 bytes)
+    OK  (15,200 bytes)
+    + [world] Senators subpoena Nvidia's board. And, the Gulf war could expand after recent st
+    + [world] They left Iraq for a better life. They died on the front lines of Russia's war
+    + [world] Head of Nobel Peace Prize committee won't get second term in rare move
+    + [world] Edmundo González, Venezuela's election winner, returns from exile in Spain
     + [world] Greetings from Bahrain, whose ancient fort stands as empires come and go
     + [world] India's parliament expansion draws scrutiny over gerrymandering, Modi gains
     + [world] SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answer
     + [world] Marco Rubio says Russia-Ukraine war could spill into other countries
-    + [world] 'Crazy' November record heat hit levels not expected until the 2030s
-    + [world] Cubans brave the sea to scavenge goods from a sunken cargo ship
-    + [world] A bigger Parliament, redrawn districts: What Modi's plan could mean for India
-    + [world] Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buf
     → 10 items: 8 accepted, 0 too old, 0 no-date
   [     world] SKIP (section full) https://news.google.com/rss/search?q=India+world+news+international&hl=en&gl=US&ceid=US:en
   [     world] SKIP (section full) https://news.google.com/rss/search?q=world+news+geopolitics&hl=en&gl=US&ceid=US:en
@@ -110,16 +108,16 @@ Cutoff: 2026-11-24 01:19 UTC  (MAX_AGE_HOURS=240)
   [     world] SKIP (section full) https://feeds.reuters.com/reuters/topNews
   [     world] SKIP (section full) https://www.theguardian.com/world/rss
   [    sports] fetching https://news.google.com/rss/search?q=cricket+India+IPL+Test+match&hl=en&gl=US&ceid=US:en
-    OK  (61,353 bytes)
-    + [sports] India’s IPL Is Getting Too Rich for Cricket
+    OK  (66,118 bytes)
+    + [sports] 'Pitches will always be flat': Ex-cricketer's conspiracy theory on India's overs
     + [sports] Pat Cummins says winning in India means more than the Ashes
-    + [sports] $1.5m cricketer walks away from IPL contract to protect mental health
+    + [sports] 'No issue with players making such decisions': Ben Stokes reacts to Marco Jansen
+    + [sports] No Bangladeshi player in final list for IPL auction
     + [sports] Sunil Gavaskar: India’s young cricketers must learn to win with dignity
-    + [sports] How to Watch JioHotstar Abroad: IPL, Serials, and JioCinema
     + [sports] INDW vs ENGW, 11th Match, ICC Womens T20 World Cup Warm-up Matches 2026 - Commen
-    + [sports] 'I Really Do Worry For...': R Ashwin Raises Concerns Over Star Pacer's Future In
-    + [sports] India Vs New Zealand 2nd Test: KL Rahul-Devdutt Padikkal Fightback Goes In Vain 
-    → 48 items: 8 accepted, 27 too old, 0 no-date
+    + [sports] IPL 2027 Auction: 2 Indian Players Dropped From Final List, One Made Debut Recen
+    + [sports] India have 'zero fear' without Kohli, Rohit, but Australia bank on experience: T
+    → 48 items: 8 accepted, 29 too old, 0 no-date
   [    sports] SKIP (section full) https://www.espncricinfo.com/rss/content/story/feeds/0.xml
   [    sports] SKIP (section full) https://www.cricbuzz.com/rss-feeds/cricket-news
   [    sports] SKIP (section full) https://news.google.com/rss/search?q=football+soccer+Premier+League+UEFA+Champions+League&hl=en&gl=IN&ceid=IN:en
@@ -127,10 +125,14 @@ Cutoff: 2026-11-24 01:19 UTC  (MAX_AGE_HOURS=240)
   [    sports] SKIP (section full) https://feeds.bbci.co.uk/sport/football/rss.xml
   [    sports] SKIP (section full) https://timesofindia.indiatimes.com/rss/4719148.cms
   [   opinion] fetching https://news.google.com/rss/search?q=India+opinion+editorial+analysis&hl=en&gl=US&ceid=US:en
-    OK  (121,031 bytes)
+    OK  (43,148 bytes)
     + [opinion] Daily Editorial Analysis 3 December 2026
-    + [opinion] A Right on Paper, a Staircase in Reality: India’s Disability Accessibility Gap
-    → 78 items: 2 accepted, 76 too old, 0 no-date
+    + [opinion] Inclusion And Sustainable Development In India’s New Trade Agreements – Analysis
+    + [opinion] tripura jail minister holds review meeting on jail administration directs strict
+    + [opinion] Daily Editorial Analysis 2 December 2026
+    + [opinion] Daily Editorial Analysis 4 December 2026
+    + [opinion] What Do the Six Digits of Your PIN Code Actually Mean?
+    → 34 items: 6 accepted, 27 too old, 0 no-date
   [   opinion] fetching https://scroll.in/rss
     HTTP 404 — skipping  https://scroll.in/rss
   [   opinion] fetching https://thewire.in/feed
@@ -140,117 +142,100 @@ Cutoff: 2026-11-24 01:19 UTC  (MAX_AGE_HOURS=240)
     OK  (54,460 bytes)
     + [opinion] Good time to dole down? The tough choice between welfare and growth
     + [opinion] Maslow and transcendence
-    + [opinion] Centre, of attraction: Larger Lok Sabha, with redrawn seats, poses highest risk 
-    + [opinion] Research and we shall find: Why Indian businesses must invest in innovation to c
-    + [opinion] Hills to harvest: The roadmap Uttarakhand needs to unlock its farm economy
-    + [opinion] Beyond the billions: Warren Buffett’s lessons on patience, temperament and kindn
-    → 50 items: 6 accepted, 0 too old, 0 no-date
+    → 50 items: 2 accepted, 0 too old, 0 no-date
   [   opinion] SKIP (section full) https://www.thehindu.com/opinion/feeder/default.rss
   [   opinion] SKIP (section full) https://theprint.in/category/opinion/feed/
 
-── Page fetch (45 stories, 8 workers) ─────────────────────────────
-   ✓ [     legal] 28th D. M. Harish Memorial Government Law College Internatio
-   ✓ [     legal] Section 16 of the Arbitration Act: The Procedural Asymmetry 
-   ✓ [     legal] Maharashtra implements Social Security Code through comprehe
-   ✓ [     legal] Shardul Amarchand Mangaldas & Co. advises consortium of lend
-   ✗ [  business] NDTV Profit Live TV: Watch Live Business News, Stock Market : no og:image/twitter:image tag found
-   ✗ [  business] India's economy to reach $19.5 trillion by 2050, emerging ma: no og:image/twitter:image tag found
-   ✓ [     legal] Cyril Amarchand Mangaldas advises Ripik Technology on its US
-   ✗ [  reliance] India's economy to reach $19.5 trillion by 2050, emerging ma: no og:image/twitter:image tag found
+── Page fetch (46 stories, 8 workers) ─────────────────────────────
+   ✗ [  business] India-Israel FTA Talks To Resume In Jerusalem: Tariffs, Mark: no og:image/twitter:image tag found
    ✗ [  business] Warren Buffett's India Playbook: The Bets He Made, The Busin: no og:image/twitter:image tag found
-   ✓ [     legal] Vidhi-Manthan 3.0: Modern Law College, Pune to host National
-   ✓ [     legal] Quashed CBIC Instruction cannot be a basis for rejecting MOO
-   ✗ [  business] India's Job Market: More Businesses, Fewer Hired Jobs? What : no og:image/twitter:image tag found
-   ✗ [  reliance] Why Accenture and Jio Built a US$480m Autonomous AI Firm: no og:image/twitter:image tag found
-   ✗ [  reliance] India's Jio to form $480 million enterprise AI venture with : no og:image/twitter:image tag found
-   ✗ [  reliance] Reliance Industries Limited. . A heartfelt tribute from a da: no og:image/twitter:image tag found
+   ✗ [  business] NSE - National Stock Exchange of India Ltd: Live Share/Stock: no og:image/twitter:image tag found
    ✗ [  reliance] Ambani’s Jio takes aim at the US enterprise AI market in $48: no og:image/twitter:image tag found
-   ✓ [     legal] Jet Airways liquidation: NCLAT directs release of employees’
-   ✗ [  reliance] Accenture and Jio joint venture to provide enterprise autono: no og:image/twitter:image tag found
+   ✗ [  reliance] India's Jio to form $480 million enterprise AI venture with : no og:image/twitter:image tag found
+   ✗ [  business] Navigating India’s Diverse Business Landscape: EIU India Sta: no og:image/twitter:image tag found
+   ✗ [  reliance] Musk's Starlink says met India security norms amid Ambani ri: no og:image/twitter:image tag found
+   ✗ [  reliance] Why Accenture and Jio Built a US$480m Autonomous AI Firm: no og:image/twitter:image tag found
    ✗ [  reliance] Accenture and Jio to Establish a New Business to Bring Auton: no og:image/twitter:image tag found
+   ✗ [  reliance] Mrs. Nita Mukesh Ambani captivates audiences with her gracef: no og:image/twitter:image tag found
    ✗ [  reliance] Accenture and Reliance's Jio Commit $480 Million to Joint Au: no og:image/twitter:image tag found
-   ✓ [     world] Greetings from Bahrain, whose ancient fort stands as empires
    ✗ [    retail] Urban India drives global FMCG growth, while kirana stores c: no og:image/twitter:image tag found
-   ✓ [     world] Marco Rubio says Russia-Ukraine war could spill into other c
-   ✓ [     world] 'Crazy' November record heat hit levels not expected until t
-   ✓ [     world] SCOTUS skeptical in gun case. And, Nolan Wells' parents disc
+   ✓ [     world] Edmundo González, Venezuela's election winner, returns from 
    ✓ [     world] India's parliament expansion draws scrutiny over gerrymander
-   ✓ [     world] Cubans brave the sea to scavenge goods from a sunken cargo s
-   ✓ [     world] A bigger Parliament, redrawn districts: What Modi's plan cou
-   ✗ [    sports] India’s IPL Is Getting Too Rich for Cricket: no og:image/twitter:image tag found
-   ✗ [    sports] $1.5m cricketer walks away from IPL contract to protect ment: no og:image/twitter:image tag found
+   ✓ [     world] Greetings from Bahrain, whose ancient fort stands as empires
+   ✓ [     world] They left Iraq for a better life. They died on the front lin
+   ✓ [     world] Senators subpoena Nvidia's board. And, the Gulf war could ex
+   ✓ [     world] Head of Nobel Peace Prize committee won't get second term in
+   ✓ [     world] SCOTUS skeptical in gun case. And, Nolan Wells' parents disc
+   ✓ [     world] Marco Rubio says Russia-Ukraine war could spill into other c
    ✗ [    sports] Pat Cummins says winning in India means more than the Ashes: no og:image/twitter:image tag found
-   ✗ [    sports] How to Watch JioHotstar Abroad: IPL, Serials, and JioCinema: no og:image/twitter:image tag found
-   ✗ [    sports] Sunil Gavaskar: India’s young cricketers must learn to win w: no og:image/twitter:image tag found
-   ✗ [    sports] 'I Really Do Worry For...': R Ashwin Raises Concerns Over St: no og:image/twitter:image tag found
+   ✗ [    sports] 'Pitches will always be flat': Ex-cricketer's conspiracy the: no og:image/twitter:image tag found
+   ✗ [    sports] No Bangladeshi player in final list for IPL auction: no og:image/twitter:image tag found
+   ✗ [    sports] 'No issue with players making such decisions': Ben Stokes re: no og:image/twitter:image tag found
    ✗ [    sports] INDW vs ENGW, 11th Match, ICC Womens T20 World Cup Warm-up M: no og:image/twitter:image tag found
-   ✗ [    sports] India Vs New Zealand 2nd Test: KL Rahul-Devdutt Padikkal Fig: no og:image/twitter:image tag found
-   ✗ [   opinion] A Right on Paper, a Staircase in Reality: India’s Disability: no og:image/twitter:image tag found
+   ✗ [    sports] Sunil Gavaskar: India’s young cricketers must learn to win w: no og:image/twitter:image tag found
+   ✗ [    sports] IPL 2027 Auction: 2 Indian Players Dropped From Final List, : no og:image/twitter:image tag found
    ✗ [   opinion] Daily Editorial Analysis 3 December 2026: no og:image/twitter:image tag found
-   ✓ [     world] Takeaways from Nvidia CEO's closed-door questioning. And, re
-   images: 16 found, 23 not found  |  page text: 15 stories
+   ✗ [   opinion] Inclusion And Sustainable Development In India’s New Trade A: no og:image/twitter:image tag found
+   ✗ [    sports] India have 'zero fear' without Kohli, Rohit, but Australia b: no og:image/twitter:image tag found
+   ✗ [   opinion] tripura jail minister holds review meeting on jail administr: no og:image/twitter:image tag found
+   ✗ [   opinion] What Do the Six Digits of Your PIN Code Actually Mean?: no og:image/twitter:image tag found
+   ✗ [   opinion] Daily Editorial Analysis 4 December 2026: no og:image/twitter:image tag found
+   ✗ [   opinion] Daily Editorial Analysis 2 December 2026: no og:image/twitter:image tag found
+   images: 8 found, 26 not found  |  page text: 14 stories
 
-── AI notes (31 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
-   ✓ [groq] India's economy to reach $19.5 trillion by 2050, emerging ma
-   ✓ [groq] Ambani’s Jio takes aim at the US enterprise AI market in $48
-   ✓ [groq] Why Accenture and Jio Built a US$480m Autonomous AI Firm
-   ~ [groq] Reliance Industries Limited. . A heartfelt tribute from a da  (names no court, regulator or statute)
-      [gemini] busy (The read operation timed out); retrying once
-      [gemini] error: The read operation timed out
-      [github] error: non-JSON reply (HTTP 200, text/plain, 4 bytes): b'OK\r\n'
-      [anthropic] exhausted: {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_i
-      [anthropic] disabled for the rest of this run (out of quota/credit)
-   ✓ [openai] Reliance Industries Limited. . A heartfelt tribute from a da
-   ✓ [groq] India's Jio to form $480 million enterprise AI venture with 
-   ✓ [groq] Accenture and Jio joint venture to provide enterprise autono
-   ~ [groq] Accenture and Jio to Establish a New Business to Bring Auton  (names no court, regulator or statute)
-      [gemini] busy (The read operation timed out); retrying once
-      [gemini] error: The read operation timed out
-      [github] error: non-JSON reply (HTTP 200, text/plain, 4 bytes): b'OK\r\n'
-   ✓ [openai] Accenture and Jio to Establish a New Business to Bring Auton
-   ✓ [groq] Accenture and Reliance's Jio Commit $480 Million to Joint Au
-   ~ [groq] Vidhi-Manthan 3.0: Modern Law College, Pune to host National  (names no court, regulator or statute)
-      [gemini] busy (The read operation timed out); retrying once
-      [gemini] error: The read operation timed out
-      [gemini] disabled for the rest of this run (3 failures in a row)
-      [github] error: non-JSON reply (HTTP 200, text/plain, 4 bytes): b'OK\r\n'
-      [github] disabled for the rest of this run (3 failures in a row)
-   ~ [openai] Vidhi-Manthan 3.0: Modern Law College, Pune to host National  (names no court, regulator or statute)
-   ✓ [groq] Maharashtra implements Social Security Code through comprehe
-   ~ [groq] 28th D. M. Harish Memorial Government Law College Internatio  (names no court, regulator or statute)
-   ~ [openai] 28th D. M. Harish Memorial Government Law College Internatio  (names no court, regulator or statute)
-   ✓ [groq] Cyril Amarchand Mangaldas advises Ripik Technology on its US
-   ✓ [groq] NDTV Profit Live TV: Watch Live Business News, Stock Market 
-   ✓ [groq] India's economy to reach $19.5 trillion by 2050, emerging ma
-   ✓ [groq] India's Job Market: More Businesses, Fewer Hired Jobs? What 
-   ✓ [groq] Global Market Today: Asian stocks to track US chip rally, Bi
-   ✓ [groq] Mapping the Market: Goldman shares ready to rebound
-   ✓ [groq] American Eagle falls as concerns around women's denim busine
-   ✓ [groq] IEX incorporates wholly-owned subsidiary for mineral trading
-   ✓ [groq] Panasonic to invest Rs 470 cr in India to expand wiring devi
-   ✓ [groq] US trade deal may leave Indian textile exporters less compet
+── AI notes (39 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
+   ✓ [groq] Christian cross can't miraculously surface unlike swayambu i
+   ✓ [groq] Trap orders and manufactured jurisdiction: Where does eviden
+   ✓ [groq] TwinCafe launches secured dedicated AI-Powered spaces for la
+   ~ [groq] CJI Surya Kant to inaugurate new ₹56 crore office building o  (names no court, regulator or statute)
+   ✓ [gemini] CJI Surya Kant to inaugurate new ₹56 crore office building o
+   ✓ [groq] Trilegal, CMS INDUSLAW act on Foodlink ₹360 crore IPO
+   ✓ [groq] HSF Kramer, Schellenberg Wittmer, Niederer Kraft Frey act on
+   ✓ [groq] If environmental protection groups don't object, public will
+   ✓ [groq] Salman Khan's Maatrubhumi cannot be released with 'Madirapan
+   ✓ [groq] Musk's Starlink says met India security norms amid Ambani ri
+   ~ [groq] Mrs. Nita Mukesh Ambani captivates audiences with her gracef  (names no court, regulator or statute)
+   ✓ [gemini] Mrs. Nita Mukesh Ambani captivates audiences with her gracef
+   ✓ [groq] Navigating India’s Diverse Business Landscape: EIU India Sta
+   ✓ [groq] India-Israel FTA Talks To Resume In Jerusalem: Tariffs, Mark
+   ✓ [groq] IREDA board approves Rs 2,994 cr fundraise via QIP
+   ✓ [groq] Chris Wood's India portfolio gets a shake-up. Check top 10 s
+   ✓ [groq] Nasdaq tumbles over 1% at open as Nvidia falls on report of 
+   ✓ [groq] Sleepy Owl takes on carbonated beverage brands with sparklin
+   ✓ [groq] From occasional treats to everyday choices: How changing lif
+   ✓ [groq] FDA tightens packaged drinking water norms; mandates monthly
+   ✓ [groq] New Shop invests Rs 10 crore in 10 brands under The Most Ama
    ✓ [groq] Northern Irish spirits brands eye India entry as UK FTA halv
-   ✓ [groq] Apple stores face shortage of replacement screens for $2,000
-   ✓ [groq] Priya Gold biscuit makers, brand ambassadors get notices ove
-   ✓ [groq] Iconix targets 24 pc growth in India; plans to introduce two
-   ✓ [groq] Walmart taps former BlackRock executive Rohit Bhagat to lead
-   ✓ [groq] Greetings from Bahrain, whose ancient fort stands as empires
-   ✓ [groq] Good time to dole down? The tough choice between welfare and
-   ✓ [groq] Maslow and transcendence
-   ✓ [groq] Centre, of attraction: Larger Lok Sabha, with redrawn seats,
-   ✓ [groq] Research and we shall find: Why Indian businesses must inves
+   ✓ [groq] The future of e-commerce operations: Balancing speed, scale 
+   ✓ [groq] Trump calls for end to Jensen Huang's Senate hearing, says h
+   ✓ [groq] OpenAI trails internal fourth-quarter revenue targets
+   ✓ [groq] Fear AI could break encryption sends investors chasing quant
+   ✓ [groq] AI can unlock cash tied up in operations to fund next wave o
+   ✓ [groq] Dumbphones offer Gen Z solution to 'AI fatigue'
+   ✓ [groq] US administration officials meet with signers of AI accord
+   ✓ [groq] AI startup Cognition valued at $78 billion in $3 billion fun
+   ✓ [groq] Takeaways from a combative Senate hearing for Nvidia CEO Jen
+   ✓ [groq] Senators subpoena Nvidia's board. And, the Gulf war could ex
+   ✓ [groq] They left Iraq for a better life. They died on the front lin
+   ✓ [groq] Head of Nobel Peace Prize committee won't get second term in
+   ✓ [groq] Edmundo González, Venezuela's election winner, returns from 
+   ✓ [groq] Inclusion And Sustainable Development In India’s New Trade A
+   ✓ [groq] tripura jail minister holds review meeting on jail administr
+   ✓ [groq] Daily Editorial Analysis 2 December 2026
+   ✓ [groq] Daily Editorial Analysis 4 December 2026
+   ✓ [groq] What Do the Six Digits of Your PIN Code Actually Mean?
+   ✓ [groq] NSE - National Stock Exchange of India Ltd: Live Share/Stock
 
-   Enrichment: 64 stories | reused 21 | native brief 4 | AI 31 (groq=29, openai=2; 38 calls) | kept stale 0 | key points 0 | no brief 0
-   ~54,900 tokens not spent vs. enriching every story with AI
-   Accuracy check: 35 provider answers | 0 rejected (invented figure, hedging or restated headline) | 6 accepted with a minor flaw after trying a stronger provider
-   Providers disabled this run: gemini, github, anthropic
+   Enrichment: 64 stories | reused 15 | native brief 2 | AI 39 (groq=37, gemini=2; 44 calls) | kept stale 0 | key points 0 | no brief 0
+   ~44,500 tokens not spent vs. enriching every story with AI
+   Accuracy check: 41 provider answers | 0 rejected (invented figure, hedging or restated headline) | 2 accepted with a minor flaw after trying a stronger provider
 
 ────────────────────────────────────────────────────────────
-Feeds:   13 OK  /  4 failed
+Feeds:   12 OK  /  4 failed
 Stories: 64 total  |  legal: 8, business: 8, reliance: 8, retail: 8, tech: 8, world: 8, sports: 8, opinion: 8
-Edition: 2026-12-04   Hero: business-77fef69e
+Edition: 2026-12-04   Hero: legal-e8418d92
 ────────────────────────────────────────────────────────────
 
 Wrote stories.json  (64 stories) ✓
 Wrote stories.fallback.json ✓  (fallback updated)
-Archive: 64 stories for 2026-12-04 | 12 stories continue an earlier one
+Archive: 109 stories for 2026-12-04 | 10 stories continue an earlier one
