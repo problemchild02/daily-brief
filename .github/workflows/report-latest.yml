@@ -1,0 +1,48 @@
+name: Report newest version to Keystone Central
+
+# Tells Keystone Central (https://keystone-central.vercel.app) which version of this app is the newest,
+# so the "App versions" card can show it without any GitHub token.
+# Needs the repository secret KEYSTONE_LATEST_KEY (a key only CI holds; it is not inside any app).
+# Without the secret nothing is sent and the run still passes.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: report-latest
+  cancel-in-progress: true
+
+jobs:
+  report:
+    if: true
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 30
+      - name: Report the newest commit on main (daily-brief)
+        env:
+          KEY: ${{ secrets.KEYSTONE_LATEST_KEY }}
+          CENTRAL: https://keystone-central.vercel.app
+        run: |
+          post() {
+            code=$(printf 'x-latest-key: %s\r\n' "$KEY" | curl -sS -o resp.json -w '%{http_code}' --max-time 30 \
+              -X POST "$CENTRAL/api/latest" -H 'content-type: application/json' -H @- --data-binary @"$1")
+            echo "Keystone Central answered $code: $(cat resp.json)"
+            [ "$code" = "200" ] || { echo "::error::Keystone Central did not accept the report ($code)."; exit 1; }
+          }
+          if [ -z "$KEY" ]; then echo "::notice::KEYSTONE_LATEST_KEY is not set, so nothing was reported."; exit 0; fi
+          git log -30 --format=%H > shas.txt
+          git log -15 --format=%s > subjects.txt
+          jq -n --arg app 'daily-brief' --arg sha "$(git rev-parse HEAD)" --arg at "$(git log -1 --format=%cI)" \
+            --arg url "https://github.com/$GITHUB_REPOSITORY" --rawfile shas shas.txt --rawfile subj subjects.txt \
+            '{app: $app, version: $sha[0:7], sha: $sha, publishedAt: $at, url: $url,
+              notes: ($subj | split("\n") | map(select(length > 0) | .[0:300])),
+              recentShas: ($shas | split("\n") | map(select(length > 0)))}' > body.json
+          post body.json
