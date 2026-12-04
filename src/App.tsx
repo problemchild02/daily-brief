@@ -28,6 +28,7 @@ import { useIsDesktop, useIsMedium, useMediaQuery } from './hooks/useMediaQuery'
 import { usePaperMode, usePreferences, usePrefersReducedMotion } from './hooks/usePreferences'
 import { ViewModeSwitch } from './components/paper/ViewModeSwitch'
 import { CATEGORIES } from './lib/categories'
+import { rememberSectionPath } from './lib/remember'
 import { CATEGORY_KEYS } from './lib/types'
 import type { FeedsPayload, MetaJson, BriefingJson, Story, ThreadsMap } from './lib/types'
 import type { BookmarkMeta } from './hooks/useBookmarks'
@@ -151,6 +152,8 @@ export default function App() {
   // once, which would otherwise double the useMarkets/useWeather data fetches.
   const isLaptop = useMediaQuery('(min-width: 1024px)')
   const location = useLocation()
+  // The section being read (also while turning pages) becomes where the Sections tab goes.
+  useEffect(() => { rememberSectionPath(location.pathname) }, [location.pathname])
 
   // ── Data loading ──────────────────────────────────────────────────────────
   useEffect(() => {

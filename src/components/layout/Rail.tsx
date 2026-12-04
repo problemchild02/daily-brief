@@ -3,6 +3,7 @@ import { Home, LayoutGrid, Sparkles, Bookmark, FileText, Search, Settings } from
 import type { LucideIcon } from 'lucide-react'
 import { clsx } from 'clsx'
 import { useAppContext } from '../../contexts/AppContext'
+import { useSectionsHref } from '../../lib/remember'
 
 // Medium-width navigation (600-839px, e.g. iPad portrait): a slim 64px rail on the
 // left instead of the phone's bottom tab bar or the 240px sidebar. Same destinations
@@ -23,6 +24,8 @@ const LINKS: { label: string; icon: LucideIcon; to: string; end?: boolean }[] = 
 
 export function Rail() {
   const { onPaletteOpen, onSettingsOpen } = useAppContext()
+  // Sections opens the section you last read (Legal the first time).
+  const sectionsHref = useSectionsHref()
   return (
     <nav
       aria-label="Primary navigation"
@@ -36,7 +39,7 @@ export function Rail() {
     >
       <div className="flex flex-1 flex-col gap-1 overflow-y-auto px-1 py-2">
         {LINKS.map(({ label, icon: Icon, to, end }) => (
-          <NavLink key={label} to={to} end={end} aria-label={label}
+          <NavLink key={label} to={label === 'Sections' ? sectionsHref : to} end={end} aria-label={label}
             className={({ isActive }) => itemClass(isActive)}>
             <Icon size={20} aria-hidden />
             <span style={LABEL}>{label}</span>

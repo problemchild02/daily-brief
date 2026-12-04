@@ -9,6 +9,7 @@ import { relativeTime } from '../lib/dateFormat'
 import { storyDek } from '../lib/storyText'
 import { buildEdition, dedupe, readMinutes, scoreStory, topPicks, type RankedStory } from '../lib/ranking'
 import { haptic } from '../lib/haptics'
+import { readEditionView, writeEditionView } from '../lib/remember'
 import { FeedErrorState, FeedSkeleton, StateMessage } from '../components/layout/FeedStates'
 
 type View = 'picks' | 5 | 10 | 20
@@ -100,7 +101,8 @@ export function ForYouPage() {
   const { feeds, threads, loading, feedsError } = useAppContext()
   const { personalise, lens } = usePreferences()
   const profile = useProfile()
-  const [view, setView] = useState<View>('picks')
+  // Opens on the edition length you last picked.
+  const [view, setView] = useState<View>(readEditionView)
 
   // Scored live (unlike the printed paper) so what you've just read drops away.
   const items = useMemo<RankedStory[]>(() => {
@@ -143,7 +145,7 @@ export function ForYouPage() {
               type="button"
               role="tab"
               aria-selected={view === v.id}
-              onClick={() => { haptic('select'); setView(v.id) }}
+              onClick={() => { haptic('select'); setView(v.id); writeEditionView(v.id) }}
               className="rounded-full active:scale-95 transition-transform"
               style={{ fontFamily: 'var(--font-mono)', fontSize: '12px', fontWeight: 500, padding: '6px 14px', minHeight: 44, background: view === v.id ? 'var(--accent)' : 'var(--surface-2)', color: view === v.id ? 'var(--canvas)' : 'var(--ink-2)' }}
             >
