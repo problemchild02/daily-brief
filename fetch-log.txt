@@ -1,13 +1,11 @@
 Daily Brief — RSS Fetcher
 
-Cutoff: 2026-11-26 07:58 UTC  (MAX_AGE_HOURS=240)
+Cutoff: 2026-11-26 15:50 UTC  (MAX_AGE_HOURS=240)
   [     legal] fetching https://www.livelaw.in/rss/top-stories
     HTTP 404 — skipping  https://www.livelaw.in/rss/top-stories
   [     legal] fetching https://www.barandbench.com/feed
-    OK  (21,081 bytes)
-    + [legal] Kirti Azad files defamation case against Mahua Moitra for calling him "traitor"
-    + [legal] If a lawyer can work efficiently in Singapore, why can't he do it in India? Just
-    → 2 items: 2 accepted, 0 too old, 0 no-date
+    OK  (831 bytes)
+    → 0 items: 0 accepted, 0 too old, 0 no-date
   [     legal] fetching https://www.scconline.com/blog/feed/
     OK  (214,551 bytes)
     + [legal] 2026 SCC Vol. 9 Part 3: Rehabilitative justice, air pollution, income tax, POCSO
@@ -16,48 +14,50 @@ Cutoff: 2026-11-26 07:58 UTC  (MAX_AGE_HOURS=240)
     + [legal] RBI raises repo rate by 50 bps to 6%; retains calibrated tightening stance
     + [legal] Electoral roll prima facie an electoral function; police restrained from doorste
     + [legal] Supreme Court declines to reopen SIT clean chit to Vantara; Refers scope of Sect
-    → 10 items: 6 accepted, 0 too old, 0 no-date
+    + [legal] Cyril Amarchand Mangaldas advises Mr. P. V. Krishna Reddy on raising INR 6,700 c
+    + [legal] Mere pendency of criminal case, without allegation of violence or misuse of arms
+    → 10 items: 8 accepted, 0 too old, 0 no-date
   [     legal] SKIP (section full) https://feeds.feedburner.com/ndtvnews-law
   [     legal] SKIP (section full) https://theprint.in/category/judiciary/feed/
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=Supreme+Court+India+OR+High+Court+India&hl=en&gl=US&ceid=US:en
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=India+law+legal+court+judgment&hl=en&gl=US&ceid=US:en
   [  business] fetching https://news.google.com/rss/search?q=India+business+economy+market&hl=en&gl=US&ceid=US:en
-    OK  (209,555 bytes)
+    OK  (207,765 bytes)
     + [business] India's economy to reach $19.5 trillion by 2050, emerging markets set to dominat
     ↳ dual-tag [reliance] India's economy to reach $19.5 trillion by 2050, emerging markets set 
     → 100 items: 1 accepted, 99 too old, 0 no-date
   [  business] fetching https://news.google.com/rss/search?q=India+economy+finance+corporate+BSE+NSE&hl=en&gl=US&ceid=US:en
-    OK  (82,052 bytes)
-    + [business] Top Losers Today - NSE Top Losers Stocks Live, BSE Top Losers Shares Today
-    → 49 items: 1 accepted, 45 too old, 0 no-date
+    OK  (80,853 bytes)
+    → 48 items: 0 accepted, 45 too old, 0 no-date
   [  business] fetching https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms
-    OK  (46,730 bytes)
+    OK  (47,550 bytes)
+    + [business] Bharti Airtel, Eternal among 8 largecap stocks Axis Securities sees rising up to
+    + [business] SpiceJet Q4 Results: Net loss widens to Rs 705 crore; fundraise to put airline o
     + [business] 2026 in crypto: What changed, what held up, and the road ahead for India
     + [business] Bitcoin plunges below $42,000 for the first time in 3 years on AI-driven encrypt
     + [business] Wall Street's 23-hour trading shift: Opportunity or a risky bet?
     + [business] Empower India among 4 penny stocks that crashed up to 71% in six months
     + [business] Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling & Unanswered Qu
     ↳ dual-tag [reliance] Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling & Una
-    + [business] Wall Street's big money-makers: These 11 S&P 500 stocks deliver up to 759% retur
-    → 50 items: 6 accepted, 0 too old, 0 no-date
+    → 50 items: 7 accepted, 0 too old, 0 no-date
   [  business] SKIP (section full) https://economictimes.indiatimes.com/industry/rssfeeds/13352306.cms
   [  business] SKIP (section full) https://www.thehindubusinessline.com/feeder/default.rss
   [  business] SKIP (section full) https://www.business-standard.com/rss/home_page_top_stories.rss
   [  business] SKIP (section full) https://www.livemint.com/rss/companies
   [  business] SKIP (section full) https://www.indiatoday.in/rss/1206514
   [  reliance] fetching https://news.google.com/rss/search?q=Reliance+Industries+OR+Jio+OR+Mukesh+Ambani&hl=en&gl=US&ceid=US:en
-    OK  (147,018 bytes)
+    OK  (143,349 bytes)
     + [reliance] Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Acce
     + [reliance] Reliance Industries Limited. . An artist first, a patron always. Mrs. Nita Mukes
-    + [reliance] From crude to code, Mukesh Ambani pushes Reliance into a bigger global game
     + [reliance] Musk's Starlink says met India security norms amid Ambani rivalry
     + [reliance] Accenture and Jio to Establish a New Business to Bring Autonomy to Enterprises W
     + [reliance] Why Accenture and Jio Built a US$480m Autonomous AI Firm
-    → 100 items: 6 accepted, 4 too old, 0 no-date
+    + [reliance] Reliance Industries Limited. . A heartfelt tribute from a daughter to her mother
+    → 100 items: 6 accepted, 15 too old, 0 no-date
   [  reliance] SKIP (section full) https://economictimes.indiatimes.com/topic/reliance-industries/rssfeeds/52857114.cms
   [  reliance] SKIP (section full) https://retail.economictimes.indiatimes.com/rss/topstories
   [    retail] fetching https://news.google.com/rss/search?q=India+retail+FMCG+ecommerce+consumer&hl=en&gl=US&ceid=US:en
-    OK  (147,284 bytes)
+    OK  (149,430 bytes)
     + [retail] Urban India drives global FMCG growth, while kirana stores continue to rule the 
     → 76 items: 1 accepted, 75 too old, 0 no-date
   [    retail] fetching https://retail.economictimes.indiatimes.com/rss/topstories
@@ -93,15 +93,15 @@ Cutoff: 2026-11-26 07:58 UTC  (MAX_AGE_HOURS=240)
     OK  (47,262 bytes)
   WARN parse: not well-formed (invalid token): line 6, column 154
   [     world] fetching https://feeds.npr.org/1004/rss.xml
-    OK  (14,939 bytes)
+    OK  (14,749 bytes)
+    + [world] Israeli strike kills Hamas military chief in Gaza
+    + [world] Fire breaks out in Chinese traffic tunnel, killing 26
+    + [world] Canada's Barrick suspends Pakistan mining operations after militants kill 8
     + [world] Young Nigerians going off campus and getting online as social media industry boo
     + [world] A Zimbabwean writer won a prestigious literary award, then came the AI allegatio
     + [world] Pakistani official says 5 killed in Balochistan mine camp attack and many held h
     + [world] Planes drop leaflets over Havana calling for free Cuban elections
     + [world] Moscow demands the release of a Russian TV journalist in ICE custody
-    + [world] Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of thi
-    + [world] Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after 
-    + [world] They left Iraq for a better life. They died on the front lines of Russia's war
     → 10 items: 8 accepted, 0 too old, 0 no-date
   [     world] SKIP (section full) https://news.google.com/rss/search?q=India+world+news+international&hl=en&gl=US&ceid=US:en
   [     world] SKIP (section full) https://news.google.com/rss/search?q=world+news+geopolitics&hl=en&gl=US&ceid=US:en
@@ -110,30 +110,29 @@ Cutoff: 2026-11-26 07:58 UTC  (MAX_AGE_HOURS=240)
   [     world] SKIP (section full) https://feeds.reuters.com/reuters/topNews
   [     world] SKIP (section full) https://www.theguardian.com/world/rss
   [    sports] fetching https://news.google.com/rss/search?q=cricket+India+IPL+Test+match&hl=en&gl=US&ceid=US:en
-    OK  (159,349 bytes)
+    OK  (158,613 bytes)
     + [sports] Shubman Gill captaincy record in all formats - Tests, T20Is, ODIs, IPL and more
     + [sports] Live Cricket Scores Today – India Cricket, IPL, Test, ODI & T20I Schedule
-    → 100 items: 2 accepted, 97 too old, 0 no-date
+    + [sports] Pretorius, Ngidi named in South Africa squad for England Tests
+    → 100 items: 3 accepted, 96 too old, 0 no-date
   [    sports] fetching https://www.espncricinfo.com/rss/content/story/feeds/0.xml
-    OK  (90,852 bytes)
-    + [sports] NZC CEO 'categorically' rules out NZ team in BBL
-    + [sports] Doggett takes four as South Australia revive Sheffield Shield hat-trick bid
-    + [sports] Malajczuk spins Western Australia to victory on first-class debut
-    + [sports] Gardner on WBBL final nerves: 'I felt like I could have vomited'
-    + [sports] India selection: Why is Samson dropped again? Why Jadeja over Axar in ODIs?
-    + [sports] Weatherald makes it four tons in six innings ahead of Test decision
-    → 100 items: 6 accepted, 0 too old, 0 no-date
+    OK  (90,797 bytes)
+    + [sports] Safvan, Rasikh power Baroda to third Syed Mushtaq Ali Trophy title
+    + [sports] BCB cancels nine Bangladesh players' NOCs for Super 90 League
+    + [sports] Deflated Bangladesh desperate to get on the board
+    + [sports] Devine, Burns retire from the WBBL
+    + [sports] Tongue ruled out of South Africa series with long-term toe injury
+    → 100 items: 5 accepted, 0 too old, 0 no-date
   [    sports] SKIP (section full) https://www.cricbuzz.com/rss-feeds/cricket-news
   [    sports] SKIP (section full) https://news.google.com/rss/search?q=football+soccer+Premier+League+UEFA+Champions+League&hl=en&gl=IN&ceid=IN:en
   [    sports] SKIP (section full) https://news.google.com/rss/search?q=Indian+Super+League+ISL+Indian+football+soccer&hl=en&gl=US&ceid=US:en
   [    sports] SKIP (section full) https://feeds.bbci.co.uk/sport/football/rss.xml
   [    sports] SKIP (section full) https://timesofindia.indiatimes.com/rss/4719148.cms
   [   opinion] fetching https://news.google.com/rss/search?q=India+opinion+editorial+analysis&hl=en&gl=US&ceid=US:en
-    OK  (122,891 bytes)
+    OK  (121,563 bytes)
     + [opinion] Daily Editorial Analysis 3 December 2026
     + [opinion] ₹242 Since 2018: The Hidden Cost of India’s Cheap Urea
-    + [opinion] What Do the Six Digits of Your PIN Code Actually Mean?
-    → 78 items: 3 accepted, 75 too old, 0 no-date
+    → 78 items: 2 accepted, 76 too old, 0 no-date
   [   opinion] fetching https://scroll.in/rss
     HTTP 404 — skipping  https://scroll.in/rss
   [   opinion] fetching https://thewire.in/feed
@@ -146,70 +145,70 @@ Cutoff: 2026-11-26 07:58 UTC  (MAX_AGE_HOURS=240)
     + [opinion] Real capital: Our past
     + [opinion] A little push isn't rubbish: Visual cues and informational nudges can spur civic
     + [opinion] Trump policies make US less attractive to foreign students
-    → 50 items: 5 accepted, 0 too old, 0 no-date
+    + [opinion] Good time to dole down? The tough choice between welfare and growth
+    → 50 items: 6 accepted, 0 too old, 0 no-date
   [   opinion] SKIP (section full) https://www.thehindu.com/opinion/feeder/default.rss
   [   opinion] SKIP (section full) https://theprint.in/category/opinion/feed/
 
-── Page fetch (46 stories, 8 workers) ─────────────────────────────
+── Page fetch (42 stories, 8 workers) ─────────────────────────────
+   ✓ [     legal] Who is liable when pricing algorithms align? Experts unpack 
+   ✓ [     legal] RBI raises repo rate by 50 bps to 6%; retains calibrated tig
+   ✓ [     legal] 2026 SCC Vol. 9 Part 3: Rehabilitative justice, air pollutio
+   ✓ [     legal] Cyril Amarchand Mangaldas advises Mr. P. V. Krishna Reddy on
+   ✓ [     legal] Karthigai Deepam at ‘Deepathoon’, Digital Arrest Scams, Fake
    ✗ [  business] India's economy to reach $19.5 trillion by 2050, emerging ma: no og:image/twitter:image tag found
-   ✗ [  business] Top Losers Today - NSE Top Losers Stocks Live, BSE Top Loser: no og:image/twitter:image tag found
-   ✓ [  business] Wall Street's 23-hour trading shift: Opportunity or a risky 
    ✗ [  reliance] India's economy to reach $19.5 trillion by 2050, emerging ma: no og:image/twitter:image tag found
-   ✓ [  business] Jensen Huang Grilled by US Senators: Confessions, Chip Smugg
    ✓ [  reliance] Jensen Huang Grilled by US Senators: Confessions, Chip Smugg
-   ✗ [  reliance] Ambani’s Jio takes aim at the US enterprise AI market in $48: no og:image/twitter:image tag found
-   ✗ [  reliance] Reliance Industries Limited. . An artist first, a patron alw: no og:image/twitter:image tag found
-   ✗ [  reliance] From crude to code, Mukesh Ambani pushes Reliance into a big: no og:image/twitter:image tag found
+   ✓ [  business] Jensen Huang Grilled by US Senators: Confessions, Chip Smugg
+   ✓ [  business] Wall Street's 23-hour trading shift: Opportunity or a risky 
+   ✗ [  reliance] Ambani’s Jio takes aim at the US enterprise AI market in $48: HTTP 429
    ✗ [  reliance] Musk's Starlink says met India security norms amid Ambani ri: no og:image/twitter:image tag found
    ✗ [  reliance] Accenture and Jio to Establish a New Business to Bring Auton: no og:image/twitter:image tag found
+   ✓ [     legal] Supreme Court declines to reopen SIT clean chit to Vantara; 
    ✗ [  reliance] Why Accenture and Jio Built a US$480m Autonomous AI Firm: no og:image/twitter:image tag found
    ✗ [    retail] Urban India drives global FMCG growth, while kirana stores c: no og:image/twitter:image tag found
-   ✓ [     world] Young Nigerians going off campus and getting online as socia
-   ✓ [     legal] Karthigai Deepam at ‘Deepathoon’, Digital Arrest Scams, Fake
-   ✓ [     legal] 2026 SCC Vol. 9 Part 3: Rehabilitative justice, air pollutio
-   ✓ [     legal] RBI raises repo rate by 50 bps to 6%; retains calibrated tig
-   ✓ [     world] A Zimbabwean writer won a prestigious literary award, then c
-   ✓ [     legal] Who is liable when pricing algorithms align? Experts unpack 
-   ✓ [     world] Pakistani official says 5 killed in Balochistan mine camp at
-   ✗ [    sports] Shubman Gill captaincy record in all formats - Tests, T20Is,: no og:image/twitter:image tag found
-   ✓ [     world] They left Iraq for a better life. They died on the front lin
-   ✓ [     legal] Supreme Court declines to reopen SIT clean chit to Vantara; 
-   ✓ [     world] Planes drop leaflets over Havana calling for free Cuban elec
-   ✓ [     world] Senators call for subpoenas of Nvidia's board. And, Gulf war
-   ✓ [     world] Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right 
-   ✗ [    sports] Live Cricket Scores Today – India Cricket, IPL, Test, ODI & : no og:image/twitter:image tag found
    ✓ [     legal] Electoral roll prima facie an electoral function; police res
+   ✓ [     world] Fire breaks out in Chinese traffic tunnel, killing 26
+   ✓ [     world] Israeli strike kills Hamas military chief in Gaza
+   ✓ [     world] Canada's Barrick suspends Pakistan mining operations after m
+   ✓ [     world] Young Nigerians going off campus and getting online as socia
+   ✓ [     legal] Mere pendency of criminal case, without allegation of violen
+   ✓ [     world] A Zimbabwean writer won a prestigious literary award, then c
+   ✗ [  reliance] Reliance Industries Limited. . An artist first, a patron alw: HTTP 429
+   ✗ [  reliance] Reliance Industries Limited. . A heartfelt tribute from a da: HTTP 429
+   ✗ [    sports] Shubman Gill captaincy record in all formats - Tests, T20Is,: no og:image/twitter:image tag found
+   ✗ [    sports] Live Cricket Scores Today – India Cricket, IPL, Test, ODI & : no og:image/twitter:image tag found
+   ✗ [    sports] Pretorius, Ngidi named in South Africa squad for England Tes: no og:image/twitter:image tag found
    ✗ [   opinion] Daily Editorial Analysis 3 December 2026: no og:image/twitter:image tag found
-   ✗ [   opinion] ₹242 Since 2018: The Hidden Cost of India’s Cheap Urea: no og:image/twitter:image tag found
-   ✗ [   opinion] What Do the Six Digits of Your PIN Code Actually Mean?: no og:image/twitter:image tag found
+   ✓ [     world] Planes drop leaflets over Havana calling for free Cuban elec
+   ✓ [     world] Pakistani official says 5 killed in Balochistan mine camp at
    ✓ [     world] Moscow demands the release of a Russian TV journalist in ICE
-   images: 17 found, 15 not found  |  page text: 19 stories
+   ✗ [   opinion] ₹242 Since 2018: The Hidden Cost of India’s Cheap Urea: HTTP 429
+   images: 19 found, 14 not found  |  page text: 19 stories
 
-── AI notes (13 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
-   ✓ [groq] Kirti Azad files defamation case against Mahua Moitra for ca
-   ✓ [groq] If a lawyer can work efficiently in Singapore, why can't he 
-   ✓ [groq] Reliance Industries Limited. . An artist first, a patron alw
-   ✓ [groq] Why Accenture and Jio Built a US$480m Autonomous AI Firm
-   ✓ [groq] 2026 in crypto: What changed, what held up, and the road ahe
-   ✓ [groq] Bitcoin plunges below $42,000 for the first time in 3 years 
-   ✓ [groq] Wall Street's 23-hour trading shift: Opportunity or a risky 
-   ✓ [groq] Empower India among 4 penny stocks that crashed up to 71% in
-   ✓ [groq] Young Nigerians going off campus and getting online as socia
-   ✓ [groq] Daily Editorial Analysis 3 December 2026
-   ✓ [groq] ₹242 Since 2018: The Hidden Cost of India’s Cheap Urea
-   ✓ [groq] What Do the Six Digits of Your PIN Code Actually Mean?
-   ✓ [groq] Top Losers Today - NSE Top Losers Stocks Live, BSE Top Loser
+── AI notes (9 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
+   ~ [groq] Reliance Industries Limited. . A heartfelt tribute from a da  (names no court, regulator or statute)
+      [gemini] busy (The read operation timed out); retrying once
+   ✓ [gemini] Reliance Industries Limited. . A heartfelt tribute from a da
+   ✓ [groq] Cyril Amarchand Mangaldas advises Mr. P. V. Krishna Reddy on
+   ✓ [groq] Mere pendency of criminal case, without allegation of violen
+   ✓ [groq] Bharti Airtel, Eternal among 8 largecap stocks Axis Securiti
+   ✓ [groq] SpiceJet Q4 Results: Net loss widens to Rs 705 crore; fundra
+   ✓ [groq] Israeli strike kills Hamas military chief in Gaza
+   ✓ [groq] Fire breaks out in Chinese traffic tunnel, killing 26
+   ✓ [groq] Canada's Barrick suspends Pakistan mining operations after m
+   ✓ [groq] Good time to dole down? The tough choice between welfare and
 
-   Enrichment: 64 stories | reused 40 | native brief 3 | AI 13 (groq=13; 14 calls) | kept stale 0 | key points 0 | no brief 0
-   ~78,300 tokens not spent vs. enriching every story with AI
-   Accuracy check: 13 provider answers | 0 rejected (invented figure, hedging or restated headline) | 0 accepted with a minor flaw after trying a stronger provider
+   Enrichment: 64 stories | reused 44 | native brief 3 | AI 9 (gemini=1, groq=8; 10 calls) | kept stale 0 | key points 0 | no brief 0
+   ~83,500 tokens not spent vs. enriching every story with AI
+   Accuracy check: 10 provider answers | 0 rejected (invented figure, hedging or restated headline) | 1 accepted with a minor flaw after trying a stronger provider
 
 ────────────────────────────────────────────────────────────
 Feeds:   14 OK  /  4 failed
 Stories: 64 total  |  legal: 8, business: 8, reliance: 8, retail: 8, tech: 8, world: 8, sports: 8, opinion: 8
-Edition: 2026-12-06   Hero: legal-e2e2b6fd
+Edition: 2026-12-06   Hero: business-a6c36fa8
 ────────────────────────────────────────────────────────────
 
 Wrote stories.json  (64 stories) ✓
 Wrote stories.fallback.json ✓  (fallback updated)
-Archive: 82 stories for 2026-12-06 | 12 stories continue an earlier one
+Archive: 93 stories for 2026-12-06 | 12 stories continue an earlier one
