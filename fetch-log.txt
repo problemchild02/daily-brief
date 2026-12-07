@@ -1,87 +1,85 @@
 Daily Brief — RSS Fetcher
 
-Cutoff: 2026-11-26 20:46 UTC  (MAX_AGE_HOURS=240)
+Cutoff: 2026-11-27 08:45 UTC  (MAX_AGE_HOURS=240)
   [     legal] fetching https://www.livelaw.in/rss/top-stories
     HTTP 404 — skipping  https://www.livelaw.in/rss/top-stories
   [     legal] fetching https://www.barandbench.com/feed
-    OK  (6,839 bytes)
-    + [legal] Mahatma Gandhi asked partition refugees why they did not die: Savarkar's kin tel
-    → 1 items: 1 accepted, 0 too old, 0 no-date
-  [     legal] fetching https://www.scconline.com/blog/feed/
-    OK  (214,551 bytes)
-    + [legal] 2026 SCC Vol. 9 Part 3: Rehabilitative justice, air pollution, income tax, POCSO
-    + [legal] Karthigai Deepam at ‘Deepathoon’, Digital Arrest Scams, Fake SC Websites: Explor
-    + [legal] Who is liable when pricing algorithms align? Experts unpack AI risks at Fifth IB
-    + [legal] RBI raises repo rate by 50 bps to 6%; retains calibrated tightening stance
-    + [legal] Electoral roll prima facie an electoral function; police restrained from doorste
-    + [legal] Supreme Court declines to reopen SIT clean chit to Vantara; Refers scope of Sect
-    + [legal] Cyril Amarchand Mangaldas advises Mr. P. V. Krishna Reddy on raising INR 6,700 c
-    → 10 items: 7 accepted, 0 too old, 0 no-date
+    OK  (224,441 bytes)
+    + [legal] 18th SILF Turf Cricket League: LKS, S&A, Jaitley & Bakhshi and Saikrishna Associ
+    + [legal] Kerala High Court seeks State's report on explosion near Guruvayur temple
+    + [legal] Scheduled Caste Commission can't threaten prosecution under SC/ST Act to enforce
+    + [legal] Plea before Supreme Court seeks enhancement of compensation for victims of Morbi
+    + [legal] Supreme Court calls for Centre's response to PIL seeking minimum qualifications 
+    + [legal] Tata Steel–APL Apollo: When deal structuring meets minority shareholder protecti
+    + [legal] Shows Army in bad light: Supreme Court refuses to interfere with HC order barrin
+    + [legal] Krishna Janmabhoomi-Shahi Idgah case: Plea in Allahabad High Court to ensure no 
+    → 37 items: 8 accepted, 0 too old, 0 no-date
+  [     legal] SKIP (section full) https://www.scconline.com/blog/feed/
   [     legal] SKIP (section full) https://feeds.feedburner.com/ndtvnews-law
   [     legal] SKIP (section full) https://theprint.in/category/judiciary/feed/
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=Supreme+Court+India+OR+High+Court+India&hl=en&gl=US&ceid=US:en
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=India+law+legal+court+judgment&hl=en&gl=US&ceid=US:en
   [  business] fetching https://news.google.com/rss/search?q=India+business+economy+market&hl=en&gl=US&ceid=US:en
-    OK  (205,507 bytes)
+    OK  (205,353 bytes)
     + [business] India's economy to reach $19.5 trillion by 2050, emerging markets set to dominat
     ↳ dual-tag [reliance] India's economy to reach $19.5 trillion by 2050, emerging markets set 
     → 99 items: 1 accepted, 98 too old, 0 no-date
   [  business] fetching https://news.google.com/rss/search?q=India+economy+finance+corporate+BSE+NSE&hl=en&gl=US&ceid=US:en
-    OK  (79,588 bytes)
+    OK  (75,994 bytes)
     + [business] Top Losers Today - NSE Top Losers Stocks Live, BSE Top Losers Shares Today
-    + [business] Stock Market Live Today: Sensex & Nifty Live Updates, Share Market News And Late
-    → 47 items: 2 accepted, 41 too old, 0 no-date
+    → 45 items: 1 accepted, 39 too old, 0 no-date
   [  business] fetching https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms
-    OK  (47,550 bytes)
-    + [business] Bharti Airtel, Eternal among 8 largecap stocks Axis Securities sees rising up to
-    + [business] SpiceJet Q4 Results: Net loss widens to Rs 705 crore; fundraise to put airline o
-    + [business] 2026 in crypto: What changed, what held up, and the road ahead for India
-    + [business] Bitcoin plunges below $42,000 for the first time in 3 years on AI-driven encrypt
-    + [business] Wall Street's 23-hour trading shift: Opportunity or a risky bet?
-    → 50 items: 5 accepted, 0 too old, 0 no-date
+    OK  (48,856 bytes)
+    + [business] India bonds steady as traders await Fed decision
+    + [business] 23-hour US stock trading begins: Opportunities and risks for global investors
+    + [business] India bonds seen rising as Treasury yields dip on weak US data
+    + [business] Tech picks: Tata Motors, Cohance among 5 stocks to buy for up to 20% returns in 
+    + [business] Global Markets: 5 key triggers investors will track this week
+    + [business] Rupee inches higher as Fed rate hike bets cool, traders cite muted flows
+    → 50 items: 6 accepted, 0 too old, 0 no-date
   [  business] SKIP (section full) https://economictimes.indiatimes.com/industry/rssfeeds/13352306.cms
   [  business] SKIP (section full) https://www.thehindubusinessline.com/feeder/default.rss
   [  business] SKIP (section full) https://www.business-standard.com/rss/home_page_top_stories.rss
   [  business] SKIP (section full) https://www.livemint.com/rss/companies
   [  business] SKIP (section full) https://www.indiatoday.in/rss/1206514
   [  reliance] fetching https://news.google.com/rss/search?q=Reliance+Industries+OR+Jio+OR+Mukesh+Ambani&hl=en&gl=US&ceid=US:en
-    OK  (142,229 bytes)
+    OK  (148,901 bytes)
     + [reliance] Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Acce
     + [reliance] Reliance Industries Limited. . An artist first, a patron always. Mrs. Nita Mukes
+    + [reliance] From crude to code, Mukesh Ambani pushes Reliance into a bigger global game
+    + [reliance] Musk's Starlink says met India security norms amid Ambani rivalry
     + [reliance] Accenture and Jio to Establish a New Business to Bring Autonomy to Enterprises W
     + [reliance] Why Accenture and Jio Built a US$480m Autonomous AI Firm
-    + [reliance] Musk's Starlink says met India security norms amid Ambani rivalry
-    + [reliance] Reliance Industries Limited. . A heartfelt tribute from a daughter to her mother
-    + [reliance] Accenture and Reliance's Jio Commit $480 Million to Joint Autonomous-Operations 
-    → 100 items: 7 accepted, 17 too old, 0 no-date
+    + [reliance] Jio and Accenture set up $480 million venture to automate enterprise operations
+    → 100 items: 7 accepted, 19 too old, 0 no-date
   [  reliance] SKIP (section full) https://economictimes.indiatimes.com/topic/reliance-industries/rssfeeds/52857114.cms
   [  reliance] SKIP (section full) https://retail.economictimes.indiatimes.com/rss/topstories
   [    retail] fetching https://news.google.com/rss/search?q=India+retail+FMCG+ecommerce+consumer&hl=en&gl=US&ceid=US:en
-    OK  (150,692 bytes)
+    OK  (152,218 bytes)
     + [retail] Urban India drives global FMCG growth, while kirana stores continue to rule the 
     → 76 items: 1 accepted, 75 too old, 0 no-date
   [    retail] fetching https://retail.economictimes.indiatimes.com/rss/topstories
-    OK  (11,406 bytes)
+    OK  (9,442 bytes)
+    + [retail] India's foodgrain buffers may help cushion El Nino-driven inflation risks amid R
+    + [retail] Swara Baby Products IPO size cut to Rs 632-cr after 66 pc subscription
+    + [retail] RCPL expands Brylcreem portfolio into face washes, deodorants and shower gels
+    + [retail] AEPC seeks policy support as RBI raises repo rate
+    + [retail] Indian appliance maker Atomberg to launch IPO on December 11, cuts issue size
     + [retail] Walmart-backed Flipkart seeks RBI nod to transfer lending unit to PhonePe, sourc
     + [retail] Kedaara Capital invests in Mosaic Wellness; revenue rises 71 pc to Rs 1,259 cror
-    + [retail] Iceberg Organic targets Rs 750 crore revenue with 100+ outlets by 2029; plans Rs
-    + [retail] Weekly funding recap: Consumer, retail and manufacturing firms raise over Rs 703
-    + [retail] Delhi's new excise policy may replace fixed margins on liquor sales with percent
-    + [retail] Sleepy Owl takes on carbonated beverage brands with sparkling coffee; targets 10
-    + [retail] From occasional treats to everyday choices: How changing lifestyles are reshapin
-    → 10 items: 7 accepted, 0 too old, 0 no-date
+    → 9 items: 7 accepted, 0 too old, 0 no-date
   [    retail] SKIP (section full) https://www.thehindubusinessline.com/feeder/default.rss
   [    retail] SKIP (section full) https://www.livemint.com/rss/industry
   [      tech] fetching https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms
-    OK  (47,458 bytes)
-    + [tech] Trump calls for end to Jensen Huang's Senate hearing, says he should return to w
-    + [tech] OpenAI trails internal fourth-quarter revenue targets
-    + [tech] Fear AI could break encryption sends investors chasing quantum-safe assets
-    + [tech] AI can unlock cash tied up in operations to fund next wave of automation: McKins
-    + [tech] Dumbphones offer Gen Z solution to 'AI fatigue'
-    + [tech] US administration officials meet with signers of AI accord
-    + [tech] AI startup Cognition valued at $78 billion in $3 billion funding round
-    + [tech] Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang
+    OK  (47,292 bytes)
+    + [tech] Premium Looks, Practical Value: How HP ProBook 4 G2iS Is Redefining Business Lap
+    + [tech] Bitcoin hovers near lowest in almost 3 years, hurt by AI threat to encryption
+    + [tech] Meta says Australia social media ban hit 1.5 million teen accounts in first year
+    + [tech] Governance, not models, will be the AI moat as agents scale: Snowflake CEO Sridh
+    + [tech] Taiwan working with US to investigate transshipment of AI servers to China
+    + [tech] US NSA weighing restrictions on AI-powered cryptography work
+    + [tech] New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing
+    + [tech] OpenAI's Sam Altman says US government to oversee cryptography
     → 50 items: 8 accepted, 0 too old, 0 no-date
   [      tech] SKIP (section full) https://news.google.com/rss/search?q=India+tech+DPDP+MeitY+startup+AI+regulation&hl=en&gl=US&ceid=US:en
   [      tech] SKIP (section full) https://www.medianama.com/feed/
@@ -93,15 +91,15 @@ Cutoff: 2026-11-26 20:46 UTC  (MAX_AGE_HOURS=240)
     OK  (47,261 bytes)
   WARN parse: not well-formed (invalid token): line 6, column 154
   [     world] fetching https://feeds.npr.org/1004/rss.xml
-    OK  (14,802 bytes)
+    OK  (14,551 bytes)
+    + [world] Israel's Gadi Eisenkot announces formation of government
+    + [world] Two years after the fall of Assad regime, some Syrian minorities worry for the f
+    + [world] Gadi Eisenkot set to become Israel's next prime minister: Here's what to know
     + [world] A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed H
     + [world] Israeli strike kills Hamas military chief in Gaza
     + [world] Fire breaks out in Chinese traffic tunnel, killing 26
-    + [world] Canada's Barrick suspends Pakistan mining operations after militants kill 8
+    + [world] Pakistan accuses Indian spy agency of orchestrating deadly mine attack
     + [world] Young Nigerians going off campus and getting online as social media industry boo
-    + [world] A Zimbabwean writer won a prestigious literary award, then came the AI allegatio
-    + [world] Pakistani official says 5 killed in Balochistan mine camp attack and many held h
-    + [world] Planes drop leaflets over Havana calling for free Cuban elections
     → 10 items: 8 accepted, 0 too old, 0 no-date
   [     world] SKIP (section full) https://news.google.com/rss/search?q=India+world+news+international&hl=en&gl=US&ceid=US:en
   [     world] SKIP (section full) https://news.google.com/rss/search?q=world+news+geopolitics&hl=en&gl=US&ceid=US:en
@@ -110,18 +108,18 @@ Cutoff: 2026-11-26 20:46 UTC  (MAX_AGE_HOURS=240)
   [     world] SKIP (section full) https://feeds.reuters.com/reuters/topNews
   [     world] SKIP (section full) https://www.theguardian.com/world/rss
   [    sports] fetching https://news.google.com/rss/search?q=cricket+India+IPL+Test+match&hl=en&gl=US&ceid=US:en
-    OK  (158,753 bytes)
+    OK  (160,967 bytes)
     + [sports] Shubman Gill captaincy record in all formats - Tests, T20Is, ODIs, IPL and more
     + [sports] Live Cricket Scores Today – India Cricket, IPL, Test, ODI & T20I Schedule
     + [sports] Pretorius, Ngidi named in South Africa squad for England Tests
     → 100 items: 3 accepted, 96 too old, 0 no-date
   [    sports] fetching https://www.espncricinfo.com/rss/content/story/feeds/0.xml
-    OK  (90,796 bytes)
+    OK  (90,913 bytes)
+    + [sports] Green ready to shoulder bowling burden after frustrating run of injuries
+    + [sports] Change on the cards at Sri Lanka Cricket after national Cricket Bill is passed
+    + [sports] Rawat included for ODIs in South Africa after Vaishnavi fractures hand
     + [sports] Deflated Bangladesh desperate to get on the board
     + [sports] Safvan, Salam power Baroda to third Syed Mushtaq Ali Trophy title
-    + [sports] BCB cancels nine Bangladesh players' NOCs for Super 90 League
-    + [sports] Devine, Burns retire from the WBBL
-    + [sports] Tongue ruled out of South Africa series with long-term toe injury
     → 100 items: 5 accepted, 0 too old, 0 no-date
   [    sports] SKIP (section full) https://www.cricbuzz.com/rss-feeds/cricket-news
   [    sports] SKIP (section full) https://news.google.com/rss/search?q=football+soccer+Premier+League+UEFA+Champions+League&hl=en&gl=IN&ceid=IN:en
@@ -129,81 +127,102 @@ Cutoff: 2026-11-26 20:46 UTC  (MAX_AGE_HOURS=240)
   [    sports] SKIP (section full) https://feeds.bbci.co.uk/sport/football/rss.xml
   [    sports] SKIP (section full) https://timesofindia.indiatimes.com/rss/4719148.cms
   [   opinion] fetching https://news.google.com/rss/search?q=India+opinion+editorial+analysis&hl=en&gl=US&ceid=US:en
-    OK  (121,511 bytes)
+    OK  (122,745 bytes)
     + [opinion] Daily Editorial Analysis 3 December 2026
-    → 78 items: 1 accepted, 77 too old, 0 no-date
+    → 79 items: 1 accepted, 78 too old, 0 no-date
   [   opinion] fetching https://scroll.in/rss
     HTTP 404 — skipping  https://scroll.in/rss
   [   opinion] fetching https://thewire.in/feed
     OK  (12,119 bytes)
   WARN parse: syntax error: line 1, column 0
   [   opinion] fetching https://economictimes.indiatimes.com/opinion/rssfeeds/897228639.cms
-    OK  (53,438 bytes)
+    OK  (53,244 bytes)
+    + [opinion] Women’s reservation, a dividend beyond democracy
     + [opinion] Inside China's China: In China’s porcelain capital, drifters are choosing craft 
     + [opinion] Bigger Lok Sabha, smaller debate: India's Parliament needs reform
     + [opinion] Gen X mum wonders when to stop funding Gen Z kids
     + [opinion] From laps to lapses, the curious rules of dining etiquette
     + [opinion] Real capital: Our past
     + [opinion] A little push isn't rubbish: Visual cues and informational nudges can spur civic
-    + [opinion] Trump policies make US less attractive to foreign students
     → 50 items: 7 accepted, 0 too old, 0 no-date
   [   opinion] SKIP (section full) https://www.thehindu.com/opinion/feeder/default.rss
   [   opinion] SKIP (section full) https://theprint.in/category/opinion/feed/
 
-── Page fetch (42 stories, 8 workers) ─────────────────────────────
+── Page fetch (44 stories, 8 workers) ─────────────────────────────
    ✗ [  business] India's economy to reach $19.5 trillion by 2050, emerging ma: no og:image/twitter:image tag found
    ✗ [  business] Top Losers Today - NSE Top Losers Stocks Live, BSE Top Loser: no og:image/twitter:image tag found
-   ✗ [  business] Stock Market Live Today: Sensex & Nifty Live Updates, Share : no og:image/twitter:image tag found
-   ✓ [  business] Wall Street's 23-hour trading shift: Opportunity or a risky 
-   ✗ [  reliance] India's economy to reach $19.5 trillion by 2050, emerging ma: no og:image/twitter:image tag found
    ✗ [  reliance] Ambani’s Jio takes aim at the US enterprise AI market in $48: no og:image/twitter:image tag found
+   ✗ [  reliance] India's economy to reach $19.5 trillion by 2050, emerging ma: no og:image/twitter:image tag found
    ✗ [  reliance] Reliance Industries Limited. . An artist first, a patron alw: no og:image/twitter:image tag found
+   ✗ [  reliance] From crude to code, Mukesh Ambani pushes Reliance into a big: no og:image/twitter:image tag found
+   ✗ [  reliance] Musk's Starlink says met India security norms amid Ambani ri: no og:image/twitter:image tag found
    ✗ [  reliance] Accenture and Jio to Establish a New Business to Bring Auton: no og:image/twitter:image tag found
    ✗ [  reliance] Why Accenture and Jio Built a US$480m Autonomous AI Firm: no og:image/twitter:image tag found
-   ✗ [  reliance] Musk's Starlink says met India security norms amid Ambani ri: no og:image/twitter:image tag found
-   ✗ [  reliance] Reliance Industries Limited. . A heartfelt tribute from a da: no og:image/twitter:image tag found
-   ✓ [     legal] RBI raises repo rate by 50 bps to 6%; retains calibrated tig
-   ✓ [     legal] Cyril Amarchand Mangaldas advises Mr. P. V. Krishna Reddy on
-   ✗ [  reliance] Accenture and Reliance's Jio Commit $480 Million to Joint Au: no og:image/twitter:image tag found
-   ✗ [    retail] Urban India drives global FMCG growth, while kirana stores c: no og:image/twitter:image tag found
-   ✓ [     legal] Who is liable when pricing algorithms align? Experts unpack 
-   ✓ [     legal] 2026 SCC Vol. 9 Part 3: Rehabilitative justice, air pollutio
-   ✓ [     world] Canada's Barrick suspends Pakistan mining operations after m
-   ✓ [     legal] Karthigai Deepam at ‘Deepathoon’, Digital Arrest Scams, Fake
-   ✓ [     world] Israeli strike kills Hamas military chief in Gaza
-   ✓ [     legal] Supreme Court declines to reopen SIT clean chit to Vantara; 
-   ✓ [     world] Young Nigerians going off campus and getting online as socia
-   ✓ [     world] A Zimbabwean writer won a prestigious literary award, then c
-   ✓ [     world] Fire breaks out in Chinese traffic tunnel, killing 26
+   ✗ [  reliance] Jio and Accenture set up $480 million venture to automate en: no og:image/twitter:image tag found
+   ✓ [     world] Israel's Gadi Eisenkot announces formation of government
    ✓ [     world] A skyscraper in Saudi Arabia's capital is hit in attack clai
+   ✓ [     world] Two years after the fall of Assad regime, some Syrian minori
+   ✓ [     world] Gadi Eisenkot set to become Israel's next prime minister: He
+   ✓ [     world] Israeli strike kills Hamas military chief in Gaza
+   ✗ [    retail] Urban India drives global FMCG growth, while kirana stores c: no og:image/twitter:image tag found
+   ✓ [     world] Fire breaks out in Chinese traffic tunnel, killing 26
+   ✓ [     world] Pakistan accuses Indian spy agency of orchestrating deadly m
+   ✓ [     world] Young Nigerians going off campus and getting online as socia
    ✗ [    sports] Shubman Gill captaincy record in all formats - Tests, T20Is,: no og:image/twitter:image tag found
-   ✓ [     legal] Electoral roll prima facie an electoral function; police res
-   ✓ [     world] Pakistani official says 5 killed in Balochistan mine camp at
    ✗ [    sports] Live Cricket Scores Today – India Cricket, IPL, Test, ODI & : no og:image/twitter:image tag found
-   ✓ [     world] Planes drop leaflets over Havana calling for free Cuban elec
    ✗ [    sports] Pretorius, Ngidi named in South Africa squad for England Tes: no og:image/twitter:image tag found
    ✗ [   opinion] Daily Editorial Analysis 3 December 2026: no og:image/twitter:image tag found
-   images: 16 found, 16 not found  |  page text: 18 stories
+   images: 8 found, 15 not found  |  page text: 21 stories
 
-── AI notes (7 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
-   ✓ [groq] Mahatma Gandhi asked partition refugees why they did not die
-   ✓ [groq] Accenture and Reliance's Jio Commit $480 Million to Joint Au
-   ✓ [groq] A skyscraper in Saudi Arabia's capital is hit in attack clai
-   ✓ [groq] Top Losers Today - NSE Top Losers Stocks Live, BSE Top Loser
-   ✓ [groq] Stock Market Live Today: Sensex & Nifty Live Updates, Share 
-   ✓ [groq] Inside China's China: In China’s porcelain capital, drifters
-   ✓ [groq] Bigger Lok Sabha, smaller debate: India's Parliament needs r
+── AI notes (31 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
+   ~ [groq] 18th SILF Turf Cricket League: LKS, S&A, Jaitley & Bakhshi a  (names no court, regulator or statute)
+   ~ [gemini] 18th SILF Turf Cricket League: LKS, S&A, Jaitley & Bakhshi a  (names no court, regulator or statute)
+      [github] error: non-JSON reply (HTTP 200, text/plain, 4 bytes): b'OK\r\n'
+      [anthropic] exhausted: {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_i
+      [anthropic] disabled for the rest of this run (out of quota/credit)
+   ~ [openai] 18th SILF Turf Cricket League: LKS, S&A, Jaitley & Bakhshi a  (names no court, regulator or statute)
+   ✓ [groq] Kerala High Court seeks State's report on explosion near Gur
+   ✓ [groq] Scheduled Caste Commission can't threaten prosecution under 
+   ✓ [groq] Plea before Supreme Court seeks enhancement of compensation 
+   ✓ [groq] Supreme Court calls for Centre's response to PIL seeking min
+   ✓ [groq] Tata Steel–APL Apollo: When deal structuring meets minority 
+   ✓ [groq] Shows Army in bad light: Supreme Court refuses to interfere 
+   ✓ [groq] Krishna Janmabhoomi-Shahi Idgah case: Plea in Allahabad High
+   ✓ [groq] From crude to code, Mukesh Ambani pushes Reliance into a big
+   ✓ [groq] Jio and Accenture set up $480 million venture to automate en
+   ✓ [groq] India bonds steady as traders await Fed decision
+   ✓ [groq] 23-hour US stock trading begins: Opportunities and risks for
+   ✓ [groq] India bonds seen rising as Treasury yields dip on weak US da
+   ✓ [groq] Tech picks: Tata Motors, Cohance among 5 stocks to buy for u
+   ✓ [groq] Global Markets: 5 key triggers investors will track this wee
+   ✓ [groq] Swara Baby Products IPO size cut to Rs 632-cr after 66 pc su
+   ✓ [groq] RCPL expands Brylcreem portfolio into face washes, deodorant
+   ✓ [groq] Indian appliance maker Atomberg to launch IPO on December 11
+   ✓ [groq] Premium Looks, Practical Value: How HP ProBook 4 G2iS Is Red
+   ✓ [groq] Bitcoin hovers near lowest in almost 3 years, hurt by AI thr
+   ✓ [groq] Meta says Australia social media ban hit 1.5 million teen ac
+   ✓ [groq] Governance, not models, will be the AI moat as agents scale:
+   ✓ [groq] Taiwan working with US to investigate transshipment of AI se
+   ✓ [groq] US NSA weighing restrictions on AI-powered cryptography work
+   ✓ [groq] New US chip curbs prompt tighter bank scrutiny of Asia AI da
+   ✓ [groq] OpenAI's Sam Altman says US government to oversee cryptograp
+   ✓ [groq] Israel's Gadi Eisenkot announces formation of government
+   ✓ [groq] Two years after the fall of Assad regime, some Syrian minori
+   ✓ [groq] Gadi Eisenkot set to become Israel's next prime minister: He
+   ✓ [groq] Pakistan accuses Indian spy agency of orchestrating deadly m
+   ✓ [groq] Women’s reservation, a dividend beyond democracy
 
-   Enrichment: 64 stories | reused 46 | native brief 3 | AI 7 (groq=7; 7 calls) | kept stale 0 | key points 0 | no brief 0
-   ~86,100 tokens not spent vs. enriching every story with AI
-   Accuracy check: 7 provider answers | 0 rejected (invented figure, hedging or restated headline) | 0 accepted with a minor flaw after trying a stronger provider
+   Enrichment: 64 stories | reused 21 | native brief 4 | AI 31 (groq=31; 35 calls) | kept stale 0 | key points 0 | no brief 0
+   ~54,900 tokens not spent vs. enriching every story with AI
+   Accuracy check: 33 provider answers | 0 rejected (invented figure, hedging or restated headline) | 3 accepted with a minor flaw after trying a stronger provider
+   Providers disabled this run: anthropic
 
 ────────────────────────────────────────────────────────────
-Feeds:   14 OK  /  4 failed
+Feeds:   13 OK  /  4 failed
 Stories: 64 total  |  legal: 8, business: 8, reliance: 8, retail: 8, tech: 8, world: 8, sports: 8, opinion: 8
-Edition: 2026-12-07   Hero: legal-8b9bc19d
+Edition: 2026-12-07   Hero: legal-59d64996
 ────────────────────────────────────────────────────────────
 
 Wrote stories.json  (64 stories) ✓
 Wrote stories.fallback.json ✓  (fallback updated)
-Archive: 64 stories for 2026-12-07 | 14 stories continue an earlier one
+Archive: 101 stories for 2026-12-07 | 17 stories continue an earlier one
