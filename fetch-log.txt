@@ -1,37 +1,37 @@
 Daily Brief — RSS Fetcher
 
-Cutoff: 2026-11-28 18:52 UTC  (MAX_AGE_HOURS=240)
+Cutoff: 2026-11-28 23:40 UTC  (MAX_AGE_HOURS=240)
   [     legal] fetching https://www.livelaw.in/rss/top-stories
     HTTP 404 — skipping  https://www.livelaw.in/rss/top-stories
   [     legal] fetching https://www.barandbench.com/feed
-    OK  (27,117 bytes)
-    + [legal] Delhi court rejects plea by Lawrence Bishnoi's brother for parole to attend fath
-    + [legal] Non-disclosure of criminal history cannot be a rigid ground to deny bail: Suprem
-    + [legal] Madras High Court censures singers for praising Tamil Nadu CM Vijay during templ
-    + [legal] One who controls the board, controls the company: Lessons for founders from the 
-    → 4 items: 4 accepted, 0 too old, 0 no-date
+    OK  (831 bytes)
+    → 0 items: 0 accepted, 0 too old, 0 no-date
   [     legal] fetching https://www.scconline.com/blog/feed/
     OK  (196,509 bytes)
     + [legal] The Idol and the Algorithm: What a Century of Deity Jurisprudence Can Teach Us A
     + [legal] Delhi High Court quashes cheating and criminal breach of trust FIR after builder
     + [legal] Official position alone no shield from prosecution: SC clarifies scope of S. 197
     + [legal] Cyril Amarchand Mangaldas advises TPG’s The Rise Funds on its investment in Arka
-    → 10 items: 4 accepted, 0 too old, 0 no-date
+    + [legal] ICA IndiaSingapore Symposium 2026: Experts explore new frontiers in cross-borde
+    + [legal] Parallel S. 156(3) CrPC plea during pending S. 202 inquiry, without justificatio
+    + [legal] Police Inspector “had no business” writing to electricity department for disconn
+    + [legal] From shared legal roots to modern dispute resolution: ICA Symposium charts stron
+    → 10 items: 8 accepted, 0 too old, 0 no-date
   [     legal] SKIP (section full) https://feeds.feedburner.com/ndtvnews-law
   [     legal] SKIP (section full) https://theprint.in/category/judiciary/feed/
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=Supreme+Court+India+OR+High+Court+India&hl=en&gl=US&ceid=US:en
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=India+law+legal+court+judgment&hl=en&gl=US&ceid=US:en
   [  business] fetching https://news.google.com/rss/search?q=India+business+economy+market&hl=en&gl=US&ceid=US:en
-    OK  (205,158 bytes)
+    OK  (204,726 bytes)
     + [business] India-EU FTA can boost market access, business partnerships: Piyush Goyal
     + [business] India's economy to reach $19.5 trillion by 2050, emerging markets set to dominat
     ↳ dual-tag [reliance] India's economy to reach $19.5 trillion by 2050, emerging markets set 
     → 100 items: 2 accepted, 98 too old, 0 no-date
   [  business] fetching https://news.google.com/rss/search?q=India+economy+finance+corporate+BSE+NSE&hl=en&gl=US&ceid=US:en
-    OK  (91,230 bytes)
-    → 56 items: 0 accepted, 56 too old, 0 no-date
+    OK  (93,081 bytes)
+    → 57 items: 0 accepted, 57 too old, 0 no-date
   [  business] fetching https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms
-    OK  (48,544 bytes)
+    OK  (48,568 bytes)
     + [business] Venture Catalysts launches Rs 300-cr listed equities investment fund
     ↳ dual-tag [reliance] Venture Catalysts launches Rs 300-cr listed equities investment fund
     + [business] Market Trading Guide: Voltas, Gabriel India among 5 stocks to buy on Wednesday f
@@ -46,33 +46,29 @@ Cutoff: 2026-11-28 18:52 UTC  (MAX_AGE_HOURS=240)
   [  business] SKIP (section full) https://www.livemint.com/rss/companies
   [  business] SKIP (section full) https://www.indiatoday.in/rss/1206514
   [  reliance] fetching https://news.google.com/rss/search?q=Reliance+Industries+OR+Jio+OR+Mukesh+Ambani&hl=en&gl=US&ceid=US:en
-    OK  (147,740 bytes)
+    OK  (155,305 bytes)
     + [reliance] Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Acce
+    + [reliance] From crude to code, Mukesh Ambani pushes Reliance into a bigger global game
+    + [reliance] Reliance Industries shares fall 15% in 2026, but can they bounce back in 2027? N
     + [reliance] Musk's Starlink says met India security norms amid Ambani rivalry
-    + [reliance] Nita Ambani’s jade-green Armani look and sentimental luxury watch steal the show
-    + [reliance] Nita Ambani brings Swiss watchmaker Audemars Piguet to India, inaugurates first 
-    → 100 items: 4 accepted, 96 too old, 0 no-date
-  [  reliance] fetching https://economictimes.indiatimes.com/topic/reliance-industries/rssfeeds/52857114.cms
-    OK  (1,347 bytes)
-    → 1 items: 0 accepted, 1 too old, 0 no-date
-  [  reliance] fetching https://retail.economictimes.indiatimes.com/rss/topstories
-    OK  (10,916 bytes)
-    + [reliance] Pernod Ricard India appoints full-fledged board ahead of its listing plans
-    + [reliance] Vande Bharat food charges explained: Why IRCTC wants passengers to pay whether t
-    → 10 items: 2 accepted, 0 too old, 0 no-date
+    + [reliance] All Rise! From Mukesh Ambani to Uday Kotak: Meet the jury that will pick the win
+    + [reliance] ET Graphics: India's top 50 brands are on the rise
+    → 100 items: 6 accepted, 62 too old, 0 no-date
+  [  reliance] SKIP (section full) https://economictimes.indiatimes.com/topic/reliance-industries/rssfeeds/52857114.cms
+  [  reliance] SKIP (section full) https://retail.economictimes.indiatimes.com/rss/topstories
   [    retail] fetching https://news.google.com/rss/search?q=India+retail+FMCG+ecommerce+consumer&hl=en&gl=US&ceid=US:en
-    OK  (149,843 bytes)
+    OK  (149,411 bytes)
     + [retail] Urban India drives global FMCG growth, while kirana stores continue to rule the 
     → 76 items: 1 accepted, 75 too old, 0 no-date
   [    retail] fetching https://retail.economictimes.indiatimes.com/rss/topstories
     OK  (10,916 bytes)
+    + [retail] Pernod Ricard India appoints full-fledged board ahead of its listing plans
+    + [retail] Vande Bharat food charges explained: Why IRCTC wants passengers to pay whether t
     + [retail] Nestle probes alleged data breach after $80 million ransom demand
     + [retail] BigBasket's bbDaily service set to go off the menu
     + [retail] Curefoods raises Rs 125 crore from BlackSoil to fund Krispy Kreme expansion
     + [retail] S&P Global raises India's FY28 growth forecast to 7.2% from 7 pc
     + [retail] November retail inflation may rise to 6.33 pc on food price pressures: UBI
-    + [retail] Welspun to expand Anjar towel manufacturing capacity, targets world’s largest te
-    + [retail] P&G Hygiene and Health Care appoints Razane Jamaleddine as CFO from February 202
     → 10 items: 7 accepted, 0 too old, 0 no-date
   [    retail] SKIP (section full) https://www.thehindubusinessline.com/feeder/default.rss
   [    retail] SKIP (section full) https://www.livemint.com/rss/industry
@@ -94,18 +90,18 @@ Cutoff: 2026-11-28 18:52 UTC  (MAX_AGE_HOURS=240)
   [      tech] SKIP (section full) https://techcrunch.com/feed/
   [      tech] SKIP (section full) https://www.ndtv.com/feed/tech-gadgets
   [     world] fetching https://feeds.voanews.com/rss/english/news
-    OK  (48,256 bytes)
+    OK  (48,601 bytes)
   WARN parse: not well-formed (invalid token): line 6, column 154
   [     world] fetching https://feeds.npr.org/1004/rss.xml
-    OK  (14,623 bytes)
+    OK  (14,536 bytes)
+    + [world] New Russian tactics have killed Ukrainians, damaged buildings and changed life i
+    + [world] 'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza
     + [world] Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute
     + [world] A far-right party will lead a German state for the first time since the Nazi era
     + [world] SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for a
     + [world] UAE trained Colombian mercenaries to fight Sudan's RSF militia, report finds
     + [world] As Germany's far-right AfD prepares to govern its first state, resistance is gro
     + [world] Malaysia deports 1,450 Myanmar nationals, including children, despite safety fea
-    + [world] Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reele
-    + [world] Israel's Gadi Eisenkot announces formation of government
     → 10 items: 8 accepted, 0 too old, 0 no-date
   [     world] SKIP (section full) https://news.google.com/rss/search?q=India+world+news+international&hl=en&gl=US&ceid=US:en
   [     world] SKIP (section full) https://news.google.com/rss/search?q=world+news+geopolitics&hl=en&gl=US&ceid=US:en
@@ -114,26 +110,26 @@ Cutoff: 2026-11-28 18:52 UTC  (MAX_AGE_HOURS=240)
   [     world] SKIP (section full) https://feeds.reuters.com/reuters/topNews
   [     world] SKIP (section full) https://www.theguardian.com/world/rss
   [    sports] fetching https://news.google.com/rss/search?q=cricket+India+IPL+Test+match&hl=en&gl=US&ceid=US:en
-    OK  (157,986 bytes)
+    OK  (160,658 bytes)
     + [sports] Yashasvi Jaiswal keeps faith in his game despite limited white-ball chances
     + [sports] Live Cricket Scores Today – India Cricket, IPL, Test, ODI & T20I Schedule
     + [sports] Shubman Gill captaincy record in all formats - Tests, T20Is, ODIs, IPL and more
-    + [sports] Vaibhav Sooryavanshi
-    + [sports] ‘Look at money spent advertising IPL and franchise cricket, Test cricket needs t
     + [sports] Pretorius, Ngidi named in South Africa squad for England Tests
-    → 100 items: 6 accepted, 94 too old, 0 no-date
+    + [sports] ‘Look at money spent advertising IPL and franchise cricket, Test cricket needs t
+    → 100 items: 5 accepted, 95 too old, 0 no-date
   [    sports] fetching https://www.espncricinfo.com/rss/content/story/feeds/0.xml
     OK  (90,357 bytes)
     + [sports] Perth Scorchers start sales process, to meet an IPL club in Chennai
     + [sports] Carse, Crocombe head Lions pace pack pushing for Test spots
-    → 100 items: 2 accepted, 0 too old, 0 no-date
+    + [sports] Ben Stokes signs 'flexible' contract with Durham for 2027 season
+    → 100 items: 3 accepted, 0 too old, 0 no-date
   [    sports] SKIP (section full) https://www.cricbuzz.com/rss-feeds/cricket-news
   [    sports] SKIP (section full) https://news.google.com/rss/search?q=football+soccer+Premier+League+UEFA+Champions+League&hl=en&gl=IN&ceid=IN:en
   [    sports] SKIP (section full) https://news.google.com/rss/search?q=Indian+Super+League+ISL+Indian+football+soccer&hl=en&gl=US&ceid=US:en
   [    sports] SKIP (section full) https://feeds.bbci.co.uk/sport/football/rss.xml
   [    sports] SKIP (section full) https://timesofindia.indiatimes.com/rss/4719148.cms
   [   opinion] fetching https://news.google.com/rss/search?q=India+opinion+editorial+analysis&hl=en&gl=US&ceid=US:en
-    OK  (124,272 bytes)
+    OK  (124,588 bytes)
     + [opinion] Daily Editorial Analysis 3 December 2026
     + [opinion] India Climbs Five Places in Global Corruption Rankings: What Does It Really Mean
     → 80 items: 2 accepted, 78 too old, 0 no-date
@@ -143,9 +139,9 @@ Cutoff: 2026-11-28 18:52 UTC  (MAX_AGE_HOURS=240)
     OK  (12,119 bytes)
   WARN parse: syntax error: line 1, column 0
   [   opinion] fetching https://economictimes.indiatimes.com/opinion/rssfeeds/897228639.cms
-    OK  (53,489 bytes)
+    OK  (53,490 bytes)
     + [opinion] Tiger Global verdict pushes govt to clarify tax treaty rules
-    + [opinion] ¥€$, BankOn Certainty: India revises tax treaty rules to boost foreign investor 
+    + [opinion] ¥€$, Bank on certainty: India revises tax treaty rules to boost foreign investor
     + [opinion] Emotional detox
     + [opinion] SpiceJet mustn’t be allowed to die merely because its promoter-CEO can’t bring h
     + [opinion] India's CSR next act needs sharper focus on impact, long-term goals
@@ -154,74 +150,67 @@ Cutoff: 2026-11-28 18:52 UTC  (MAX_AGE_HOURS=240)
   [   opinion] SKIP (section full) https://www.thehindu.com/opinion/feeder/default.rss
   [   opinion] SKIP (section full) https://theprint.in/category/opinion/feed/
 
-── Page fetch (37 stories, 8 workers) ─────────────────────────────
+── Page fetch (39 stories, 8 workers) ─────────────────────────────
+   ✓ [     legal] Cyril Amarchand Mangaldas advises TPG’s The Rise Funds on it
+   ✓ [     legal] ICA IndiaSingapore Symposium 2026: Experts explore new fron
+   ✓ [     legal] From shared legal roots to modern dispute resolution: ICA Sy
    ✗ [  business] India-EU FTA can boost market access, business partnerships:: no og:image/twitter:image tag found
    ✗ [  business] India's economy to reach $19.5 trillion by 2050, emerging ma: no og:image/twitter:image tag found
    ✗ [  reliance] Ambani’s Jio takes aim at the US enterprise AI market in $48: no og:image/twitter:image tag found
-   ✗ [  reliance] India's economy to reach $19.5 trillion by 2050, emerging ma: no og:image/twitter:image tag found
+   ✓ [     legal] The Idol and the Algorithm: What a Century of Deity Jurispru
    ✗ [  reliance] Musk's Starlink says met India security norms amid Ambani ri: no og:image/twitter:image tag found
-   ✗ [  reliance] Nita Ambani’s jade-green Armani look and sentimental luxury : no og:image/twitter:image tag found
-   ✗ [  reliance] Nita Ambani brings Swiss watchmaker Audemars Piguet to India: no og:image/twitter:image tag found
+   ✗ [  reliance] Reliance Industries shares fall 15% in 2026, but can they bo: no og:image/twitter:image tag found
+   ✓ [     legal] Parallel S. 156(3) CrPC plea during pending S. 202 inquiry, 
+   ✗ [  reliance] India's economy to reach $19.5 trillion by 2050, emerging ma: no og:image/twitter:image tag found
    ✗ [    retail] Urban India drives global FMCG growth, while kirana stores c: no og:image/twitter:image tag found
-   ✓ [     world] SCOTUS weighs voter registration case. And, Trump to use Tik
+   ✓ [     legal] Delhi High Court quashes cheating and criminal breach of tru
+   ✗ [  reliance] From crude to code, Mukesh Ambani pushes Reliance into a big: no og:image/twitter:image tag found
+   ✗ [  reliance] All Rise! From Mukesh Ambani to Uday Kotak: Meet the jury th: no og:image/twitter:image tag found
+   ✓ [     legal] Police Inspector “had no business” writing to electricity de
+   ✓ [     legal] Official position alone no shield from prosecution: SC clari
+   ✗ [  reliance] ET Graphics: India's top 50 brands are on the rise: no og:image/twitter:image tag found
    ✓ [     world] A far-right party will lead a German state for the first tim
-   ✓ [     world] Chinese chef's U.S. death sparks outrage in China as Asian s
-   ✓ [     world] As Germany's far-right AfD prepares to govern its first stat
+   ✓ [     world] New Russian tactics have killed Ukrainians, damaged building
+   ✓ [     world] 'NAZA' filmmakers expose Israeli military's killing of civil
+   ✓ [     world] SCOTUS weighs voter registration case. And, Trump to use Tik
    ✓ [     world] UAE trained Colombian mercenaries to fight Sudan's RSF milit
    ✓ [     world] Malaysia deports 1,450 Myanmar nationals, including children
-   ✓ [     world] Israel's Gadi Eisenkot announces formation of government
-   ✗ [    sports] Yashasvi Jaiswal keeps faith in his game despite limited whi: no og:image/twitter:image tag found
-   ✓ [     world] Gadi Eisenkot set to become Israel's new PM. And, Chuck Schu
-   ✗ [    sports] Live Cricket Scores Today – India Cricket, IPL, Test, ODI & : no og:image/twitter:image tag found
    ✗ [    sports] Shubman Gill captaincy record in all formats - Tests, T20Is,: no og:image/twitter:image tag found
-   ✗ [    sports] Vaibhav Sooryavanshi: no og:image/twitter:image tag found
-   ✗ [    sports] ‘Look at money spent advertising IPL and franchise cricket, : no og:image/twitter:image tag found
-   ✗ [    sports] Pretorius, Ngidi named in South Africa squad for England Tes: no og:image/twitter:image tag found
+   ✓ [     world] As Germany's far-right AfD prepares to govern its first stat
+   ✓ [     world] Chinese chef's U.S. death sparks outrage in China as Asian s
+   ✗ [    sports] Yashasvi Jaiswal keeps faith in his game despite limited whi: no og:image/twitter:image tag found
    ✗ [   opinion] Daily Editorial Analysis 3 December 2026: no og:image/twitter:image tag found
+   ✗ [    sports] ‘Look at money spent advertising IPL and franchise cricket, : no og:image/twitter:image tag found
+   ✗ [    sports] Live Cricket Scores Today – India Cricket, IPL, Test, ODI & : no og:image/twitter:image tag found
    ✗ [   opinion] India Climbs Five Places in Global Corruption Rankings: What: no og:image/twitter:image tag found
-   ✓ [     legal] Cyril Amarchand Mangaldas advises TPG’s The Rise Funds on it
-   ✓ [     legal] The Idol and the Algorithm: What a Century of Deity Jurispru
-   ✓ [     legal] Delhi High Court quashes cheating and criminal breach of tru
-   ✓ [     legal] Official position alone no shield from prosecution: SC clari
-   images: 12 found, 16 not found  |  page text: 12 stories
+   ✗ [    sports] Pretorius, Ngidi named in South Africa squad for England Tes: no og:image/twitter:image tag found
+   images: 16 found, 17 not found  |  page text: 9 stories
 
-── AI notes (25 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
-   ✓ [groq] Delhi court rejects plea by Lawrence Bishnoi's brother for p
-   ✓ [groq] Non-disclosure of criminal history cannot be a rigid ground 
-   ✓ [groq] Madras High Court censures singers for praising Tamil Nadu C
-   ✓ [groq] One who controls the board, controls the company: Lessons fo
-   ✓ [groq] Venture Catalysts launches Rs 300-cr listed equities investm
-   ✓ [groq] The Idol and the Algorithm: What a Century of Deity Jurispru
-   ✓ [groq] Delhi High Court quashes cheating and criminal breach of tru
-   ✓ [groq] Official position alone no shield from prosecution: SC clari
+── AI notes (11 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
+   ✓ [groq] From crude to code, Mukesh Ambani pushes Reliance into a big
+   ✓ [groq] Reliance Industries shares fall 15% in 2026, but can they bo
+   ~ [groq] All Rise! From Mukesh Ambani to Uday Kotak: Meet the jury th  (names no court, regulator or statute)
+   ✓ [gemini] All Rise! From Mukesh Ambani to Uday Kotak: Meet the jury th
+   ~ [groq] ET Graphics: India's top 50 brands are on the rise  (names no court, regulator or statute)
+   ✓ [gemini] ET Graphics: India's top 50 brands are on the rise
+   ✓ [groq] Parallel S. 156(3) CrPC plea during pending S. 202 inquiry, 
+   ✓ [groq] Police Inspector “had no business” writing to electricity de
    ✓ [groq] Pernod Ricard India appoints full-fledged board ahead of its
-   ✓ [groq] India-EU FTA can boost market access, business partnerships:
-   ✓ [groq] Venture Catalysts launches Rs 300-cr listed equities investm
-   ✓ [groq] Market Trading Guide: Voltas, Gabriel India among 5 stocks t
-   ✓ [groq] Tesla-SpaceX mega-merger falls through after months of talks
-   ✓ [groq] Piccadily Agro Industries among 8 stocks that hit 52-week lo
-   ✓ [groq] Fibe IPO: Chiratae Ventures, Piramal Finance among investors
-   ✓ [groq] GQG Partners likely offloads Adani Power shares worth $1.35 
-   ✓ [groq] Create, Build and Grow Online with Hostinger’s AI-powered to
-   ✓ [groq] Chinese chef's U.S. death sparks outrage in China as Asian s
-   ✓ [groq] A far-right party will lead a German state for the first tim
-   ✓ [groq] SCOTUS weighs voter registration case. And, Trump to use Tik
-   ✓ [groq] Daily Editorial Analysis 3 December 2026
-   ✓ [groq] Tiger Global verdict pushes govt to clarify tax treaty rules
-   ✓ [groq] ¥€$, BankOn Certainty: India revises tax treaty rules to boo
-   ✓ [groq] Emotional detox
-   ✓ [groq] SpiceJet mustn’t be allowed to die merely because its promot
+   ✓ [groq] Vande Bharat food charges explained: Why IRCTC wants passeng
+   ✓ [groq] New Russian tactics have killed Ukrainians, damaged building
+   ✓ [groq] 'NAZA' filmmakers expose Israeli military's killing of civil
+   ✓ [groq] ¥€$, Bank on certainty: India revises tax treaty rules to bo
 
-   Enrichment: 64 stories | reused 28 | native brief 3 | AI 25 (groq=25; 26 calls) | kept stale 0 | key points 0 | no brief 0
-   ~62,700 tokens not spent vs. enriching every story with AI
-   Accuracy check: 25 provider answers | 0 rejected (invented figure, hedging or restated headline) | 0 accepted with a minor flaw after trying a stronger provider
+   Enrichment: 64 stories | reused 40 | native brief 5 | AI 11 (groq=9, gemini=2; 13 calls) | kept stale 0 | key points 0 | no brief 0
+   ~80,900 tokens not spent vs. enriching every story with AI
+   Accuracy check: 13 provider answers | 0 rejected (invented figure, hedging or restated headline) | 2 accepted with a minor flaw after trying a stronger provider
 
 ────────────────────────────────────────────────────────────
-Feeds:   16 OK  /  4 failed
+Feeds:   14 OK  /  4 failed
 Stories: 64 total  |  legal: 8, business: 8, reliance: 8, retail: 8, tech: 8, world: 8, sports: 8, opinion: 8
-Edition: 2026-12-09   Hero: legal-1963a2fe
+Edition: 2026-12-09   Hero: business-4d730e0c
 ────────────────────────────────────────────────────────────
 
 Wrote stories.json  (64 stories) ✓
 Wrote stories.fallback.json ✓  (fallback updated)
-Archive: 64 stories for 2026-12-09 | 9 stories continue an earlier one
+Archive: 77 stories for 2026-12-09 | 8 stories continue an earlier one
