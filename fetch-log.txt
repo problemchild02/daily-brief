@@ -1,87 +1,85 @@
 Daily Brief — RSS Fetcher
 
-Cutoff: 2026-11-28 23:40 UTC  (MAX_AGE_HOURS=240)
+Cutoff: 2026-11-29 11:49 UTC  (MAX_AGE_HOURS=240)
   [     legal] fetching https://www.livelaw.in/rss/top-stories
     HTTP 404 — skipping  https://www.livelaw.in/rss/top-stories
   [     legal] fetching https://www.barandbench.com/feed
-    OK  (831 bytes)
-    → 0 items: 0 accepted, 0 too old, 0 no-date
-  [     legal] fetching https://www.scconline.com/blog/feed/
-    OK  (196,509 bytes)
-    + [legal] The Idol and the Algorithm: What a Century of Deity Jurisprudence Can Teach Us A
-    + [legal] Delhi High Court quashes cheating and criminal breach of trust FIR after builder
-    + [legal] Official position alone no shield from prosecution: SC clarifies scope of S. 197
-    + [legal] Cyril Amarchand Mangaldas advises TPG’s The Rise Funds on its investment in Arka
-    + [legal] ICA IndiaSingapore Symposium 2026: Experts explore new frontiers in cross-borde
-    + [legal] Parallel S. 156(3) CrPC plea during pending S. 202 inquiry, without justificatio
-    + [legal] Police Inspector “had no business” writing to electricity department for disconn
-    + [legal] From shared legal roots to modern dispute resolution: ICA Symposium charts stron
-    → 10 items: 8 accepted, 0 too old, 0 no-date
+    OK  (111,902 bytes)
+    + [legal] Delhi High Court skeptical about allowing Lawrence Bishnoi's brother to attend f
+    + [legal] Delhi High Court denies interim relief to Novo Nordisk in patent case against To
+    + [legal] Will provide details about LOC against CJP's Saurav Das: Centre tells Delhi High
+    + [legal] The veil holds: PMLA attachment, separate personality and the business next door
+    + [legal] Kerala High Court again urges Centre to establish AIIMS in Kerala
+    + [legal] Man gets 3-month jail term for obstructing former Kerala High Court Chief Justic
+    + [legal] Another former executive moves NCLT against Oberoi Hotels over ₹28 crore claim
+    + [legal] UP government calls RPNLUP General Council meeting to consider removal of Vice-C
+    → 19 items: 8 accepted, 0 too old, 0 no-date
+  [     legal] SKIP (section full) https://www.scconline.com/blog/feed/
   [     legal] SKIP (section full) https://feeds.feedburner.com/ndtvnews-law
   [     legal] SKIP (section full) https://theprint.in/category/judiciary/feed/
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=Supreme+Court+India+OR+High+Court+India&hl=en&gl=US&ceid=US:en
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=India+law+legal+court+judgment&hl=en&gl=US&ceid=US:en
   [  business] fetching https://news.google.com/rss/search?q=India+business+economy+market&hl=en&gl=US&ceid=US:en
-    OK  (204,726 bytes)
+    OK  (204,320 bytes)
+    + [business] Share Market Live, Share Market Today: Latest Share Market News, Share Market Li
     + [business] India-EU FTA can boost market access, business partnerships: Piyush Goyal
     + [business] India's economy to reach $19.5 trillion by 2050, emerging markets set to dominat
     ↳ dual-tag [reliance] India's economy to reach $19.5 trillion by 2050, emerging markets set 
-    → 100 items: 2 accepted, 98 too old, 0 no-date
+    → 100 items: 3 accepted, 97 too old, 0 no-date
   [  business] fetching https://news.google.com/rss/search?q=India+economy+finance+corporate+BSE+NSE&hl=en&gl=US&ceid=US:en
-    OK  (93,081 bytes)
-    → 57 items: 0 accepted, 57 too old, 0 no-date
+    OK  (96,104 bytes)
+    → 59 items: 0 accepted, 55 too old, 0 no-date
   [  business] fetching https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms
-    OK  (48,568 bytes)
-    + [business] Venture Catalysts launches Rs 300-cr listed equities investment fund
-    ↳ dual-tag [reliance] Venture Catalysts launches Rs 300-cr listed equities investment fund
-    + [business] Market Trading Guide: Voltas, Gabriel India among 5 stocks to buy on Wednesday f
-    + [business] Tesla-SpaceX mega-merger falls through after months of talks. What went wrong?
-    + [business] Piccadily Agro Industries among 8 stocks that hit 52-week lows and fell up to 20
-    + [business] Fibe IPO: Chiratae Ventures, Piramal Finance among investors eyeing big returns
-    + [business] GQG Partners likely offloads Adani Power shares worth $1.35 billion: Report
-    → 50 items: 6 accepted, 0 too old, 0 no-date
+    OK  (48,160 bytes)
+    + [business] Investors pile into Adani’s latest retail bond sale on first day
+    + [business] Rupee ends flat, forward premiums slip with focus turning to Fed decision
+    + [business] Oyo’s five-year IPO journey: From Rs 8,430 crore issue in 2021 to Rs 3,350 crore
+    + [business] What's driving Microsoft's latest stock market rally?
+    + [business] Can Synopsys sustain its rally after strong FY27 guidance?
+    → 50 items: 5 accepted, 0 too old, 0 no-date
   [  business] SKIP (section full) https://economictimes.indiatimes.com/industry/rssfeeds/13352306.cms
   [  business] SKIP (section full) https://www.thehindubusinessline.com/feeder/default.rss
   [  business] SKIP (section full) https://www.business-standard.com/rss/home_page_top_stories.rss
   [  business] SKIP (section full) https://www.livemint.com/rss/companies
   [  business] SKIP (section full) https://www.indiatoday.in/rss/1206514
   [  reliance] fetching https://news.google.com/rss/search?q=Reliance+Industries+OR+Jio+OR+Mukesh+Ambani&hl=en&gl=US&ceid=US:en
-    OK  (155,305 bytes)
-    + [reliance] Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Acce
-    + [reliance] From crude to code, Mukesh Ambani pushes Reliance into a bigger global game
-    + [reliance] Reliance Industries shares fall 15% in 2026, but can they bounce back in 2027? N
+    OK  (168,152 bytes)
+    + [reliance] Defence, satellites and chips: Where could Mukesh Ambani's next $100 billion gro
+    + [reliance] Reliance Industries Limited. . An artist first, a patron always. Mrs. Nita Mukes
     + [reliance] Musk's Starlink says met India security norms amid Ambani rivalry
-    + [reliance] All Rise! From Mukesh Ambani to Uday Kotak: Meet the jury that will pick the win
+    + [reliance] From crude to code, Mukesh Ambani pushes Reliance into a bigger global game
+    + [reliance] Reliance Industries Limited. . A heartfelt tribute from a daughter to her mother
+    + [reliance] Reliance Industries shares fall 15% in 2026, but can they bounce back in 2027? N
     + [reliance] ET Graphics: India's top 50 brands are on the rise
-    → 100 items: 6 accepted, 62 too old, 0 no-date
+    → 100 items: 7 accepted, 24 too old, 0 no-date
   [  reliance] SKIP (section full) https://economictimes.indiatimes.com/topic/reliance-industries/rssfeeds/52857114.cms
   [  reliance] SKIP (section full) https://retail.economictimes.indiatimes.com/rss/topstories
   [    retail] fetching https://news.google.com/rss/search?q=India+retail+FMCG+ecommerce+consumer&hl=en&gl=US&ceid=US:en
-    OK  (149,411 bytes)
+    OK  (149,833 bytes)
     + [retail] Urban India drives global FMCG growth, while kirana stores continue to rule the 
     → 76 items: 1 accepted, 75 too old, 0 no-date
   [    retail] fetching https://retail.economictimes.indiatimes.com/rss/topstories
-    OK  (10,916 bytes)
-    + [retail] Pernod Ricard India appoints full-fledged board ahead of its listing plans
-    + [retail] Vande Bharat food charges explained: Why IRCTC wants passengers to pay whether t
-    + [retail] Nestle probes alleged data breach after $80 million ransom demand
-    + [retail] BigBasket's bbDaily service set to go off the menu
-    + [retail] Curefoods raises Rs 125 crore from BlackSoil to fund Krispy Kreme expansion
-    + [retail] S&P Global raises India's FY28 growth forecast to 7.2% from 7 pc
-    + [retail] November retail inflation may rise to 6.33 pc on food price pressures: UBI
+    OK  (10,622 bytes)
+    + [retail] ADB raises India's growth forecast to 7.1 pc on household spending, infrastructu
+    + [retail] Wholesale inflation likely to remain in double digits in FY27 despite Nov modera
+    + [retail] Diageo India names Crompton’s Kaleeswaran Arunachalam as CFO
+    + [retail] Godrej Consumer appoints Jubilant FoodWorks finance chief Suman Hegde as CFO
+    + [retail] Mary Brown expects India biz to be 10x its Canada business; plans 220 outlets by
+    + [retail] Instamart to scale back operations in 10 cities amid quick commerce reset
+    + [retail] Bajaj Consumer Care appoints Vivek Gaurav as head of supply chain, operations an
     → 10 items: 7 accepted, 0 too old, 0 no-date
   [    retail] SKIP (section full) https://www.thehindubusinessline.com/feeder/default.rss
   [    retail] SKIP (section full) https://www.livemint.com/rss/industry
   [      tech] fetching https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms
-    OK  (47,217 bytes)
-    + [tech] Create, Build and Grow Online with Hostinger’s AI-powered tools
-    + [tech] US Supreme Court rejects Intel, Google challenge to US agency's patent-review po
-    + [tech] US defense tech boom heads for shakeout as startups fight for Pentagon dollars
-    + [tech] Nvidia agreed to 'non public' conditions with China to get key technology, testi
-    + [tech] An evening of innovation, insights, networking: Technophiles India hosts 8th edi
-    + [tech] Premium Looks, Practical Value: How HP ProBook 4 G2iS Is Redefining Business Lap
-    + [tech] Bitcoin hovers near lowest in almost 3 years, hurt by AI threat to encryption
-    + [tech] Meta says Australia social media ban hit 1.5 million teen accounts in first year
+    OK  (46,722 bytes)
+    + [tech] Claude helped find dwarf planet candidate, Anthropic says
+    + [tech] AI agents overtake humans, account for 79% of OpenRouter token usage in November
+    + [tech] Australia latest victim in global surge of AI-fuelled hacks
+    + [tech] Microsoft to renew call for US cloud providers to vet AI customers, flag misuse
+    + [tech] Ethereum Foundation targets early 2027 for quantum security upgrade
+    + [tech] Nobel laureates urge AI lab employees to define limits of AI development
+    + [tech] Anthropic prohibits use of Claude to break encryption
+    + [tech] Meta board ends Bosworth's officer status, retains as CTO
     → 50 items: 8 accepted, 0 too old, 0 no-date
   [      tech] SKIP (section full) https://news.google.com/rss/search?q=India+tech+DPDP+MeitY+startup+AI+regulation&hl=en&gl=US&ceid=US:en
   [      tech] SKIP (section full) https://www.medianama.com/feed/
@@ -90,18 +88,18 @@ Cutoff: 2026-11-28 23:40 UTC  (MAX_AGE_HOURS=240)
   [      tech] SKIP (section full) https://techcrunch.com/feed/
   [      tech] SKIP (section full) https://www.ndtv.com/feed/tech-gadgets
   [     world] fetching https://feeds.voanews.com/rss/english/news
-    OK  (48,601 bytes)
+    OK  (48,600 bytes)
   WARN parse: not well-formed (invalid token): line 6, column 154
   [     world] fetching https://feeds.npr.org/1004/rss.xml
-    OK  (14,536 bytes)
+    OK  (14,777 bytes)
+    + [world] Syrians celebrate the anniversary of the fall of a dictator
+    + [world] Iran-backed Houthi rebels strike skyscraper in Saudi capital
+    + [world] House panel says CIA interfered with findings about 'Havana syndrome'
+    + [world] It's the first study to gauge what actually happened with HIV deaths after USAID
     + [world] New Russian tactics have killed Ukrainians, damaged buildings and changed life i
     + [world] 'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza
     + [world] Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute
     + [world] A far-right party will lead a German state for the first time since the Nazi era
-    + [world] SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for a
-    + [world] UAE trained Colombian mercenaries to fight Sudan's RSF militia, report finds
-    + [world] As Germany's far-right AfD prepares to govern its first state, resistance is gro
-    + [world] Malaysia deports 1,450 Myanmar nationals, including children, despite safety fea
     → 10 items: 8 accepted, 0 too old, 0 no-date
   [     world] SKIP (section full) https://news.google.com/rss/search?q=India+world+news+international&hl=en&gl=US&ceid=US:en
   [     world] SKIP (section full) https://news.google.com/rss/search?q=world+news+geopolitics&hl=en&gl=US&ceid=US:en
@@ -110,28 +108,28 @@ Cutoff: 2026-11-28 23:40 UTC  (MAX_AGE_HOURS=240)
   [     world] SKIP (section full) https://feeds.reuters.com/reuters/topNews
   [     world] SKIP (section full) https://www.theguardian.com/world/rss
   [    sports] fetching https://news.google.com/rss/search?q=cricket+India+IPL+Test+match&hl=en&gl=US&ceid=US:en
-    OK  (160,658 bytes)
+    OK  (157,942 bytes)
+    + [sports] Shubman Gill captaincy record in all formats - Tests, T20Is, ODIs, IPL and more
     + [sports] Yashasvi Jaiswal keeps faith in his game despite limited white-ball chances
     + [sports] Live Cricket Scores Today – India Cricket, IPL, Test, ODI & T20I Schedule
-    + [sports] Shubman Gill captaincy record in all formats - Tests, T20Is, ODIs, IPL and more
-    + [sports] Pretorius, Ngidi named in South Africa squad for England Tests
-    + [sports] ‘Look at money spent advertising IPL and franchise cricket, Test cricket needs t
-    → 100 items: 5 accepted, 95 too old, 0 no-date
+    → 100 items: 3 accepted, 97 too old, 0 no-date
   [    sports] fetching https://www.espncricinfo.com/rss/content/story/feeds/0.xml
-    OK  (90,357 bytes)
-    + [sports] Perth Scorchers start sales process, to meet an IPL club in Chennai
-    + [sports] Carse, Crocombe head Lions pace pack pushing for Test spots
-    + [sports] Ben Stokes signs 'flexible' contract with Durham for 2027 season
-    → 100 items: 3 accepted, 0 too old, 0 no-date
+    OK  (90,603 bytes)
+    + [sports] Cummins booed to the crease, but runs bring cheers
+    + [sports] Derbyshire bring in Connor Esterhuizen for 2027 season
+    + [sports] Clayton's debut hundred gives Australia the edge in Perth heat
+    + [sports] South Africa field six debutants, ask India to bowl in Gqeberha
+    + [sports] PBKS and GT complete Shedge-Brar trade ahead of IPL 2027
+    → 100 items: 5 accepted, 0 too old, 0 no-date
   [    sports] SKIP (section full) https://www.cricbuzz.com/rss-feeds/cricket-news
   [    sports] SKIP (section full) https://news.google.com/rss/search?q=football+soccer+Premier+League+UEFA+Champions+League&hl=en&gl=IN&ceid=IN:en
   [    sports] SKIP (section full) https://news.google.com/rss/search?q=Indian+Super+League+ISL+Indian+football+soccer&hl=en&gl=US&ceid=US:en
   [    sports] SKIP (section full) https://feeds.bbci.co.uk/sport/football/rss.xml
   [    sports] SKIP (section full) https://timesofindia.indiatimes.com/rss/4719148.cms
   [   opinion] fetching https://news.google.com/rss/search?q=India+opinion+editorial+analysis&hl=en&gl=US&ceid=US:en
-    OK  (124,588 bytes)
+    OK  (123,938 bytes)
     + [opinion] Daily Editorial Analysis 3 December 2026
-    + [opinion] India Climbs Five Places in Global Corruption Rankings: What Does It Really Mean
+    + [opinion] Why Lakhs of Indian Students Choose to Study Abroad and What It Means for Their 
     → 80 items: 2 accepted, 78 too old, 0 no-date
   [   opinion] fetching https://scroll.in/rss
     HTTP 404 — skipping  https://scroll.in/rss
@@ -150,67 +148,84 @@ Cutoff: 2026-11-28 23:40 UTC  (MAX_AGE_HOURS=240)
   [   opinion] SKIP (section full) https://www.thehindu.com/opinion/feeder/default.rss
   [   opinion] SKIP (section full) https://theprint.in/category/opinion/feed/
 
-── Page fetch (39 stories, 8 workers) ─────────────────────────────
-   ✓ [     legal] Cyril Amarchand Mangaldas advises TPG’s The Rise Funds on it
-   ✓ [     legal] ICA IndiaSingapore Symposium 2026: Experts explore new fron
-   ✓ [     legal] From shared legal roots to modern dispute resolution: ICA Sy
+── Page fetch (43 stories, 8 workers) ─────────────────────────────
    ✗ [  business] India-EU FTA can boost market access, business partnerships:: no og:image/twitter:image tag found
+   ✗ [  business] Share Market Live, Share Market Today: Latest Share Market N: no og:image/twitter:image tag found
    ✗ [  business] India's economy to reach $19.5 trillion by 2050, emerging ma: no og:image/twitter:image tag found
-   ✗ [  reliance] Ambani’s Jio takes aim at the US enterprise AI market in $48: no og:image/twitter:image tag found
-   ✓ [     legal] The Idol and the Algorithm: What a Century of Deity Jurispru
+   ✗ [  reliance] Defence, satellites and chips: Where could Mukesh Ambani's n: no og:image/twitter:image tag found
    ✗ [  reliance] Musk's Starlink says met India security norms amid Ambani ri: no og:image/twitter:image tag found
-   ✗ [  reliance] Reliance Industries shares fall 15% in 2026, but can they bo: no og:image/twitter:image tag found
-   ✓ [     legal] Parallel S. 156(3) CrPC plea during pending S. 202 inquiry, 
-   ✗ [  reliance] India's economy to reach $19.5 trillion by 2050, emerging ma: no og:image/twitter:image tag found
-   ✗ [    retail] Urban India drives global FMCG growth, while kirana stores c: no og:image/twitter:image tag found
-   ✓ [     legal] Delhi High Court quashes cheating and criminal breach of tru
+   ✗ [  reliance] Reliance Industries Limited. . An artist first, a patron alw: no og:image/twitter:image tag found
    ✗ [  reliance] From crude to code, Mukesh Ambani pushes Reliance into a big: no og:image/twitter:image tag found
-   ✗ [  reliance] All Rise! From Mukesh Ambani to Uday Kotak: Meet the jury th: no og:image/twitter:image tag found
-   ✓ [     legal] Police Inspector “had no business” writing to electricity de
-   ✓ [     legal] Official position alone no shield from prosecution: SC clari
+   ✗ [  reliance] Reliance Industries Limited. . A heartfelt tribute from a da: no og:image/twitter:image tag found
+   ✗ [  reliance] Reliance Industries shares fall 15% in 2026, but can they bo: no og:image/twitter:image tag found
    ✗ [  reliance] ET Graphics: India's top 50 brands are on the rise: no og:image/twitter:image tag found
-   ✓ [     world] A far-right party will lead a German state for the first tim
+   ✗ [    retail] Urban India drives global FMCG growth, while kirana stores c: no og:image/twitter:image tag found
    ✓ [     world] New Russian tactics have killed Ukrainians, damaged building
+   ✓ [     world] House panel says CIA interfered with findings about 'Havana 
+   ✗ [  reliance] India's economy to reach $19.5 trillion by 2050, emerging ma: HTTP 429
    ✓ [     world] 'NAZA' filmmakers expose Israeli military's killing of civil
-   ✓ [     world] SCOTUS weighs voter registration case. And, Trump to use Tik
-   ✓ [     world] UAE trained Colombian mercenaries to fight Sudan's RSF milit
-   ✓ [     world] Malaysia deports 1,450 Myanmar nationals, including children
-   ✗ [    sports] Shubman Gill captaincy record in all formats - Tests, T20Is,: no og:image/twitter:image tag found
-   ✓ [     world] As Germany's far-right AfD prepares to govern its first stat
+   ✓ [     world] It's the first study to gauge what actually happened with HI
    ✓ [     world] Chinese chef's U.S. death sparks outrage in China as Asian s
+   ✗ [    sports] Live Cricket Scores Today – India Cricket, IPL, Test, ODI & : no og:image/twitter:image tag found
+   ✓ [     world] Iran-backed Houthi rebels strike skyscraper in Saudi capital
+   ✗ [    sports] Shubman Gill captaincy record in all formats - Tests, T20Is,: no og:image/twitter:image tag found
+   ✓ [     world] A far-right party will lead a German state for the first tim
    ✗ [    sports] Yashasvi Jaiswal keeps faith in his game despite limited whi: no og:image/twitter:image tag found
    ✗ [   opinion] Daily Editorial Analysis 3 December 2026: no og:image/twitter:image tag found
-   ✗ [    sports] ‘Look at money spent advertising IPL and franchise cricket, : no og:image/twitter:image tag found
-   ✗ [    sports] Live Cricket Scores Today – India Cricket, IPL, Test, ODI & : no og:image/twitter:image tag found
-   ✗ [   opinion] India Climbs Five Places in Global Corruption Rankings: What: no og:image/twitter:image tag found
-   ✗ [    sports] Pretorius, Ngidi named in South Africa squad for England Tes: no og:image/twitter:image tag found
-   images: 16 found, 17 not found  |  page text: 9 stories
+   ✗ [   opinion] Why Lakhs of Indian Students Choose to Study Abroad and What: no og:image/twitter:image tag found
+   ✓ [     world] Syrians celebrate the anniversary of the fall of a dictator
+   images: 8 found, 17 not found  |  page text: 17 stories
 
-── AI notes (11 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
-   ✓ [groq] From crude to code, Mukesh Ambani pushes Reliance into a big
-   ✓ [groq] Reliance Industries shares fall 15% in 2026, but can they bo
-   ~ [groq] All Rise! From Mukesh Ambani to Uday Kotak: Meet the jury th  (names no court, regulator or statute)
-   ✓ [gemini] All Rise! From Mukesh Ambani to Uday Kotak: Meet the jury th
-   ~ [groq] ET Graphics: India's top 50 brands are on the rise  (names no court, regulator or statute)
-   ✓ [gemini] ET Graphics: India's top 50 brands are on the rise
-   ✓ [groq] Parallel S. 156(3) CrPC plea during pending S. 202 inquiry, 
-   ✓ [groq] Police Inspector “had no business” writing to electricity de
-   ✓ [groq] Pernod Ricard India appoints full-fledged board ahead of its
-   ✓ [groq] Vande Bharat food charges explained: Why IRCTC wants passeng
-   ✓ [groq] New Russian tactics have killed Ukrainians, damaged building
-   ✓ [groq] 'NAZA' filmmakers expose Israeli military's killing of civil
-   ✓ [groq] ¥€$, Bank on certainty: India revises tax treaty rules to bo
+── AI notes (35 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
+   ✓ [groq] Delhi High Court skeptical about allowing Lawrence Bishnoi's
+   ✓ [groq] Delhi High Court denies interim relief to Novo Nordisk in pa
+   ✓ [groq] Will provide details about LOC against CJP's Saurav Das: Cen
+   ✓ [groq] Kerala High Court again urges Centre to establish AIIMS in K
+   ✓ [groq] Man gets 3-month jail term for obstructing former Kerala Hig
+   ~ [groq] UP government calls RPNLUP General Council meeting to consid  (names no court, regulator or statute)
+   ✓ [gemini] UP government calls RPNLUP General Council meeting to consid
+   ✓ [groq] Defence, satellites and chips: Where could Mukesh Ambani's n
+   ~ [groq] Reliance Industries Limited. . An artist first, a patron alw  (names no court, regulator or statute)
+   ✓ [gemini] Reliance Industries Limited. . An artist first, a patron alw
+   ~ [groq] Reliance Industries Limited. . A heartfelt tribute from a da  (names no court, regulator or statute)
+   ✓ [gemini] Reliance Industries Limited. . A heartfelt tribute from a da
+   ✓ [groq] Share Market Live, Share Market Today: Latest Share Market N
+   ✓ [groq] Investors pile into Adani’s latest retail bond sale on first
+   ✓ [groq] Rupee ends flat, forward premiums slip with focus turning to
+   ✓ [groq] Oyo’s five-year IPO journey: From Rs 8,430 crore issue in 20
+   ✓ [groq] What's driving Microsoft's latest stock market rally?
+   ✓ [groq] Can Synopsys sustain its rally after strong FY27 guidance?
+   ✓ [groq] ADB raises India's growth forecast to 7.1 pc on household sp
+   ✓ [groq] Wholesale inflation likely to remain in double digits in FY2
+   ✓ [groq] Diageo India names Crompton’s Kaleeswaran Arunachalam as CFO
+   ✓ [groq] Godrej Consumer appoints Jubilant FoodWorks finance chief Su
+   ✓ [groq] Mary Brown expects India biz to be 10x its Canada business; 
+   ✓ [groq] Instamart to scale back operations in 10 cities amid quick c
+   ✓ [groq] Bajaj Consumer Care appoints Vivek Gaurav as head of supply 
+   ✓ [groq] Claude helped find dwarf planet candidate, Anthropic says
+   ✓ [groq] AI agents overtake humans, account for 79% of OpenRouter tok
+   ✓ [groq] Australia latest victim in global surge of AI-fuelled hacks
+   ✓ [groq] Microsoft to renew call for US cloud providers to vet AI cus
+   ✓ [groq] Ethereum Foundation targets early 2027 for quantum security 
+   ✓ [groq] Nobel laureates urge AI lab employees to define limits of AI
+   ✓ [groq] Anthropic prohibits use of Claude to break encryption
+   ✓ [groq] Meta board ends Bosworth's officer status, retains as CTO
+   ✓ [groq] Syrians celebrate the anniversary of the fall of a dictator
+   ✓ [groq] Iran-backed Houthi rebels strike skyscraper in Saudi capital
+   ✓ [groq] House panel says CIA interfered with findings about 'Havana 
+   ✓ [groq] It's the first study to gauge what actually happened with HI
+   ✓ [groq] Why Lakhs of Indian Students Choose to Study Abroad and What
 
-   Enrichment: 64 stories | reused 40 | native brief 5 | AI 11 (groq=9, gemini=2; 13 calls) | kept stale 0 | key points 0 | no brief 0
-   ~80,900 tokens not spent vs. enriching every story with AI
-   Accuracy check: 13 provider answers | 0 rejected (invented figure, hedging or restated headline) | 2 accepted with a minor flaw after trying a stronger provider
+   Enrichment: 64 stories | reused 19 | native brief 2 | AI 35 (groq=32, gemini=3; 39 calls) | kept stale 0 | key points 0 | no brief 0
+   ~49,700 tokens not spent vs. enriching every story with AI
+   Accuracy check: 38 provider answers | 0 rejected (invented figure, hedging or restated headline) | 3 accepted with a minor flaw after trying a stronger provider
 
 ────────────────────────────────────────────────────────────
-Feeds:   14 OK  /  4 failed
+Feeds:   13 OK  /  4 failed
 Stories: 64 total  |  legal: 8, business: 8, reliance: 8, retail: 8, tech: 8, world: 8, sports: 8, opinion: 8
-Edition: 2026-12-09   Hero: business-4d730e0c
+Edition: 2026-12-09   Hero: legal-ef9cc779
 ────────────────────────────────────────────────────────────
 
 Wrote stories.json  (64 stories) ✓
 Wrote stories.fallback.json ✓  (fallback updated)
-Archive: 77 stories for 2026-12-09 | 8 stories continue an earlier one
+Archive: 119 stories for 2026-12-09 | 8 stories continue an earlier one
