@@ -1,59 +1,23 @@
 {
-  "updatedAt": "2026-12-10T03:28:23+00:00",
+  "updatedAt": "2026-12-10T14:46:11+00:00",
   "stories": 64,
   "notes": {
-    "reused": 32,
+    "reused": 17,
     "native_note": 1,
-    "ai_note": 23,
+    "ai_note": 38,
     "stale": 0,
     "extract": 0,
     "no_note": 0
   },
   "providers": {
-    "anthropic": {
-      "answered": 0,
-      "rejected": 0,
-      "minorFlaws": 0,
-      "errors": 1,
-      "dead": "quota",
-      "lastError": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to u",
-      "lastAnsweredAt": null
-    },
-    "gemini": {
-      "answered": 1,
-      "rejected": 0,
-      "minorFlaws": 0,
-      "errors": 1,
-      "dead": null,
-      "lastError": "bad JSON: Unterminated string starting at: line 1 column 17 (char 16)",
-      "lastAnsweredAt": "2026-12-10T03:28:23+00:00"
-    },
-    "github": {
-      "answered": 0,
-      "rejected": 0,
-      "minorFlaws": 0,
-      "errors": 1,
-      "dead": null,
-      "lastError": "non-JSON reply (HTTP 200, text/plain, 4 bytes): b'OK\\r\\n'",
-      "lastAnsweredAt": null
-    },
     "groq": {
-      "answered": 23,
-      "rejected": 0,
-      "minorFlaws": 2,
-      "errors": 0,
-      "dead": null,
-      "lastError": null,
-      "lastAnsweredAt": "2026-12-10T03:28:23+00:00"
-    },
-    "openai": {
-      "answered": 1,
+      "answered": 38,
       "rejected": 0,
       "minorFlaws": 0,
       "errors": 0,
       "dead": null,
       "lastError": null,
-      "lastAnsweredAt": "2026-12-10T03:28:23+00:00"
+      "lastAnsweredAt": "2026-12-10T14:46:11+00:00"
     }
   }
 }
