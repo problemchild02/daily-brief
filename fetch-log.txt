@@ -1,63 +1,67 @@
 Daily Brief — RSS Fetcher
 
-Cutoff: 2026-12-01 23:47 UTC  (MAX_AGE_HOURS=240)
+Cutoff: 2026-12-02 05:59 UTC  (MAX_AGE_HOURS=240)
   [     legal] fetching https://www.livelaw.in/rss/top-stories
     HTTP 404 — skipping  https://www.livelaw.in/rss/top-stories
   [     legal] fetching https://www.barandbench.com/feed
-    OK  (831 bytes)
-    → 0 items: 0 accepted, 0 too old, 0 no-date
+    OK  (35,408 bytes)
+    + [legal] Calcutta High Court initiates fresh contempt of court proceedings against advoca
+    + [legal] Defamation cannot lie against Google India over YouTube content: Karnataka High 
+    + [legal] Rani Mukerji plea: Bombay High Court questions social media platforms for allowi
+    + [legal] The bench that reads every page
+    + [legal] "Very strange": Delhi High Court asks how IndianOil-Adani got access to Centre's
+    → 5 items: 5 accepted, 0 too old, 0 no-date
   [     legal] fetching https://www.scconline.com/blog/feed/
-    OK  (121,624 bytes)
+    OK  (145,741 bytes)
+    + [legal] Bhuvan Bam personality rights case: Delhi High Court makes interim injunction ab
+    + [legal] The Price of an Unelected Municipality: Part IX-A and Fiscal Conditionality
     + [legal] Delhi High Court exempts music company from pre-institution mediation in “Jai Ja
-    + [legal] Cyril Amarchand Mangaldas represents Encube Ethicals Limited and its board of di
-    + [legal] The Story of Dr Navanethem ‘Navi’ Pillay: A Champion of International Legal Orde
-    + [legal] Supreme Court quashes gang rape and kidnapping FIR against husband on wife’s con
-    + [legal] GITAM appoints Padma Shri awardee Prof. Amitabh Mattoo as Pro Vice-Chancellor of
-    + [legal] Coal trader to get Composition User Fee refunded on State’s undertaking, levy ha
-    + [legal] CAM advises Adani Ports and Special Economic Zone Ltd. on its acquisition of Kar
-    + [legal] Beyond the label of round-tripping: Karnataka High Court’s ruling and its implic
-    → 10 items: 8 accepted, 0 too old, 0 no-date
+    → 10 items: 3 accepted, 0 too old, 0 no-date
   [     legal] SKIP (section full) https://feeds.feedburner.com/ndtvnews-law
   [     legal] SKIP (section full) https://theprint.in/category/judiciary/feed/
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=Supreme+Court+India+OR+High+Court+India&hl=en&gl=US&ceid=US:en
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=India+law+legal+court+judgment&hl=en&gl=US&ceid=US:en
   [  business] fetching https://news.google.com/rss/search?q=India+business+economy+market&hl=en&gl=US&ceid=US:en
-    OK  (211,607 bytes)
+    OK  (210,828 bytes)
+    + [business] As India, UK look to deepen economic ties, Sitharaman pushes better market acces
     + [business] "Enhanced market access for Indian businesses will unlock new opportunities": FM
     + [business] RBI's big rate hike: What it means for India's economy and bond markets
-    + [business] As India, UK look to deepen economic ties, Sitharaman pushes better market acces
-    → 100 items: 3 accepted, 97 too old, 0 no-date
+    → 99 items: 3 accepted, 96 too old, 0 no-date
   [  business] fetching https://news.google.com/rss/search?q=India+economy+finance+corporate+BSE+NSE&hl=en&gl=US&ceid=US:en
-    OK  (94,719 bytes)
-    + [business] Top Losers Today - NSE Top Losers Stocks Live, BSE Top Losers Shares Today
-    + [business] NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updat
-    → 61 items: 2 accepted, 58 too old, 0 no-date
+    OK  (90,862 bytes)
+    + [business] Best Websites to Track Stock Market Updates in India
+    → 57 items: 1 accepted, 54 too old, 0 no-date
   [  business] fetching https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms
-    OK  (46,696 bytes)
-    + [business] Four takeaways from all-night stock market’s first week
-    + [business] GQG Partners pares 1% stake in JSW Energy for Rs 713 crore
-    + [business] Agrum Foods plans to raise Rs 180-200 cr via IPO
-    → 50 items: 3 accepted, 0 too old, 0 no-date
+    OK  (47,260 bytes)
+    + [business] Retail investors give SAIL OFS a miss; issue subscribed 16.5%
+    + [business] Wall Street Week Ahead: Investors seek balm in tech earnings after bruising week
+    + [business] Europe's STOXX 600 ends at two-week low as energy and banks weigh; rate outlook 
+    + [business] Gold rebounds as dollar, Treasury yields retreat; on track for weekly loss
+    → 50 items: 4 accepted, 0 too old, 0 no-date
   [  business] SKIP (section full) https://economictimes.indiatimes.com/industry/rssfeeds/13352306.cms
   [  business] SKIP (section full) https://www.thehindubusinessline.com/feeder/default.rss
   [  business] SKIP (section full) https://www.business-standard.com/rss/home_page_top_stories.rss
   [  business] SKIP (section full) https://www.livemint.com/rss/companies
   [  business] SKIP (section full) https://www.indiatoday.in/rss/1206514
   [  reliance] fetching https://news.google.com/rss/search?q=Reliance+Industries+OR+Jio+OR+Mukesh+Ambani&hl=en&gl=US&ceid=US:en
-    OK  (159,090 bytes)
+    OK  (158,141 bytes)
     + [reliance] Billionaire Mukesh Ambani’s Reliance Paying $1.7 Billion To Settle India Gas Dis
     + [reliance] Ambani's Reliance to pay $1.77 billion to the Indian government to settle gas mi
     + [reliance] Reliance to pay $1.8 billion to settle gas dispute with India
     + [reliance] Reliance Industries To Pay Indian Government $1.77B To Settle Gas Migration Disp
     + [reliance] Reliance Industries to pay ₹16,371 crore to settle ONGC gas dispute
     + [reliance] Reliance agrees to pay Centre Rs 16,371 crore to settle KG basin gas dispute
-    + [reliance] Reliance Industries Limited. . An artist first, a patron always. Mrs. Nita Mukes
     + [reliance] Anant Ambani offers job and home to disabled wedding worker after viral video
-    → 100 items: 8 accepted, 4 too old, 0 no-date
-  [  reliance] SKIP (section full) https://economictimes.indiatimes.com/topic/reliance-industries/rssfeeds/52857114.cms
-  [  reliance] SKIP (section full) https://retail.economictimes.indiatimes.com/rss/topstories
+    → 100 items: 7 accepted, 93 too old, 0 no-date
+  [  reliance] fetching https://economictimes.indiatimes.com/topic/reliance-industries/rssfeeds/52857114.cms
+    OK  (1,347 bytes)
+    → 1 items: 0 accepted, 1 too old, 0 no-date
+  [  reliance] fetching https://retail.economictimes.indiatimes.com/rss/topstories
+    OK  (11,820 bytes)
+    + [reliance] Meesho grants 1.03 lakh stock options to employees, covering 50.43 lakh shares
+    → 10 items: 1 accepted, 0 too old, 0 no-date
   [    retail] fetching https://news.google.com/rss/search?q=India+retail+FMCG+ecommerce+consumer&hl=en&gl=US&ceid=US:en
-    OK  (152,776 bytes)
+    OK  (152,205 bytes)
     → 76 items: 0 accepted, 76 too old, 0 no-date
   [    retail] fetching https://retail.economictimes.indiatimes.com/rss/topstories
     OK  (11,940 bytes)
@@ -73,15 +77,15 @@ Cutoff: 2026-12-01 23:47 UTC  (MAX_AGE_HOURS=240)
   [    retail] SKIP (section full) https://www.thehindubusinessline.com/feeder/default.rss
   [    retail] SKIP (section full) https://www.livemint.com/rss/industry
   [      tech] fetching https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms
-    OK  (45,980 bytes)
+    OK  (45,623 bytes)
+    + [tech] OpenAI sets up first mainland China subsidiary
+    + [tech] Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21
+    + [tech] Nvidia trades chip sales for rentals, taking on risks of aging hardware
+    + [tech] OpenAI will not reveal hardware device in 2026 as planned: Fortune
     + [tech] Amazon quick commerce fast-growing in India, learnings help serve other markets:
     + [tech] Australian researchers create font to frustrate AI bots
     + [tech] Skyroot needs $500 million to ramp up launches: CEO Pawan Chandana
     + [tech] Sachin Bansal’s Navi files draft papers for Rs 3,000 crore IPO
-    + [tech] Megaspeed disavowed indicted Chinese exec, but records show business dealings
-    + [tech] Autonomous drone race accelerates as year draws to a close
-    + [tech] 'Now people care': IBM CEO sees rush to post-quantum security
-    + [tech] Anthropic says catastrophic risk from automated AI research now 'uncertain'
     → 50 items: 8 accepted, 0 too old, 0 no-date
   [      tech] SKIP (section full) https://news.google.com/rss/search?q=India+tech+DPDP+MeitY+startup+AI+regulation&hl=en&gl=US&ceid=US:en
   [      tech] SKIP (section full) https://www.medianama.com/feed/
@@ -90,7 +94,7 @@ Cutoff: 2026-12-01 23:47 UTC  (MAX_AGE_HOURS=240)
   [      tech] SKIP (section full) https://techcrunch.com/feed/
   [      tech] SKIP (section full) https://www.ndtv.com/feed/tech-gadgets
   [     world] fetching https://feeds.voanews.com/rss/english/news
-    OK  (48,193 bytes)
+    OK  (48,194 bytes)
   WARN parse: not well-formed (invalid token): line 6, column 154
   [     world] fetching https://feeds.npr.org/1004/rss.xml
     OK  (15,687 bytes)
@@ -110,29 +114,29 @@ Cutoff: 2026-12-01 23:47 UTC  (MAX_AGE_HOURS=240)
   [     world] SKIP (section full) https://feeds.reuters.com/reuters/topNews
   [     world] SKIP (section full) https://www.theguardian.com/world/rss
   [    sports] fetching https://news.google.com/rss/search?q=cricket+India+IPL+Test+match&hl=en&gl=US&ceid=US:en
-    OK  (156,056 bytes)
-    + [sports] Yashasvi Jaiswal keeps faith in his game despite limited white-ball chances
+    OK  (152,637 bytes)
     + [sports] Live Cricket Scores Today – India Cricket, IPL, Test, ODI & T20I Schedule
-    → 100 items: 2 accepted, 98 too old, 0 no-date
+    → 100 items: 1 accepted, 99 too old, 0 no-date
   [    sports] fetching https://www.espncricinfo.com/rss/content/story/feeds/0.xml
-    OK  (90,188 bytes)
+    OK  (90,113 bytes)
+    + [sports] Maddy Green, bowlers give New Zealand series win
+    + [sports] Rocchiccioli sent for scans after suffering finger injury
+    + [sports] Blundell century lifts New Zealand to lead of 101
     + [sports] Gay fifty eases finger fears after van Schalkwyk century
     + [sports] Swanepoel banned for six matches for leaving in the middle of a final
     + [sports] South Africa fight back but India remain in control
     + [sports] Nitish Kumar Reddy: I 'really want game time' during ODI series against Sri Lank
-    + [sports] Yorkshire sign Gaby Lewis for 2027 season
-    + [sports] Sarfaraz Khan named Mumbai captain for Vijay Hazare Trophy
-    → 100 items: 6 accepted, 0 too old, 0 no-date
+    → 100 items: 7 accepted, 0 too old, 0 no-date
   [    sports] SKIP (section full) https://www.cricbuzz.com/rss-feeds/cricket-news
   [    sports] SKIP (section full) https://news.google.com/rss/search?q=football+soccer+Premier+League+UEFA+Champions+League&hl=en&gl=IN&ceid=IN:en
   [    sports] SKIP (section full) https://news.google.com/rss/search?q=Indian+Super+League+ISL+Indian+football+soccer&hl=en&gl=US&ceid=US:en
   [    sports] SKIP (section full) https://feeds.bbci.co.uk/sport/football/rss.xml
   [    sports] SKIP (section full) https://timesofindia.indiatimes.com/rss/4719148.cms
   [   opinion] fetching https://news.google.com/rss/search?q=India+opinion+editorial+analysis&hl=en&gl=US&ceid=US:en
-    OK  (120,924 bytes)
+    OK  (122,999 bytes)
     + [opinion] Daily Editorial Analysis 3 December 2026
     + [opinion] Henley Passport Index 2026: India Climbs One Place but Loses Visa-Free Access to
-    → 78 items: 2 accepted, 76 too old, 0 no-date
+    → 79 items: 2 accepted, 77 too old, 0 no-date
   [   opinion] fetching https://scroll.in/rss
     HTTP 404 — skipping  https://scroll.in/rss
   [   opinion] fetching https://thewire.in/feed
@@ -150,74 +154,64 @@ Cutoff: 2026-12-01 23:47 UTC  (MAX_AGE_HOURS=240)
   [   opinion] SKIP (section full) https://www.thehindu.com/opinion/feeder/default.rss
   [   opinion] SKIP (section full) https://theprint.in/category/opinion/feed/
 
-── Page fetch (45 stories, 8 workers) ─────────────────────────────
-   ✓ [     legal] Coal trader to get Composition User Fee refunded on State’s 
-   ✓ [     legal] CAM advises Adani Ports and Special Economic Zone Ltd. on it
-   ✓ [     legal] Cyril Amarchand Mangaldas represents Encube Ethicals Limited
-   ✓ [     legal] The Story of Dr Navanethem ‘Navi’ Pillay: A Champion of Inte
-   ✓ [     legal] Beyond the label of round-tripping: Karnataka High Court’s r
+── Page fetch (43 stories, 8 workers) ─────────────────────────────
+   ✓ [     legal] Bhuvan Bam personality rights case: Delhi High Court makes i
+   ✗ [  business] As India, UK look to deepen economic ties, Sitharaman pushes: no og:image/twitter:image tag found
    ✗ [  business] "Enhanced market access for Indian businesses will unlock ne: no og:image/twitter:image tag found
    ✗ [  business] RBI's big rate hike: What it means for India's economy and b: no og:image/twitter:image tag found
-   ✗ [  business] As India, UK look to deepen economic ties, Sitharaman pushes: no og:image/twitter:image tag found
-   ✗ [  business] Top Losers Today - NSE Top Losers Stocks Live, BSE Top Loser: no og:image/twitter:image tag found
-   ✗ [  business] NSE - National Stock Exchange of India Ltd: Live Share/Stock: no og:image/twitter:image tag found
-   ✓ [     legal] GITAM appoints Padma Shri awardee Prof. Amitabh Mattoo as Pr
+   ✗ [  business] Best Websites to Track Stock Market Updates in India: no og:image/twitter:image tag found
    ✗ [  reliance] Billionaire Mukesh Ambani’s Reliance Paying $1.7 Billion To : no og:image/twitter:image tag found
    ✗ [  reliance] Reliance to pay $1.8 billion to settle gas dispute with Indi: no og:image/twitter:image tag found
    ✗ [  reliance] Ambani's Reliance to pay $1.77 billion to the Indian governm: no og:image/twitter:image tag found
-   ✓ [     legal] Supreme Court quashes gang rape and kidnapping FIR against h
-   ✗ [  reliance] Reliance agrees to pay Centre Rs 16,371 crore to settle KG b: no og:image/twitter:image tag found
-   ✗ [  reliance] Reliance Industries To Pay Indian Government $1.77B To Settl: no og:image/twitter:image tag found
    ✗ [  reliance] Reliance Industries to pay ₹16,371 crore to settle ONGC gas : no og:image/twitter:image tag found
-   ✗ [  reliance] Reliance Industries Limited. . An artist first, a patron alw: no og:image/twitter:image tag found
    ✗ [  reliance] Anant Ambani offers job and home to disabled wedding worker : no og:image/twitter:image tag found
+   ✗ [  reliance] Reliance Industries To Pay Indian Government $1.77B To Settl: no og:image/twitter:image tag found
    ✓ [      tech] Amazon quick commerce fast-growing in India, learnings help 
-   ✓ [     legal] Delhi High Court exempts music company from pre-institution 
-   ✓ [     world] Eisenkot becomes Israel's new PM. And, why Diane Rehm wants 
-   ✓ [     world] Putin boasts about Russia's position in Ukraine, nuclear ars
+   ✗ [  reliance] Reliance agrees to pay Centre Rs 16,371 crore to settle KG b: no og:image/twitter:image tag found
    ✓ [     world] U.S. draw sets up Sweden showdown at 2027 Women's World Cup
    ✓ [     world] Guggenheim Abu Dhabi opens, casting a light on global pop ar
-   ✓ [     world] Greetings from a Nairobi market, where the West's unwanted c
-   ✓ [     world] GOP leaders at odds on how to fund government. And, Israel t
    ✓ [     world] Indonesia elects new vice president as authorities probe all
-   ✗ [    sports] Yashasvi Jaiswal keeps faith in his game despite limited whi: no og:image/twitter:image tag found
+   ✓ [     world] Putin boasts about Russia's position in Ukraine, nuclear ars
+   ✓ [     world] Eisenkot becomes Israel's new PM. And, why Diane Rehm wants 
+   ✓ [     world] GOP leaders at odds on how to fund government. And, Israel t
    ✓ [     world] What to know about Israel's new government
    ✗ [    sports] Live Cricket Scores Today – India Cricket, IPL, Test, ODI & : no og:image/twitter:image tag found
+   ✓ [     world] Greetings from a Nairobi market, where the West's unwanted c
    ✗ [   opinion] Daily Editorial Analysis 3 December 2026: no og:image/twitter:image tag found
    ✗ [   opinion] Henley Passport Index 2026: India Climbs One Place but Loses: no og:image/twitter:image tag found
-   images: 17 found, 17 not found  |  page text: 10 stories
+   ✓ [     legal] The Price of an Unelected Municipality: Part IX-A and Fiscal
+   ✓ [     legal] Delhi High Court exempts music company from pre-institution 
+   images: 12 found, 14 not found  |  page text: 15 stories
 
 ── AI notes (17 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
-   ✓ [groq] Reliance Industries to pay ₹16,371 crore to settle ONGC gas 
-   ✓ [groq] Reliance Industries Limited. . An artist first, a patron alw
-   ✓ [groq] Anant Ambani offers job and home to disabled wedding worker 
-   ✓ [groq] Cyril Amarchand Mangaldas represents Encube Ethicals Limited
-   ~ [groq] The Story of Dr Navanethem ‘Navi’ Pillay: A Champion of Inte  (names no court, regulator or statute)
-   ✓ [gemini] The Story of Dr Navanethem ‘Navi’ Pillay: A Champion of Inte
-   ✓ [groq] Supreme Court quashes gang rape and kidnapping FIR against h
-   ~ [groq] GITAM appoints Padma Shri awardee Prof. Amitabh Mattoo as Pr  (names no court, regulator or statute)
-   ✓ [gemini] GITAM appoints Padma Shri awardee Prof. Amitabh Mattoo as Pr
-   ✓ [groq] Coal trader to get Composition User Fee refunded on State’s 
-   ✓ [groq] Four takeaways from all-night stock market’s first week
-   ✓ [groq] U.S. draw sets up Sweden showdown at 2027 Women's World Cup
-   ✓ [groq] Guggenheim Abu Dhabi opens, casting a light on global pop ar
-   ✓ [groq] NSE - National Stock Exchange of India Ltd: Live Share/Stock
-   ✓ [groq] Variety is the spice of airways life
-   ✓ [groq] Lok Sabha's bigger, now go sit
-   ✓ [groq] Strength of softness
-   ✓ [groq] Serve it neat, keep it fair: Scotch dispute with UK shows wh
-   ✓ [groq] IDBI Bank sale to Fairfax: Why governance matters
+   ✓ [groq] Calcutta High Court initiates fresh contempt of court procee
+   ✓ [groq] Defamation cannot lie against Google India over YouTube cont
+   ✓ [groq] Rani Mukerji plea: Bombay High Court questions social media 
+   ✓ [groq] The bench that reads every page
+   ✓ [groq] "Very strange": Delhi High Court asks how IndianOil-Adani go
+   ✓ [groq] Bhuvan Bam personality rights case: Delhi High Court makes i
+   ✓ [groq] The Price of an Unelected Municipality: Part IX-A and Fiscal
+   ✓ [groq] Meesho grants 1.03 lakh stock options to employees, covering
+   ✓ [groq] Retail investors give SAIL OFS a miss; issue subscribed 16.5
+   ✓ [groq] Wall Street Week Ahead: Investors seek balm in tech earnings
+   ✓ [groq] Europe's STOXX 600 ends at two-week low as energy and banks 
+   ✓ [groq] Gold rebounds as dollar, Treasury yields retreat; on track f
+   ✓ [groq] OpenAI sets up first mainland China subsidiary
+   ✓ [groq] Anthropic to join ​tech heavyweights in Nasdaq 100 on Decemb
+   ✓ [groq] Nvidia trades chip sales for rentals, taking on risks of agi
+   ✓ [groq] OpenAI will not reveal hardware device in 2026 as planned: F
+   ✓ [groq] Best Websites to Track Stock Market Updates in India
 
-   Enrichment: 64 stories | reused 35 | native brief 4 | AI 17 (groq=15, gemini=2; 20 calls) | kept stale 0 | key points 0 | no brief 0
+   Enrichment: 64 stories | reused 37 | native brief 2 | AI 17 (groq=17; 17 calls) | kept stale 0 | key points 0 | no brief 0
    ~73,100 tokens not spent vs. enriching every story with AI
-   Accuracy check: 19 provider answers | 0 rejected (invented figure, hedging or restated headline) | 2 accepted with a minor flaw after trying a stronger provider
+   Accuracy check: 17 provider answers | 0 rejected (invented figure, hedging or restated headline) | 0 accepted with a minor flaw after trying a stronger provider
 
 ────────────────────────────────────────────────────────────
-Feeds:   14 OK  /  4 failed
+Feeds:   16 OK  /  4 failed
 Stories: 64 total  |  legal: 8, business: 8, reliance: 8, retail: 8, tech: 8, world: 8, sports: 8, opinion: 8
-Edition: 2026-12-12   Hero: business-b7b935f5
+Edition: 2026-12-12   Hero: legal-9f51a415
 ────────────────────────────────────────────────────────────
 
 Wrote stories.json  (64 stories) ✓
 Wrote stories.fallback.json ✓  (fallback updated)
-Archive: 64 stories for 2026-12-12 | 13 stories continue an earlier one
+Archive: 84 stories for 2026-12-12 | 10 stories continue an earlier one
