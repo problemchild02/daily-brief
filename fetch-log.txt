@@ -1,6 +1,6 @@
 Daily Brief — RSS Fetcher
 
-Cutoff: 2026-12-02 22:31 UTC  (MAX_AGE_HOURS=240)
+Cutoff: 2026-12-03 04:45 UTC  (MAX_AGE_HOURS=240)
   [     legal] fetching https://www.livelaw.in/rss/top-stories
     HTTP 404 — skipping  https://www.livelaw.in/rss/top-stories
   [     legal] fetching https://www.barandbench.com/feed
@@ -22,59 +22,55 @@ Cutoff: 2026-12-02 22:31 UTC  (MAX_AGE_HOURS=240)
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=Supreme+Court+India+OR+High+Court+India&hl=en&gl=US&ceid=US:en
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=India+law+legal+court+judgment&hl=en&gl=US&ceid=US:en
   [  business] fetching https://news.google.com/rss/search?q=India+business+economy+market&hl=en&gl=US&ceid=US:en
-    OK  (191,634 bytes)
+    OK  (200,997 bytes)
+    + [business] "Enhanced market access for Indian businesses will unlock new opportunities": FM
     + [business] As India, UK look to deepen economic ties, Sitharaman pushes better market acces
     + [business] RBI's big rate hike: What it means for India's economy and bond markets
-    + [business] "Enhanced market access for Indian businesses will unlock new opportunities": FM
-    → 93 items: 3 accepted, 90 too old, 0 no-date
+    → 95 items: 3 accepted, 92 too old, 0 no-date
   [  business] fetching https://news.google.com/rss/search?q=India+economy+finance+corporate+BSE+NSE&hl=en&gl=US&ceid=US:en
-    OK  (92,966 bytes)
-    → 60 items: 0 accepted, 56 too old, 0 no-date
+    OK  (91,943 bytes)
+    + [business] Sensex Rebounds 1,200 Pts From Day's Low, Nifty Reclaims 25,900: What Drove The 
+    → 60 items: 1 accepted, 57 too old, 0 no-date
   [  business] fetching https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms
     OK  (47,656 bytes)
     + [business] Titan Company to raise Rs 2,500 crore through NCDs
     + [business] Sebi disposes of 5,077 investor complaints in November, pending cases rise margi
     + [business] Rs 8 lakh crore in 5 years! SBI, Bharti Airtel among biggest wealth creators. Ho
     + [business] 10 stocks that delivered the most consistent returns over 5 years, with up to 58
-    + [business] Stock Watch: 5 unique stocks held by a single mutual fund in November gain up to
-    → 50 items: 5 accepted, 0 too old, 0 no-date
+    → 50 items: 4 accepted, 0 too old, 0 no-date
   [  business] SKIP (section full) https://economictimes.indiatimes.com/industry/rssfeeds/13352306.cms
   [  business] SKIP (section full) https://www.thehindubusinessline.com/feeder/default.rss
   [  business] SKIP (section full) https://www.business-standard.com/rss/home_page_top_stories.rss
   [  business] SKIP (section full) https://www.livemint.com/rss/companies
   [  business] SKIP (section full) https://www.indiatoday.in/rss/1206514
   [  reliance] fetching https://news.google.com/rss/search?q=Reliance+Industries+OR+Jio+OR+Mukesh+Ambani&hl=en&gl=US&ceid=US:en
-    HTTP 429 — skipping  https://news.google.com/rss/search?q=Reliance+Industries+OR+Jio+OR+Mukesh+Ambani&hl=en&gl=US&ceid=US:en
-  [  reliance] fetching https://economictimes.indiatimes.com/topic/reliance-industries/rssfeeds/52857114.cms
-    OK  (1,347 bytes)
-    → 1 items: 0 accepted, 1 too old, 0 no-date
-  [  reliance] fetching https://retail.economictimes.indiatimes.com/rss/topstories
-    OK  (12,055 bytes)
-    + [reliance] From Rs 90 crore to Rs 1,000 crore: HyugaLife plans 10 stores, expands beyond su
-    + [reliance] East India most open to fashion trends; North leads adoption, says Myntra-Kantar
-    + [reliance] Dockers makes India debut with e-commerce launch; Thomas Scott to drive retail e
-    + [reliance] Cupid converts 84 lakh Style Baazar warrants into shares; stake valued at Rs 520
-    + [reliance] Delhi High Court declines blanket injunction sought by Nykaa-owned Dot & Key at 
-    + [reliance] Meesho grants 1.03 lakh stock options to employees, covering 50.43 lakh shares
-    + [reliance] Consumer health brand Frido raises Rs 250 cr to fund expansion
-    + [reliance] PepsiCo backs front-of-pack nutrition labels, seeks science-based Indian framewo
-    → 10 items: 8 accepted, 0 too old, 0 no-date
+    OK  (157,283 bytes)
+    + [reliance] Billionaire Mukesh Ambani’s Reliance Paying $1.7 Billion To Settle India Gas Dis
+    + [reliance] Ambani's Reliance to pay $1.77 billion to the Indian government to settle gas mi
+    + [reliance] Isha Ambani, Radhika Merchant & Shloka Mehta at TIME100 India
+    + [reliance] Reliance to pay $1.8 billion to settle gas dispute with India
+    + [reliance] Reliance Industries To Pay Indian Government $1.77B To Settle Gas Migration Disp
+    + [reliance] Reliance Industries to pay ₹16,371 crore to settle ONGC gas dispute
+    + [reliance] Jio Platforms Share Price, IPO and Listing Details
+    + [reliance] Reliance agrees to pay Centre Rs 16,371 crore to settle KG basin gas dispute
+    → 100 items: 8 accepted, 13 too old, 0 no-date
+  [  reliance] SKIP (section full) https://economictimes.indiatimes.com/topic/reliance-industries/rssfeeds/52857114.cms
+  [  reliance] SKIP (section full) https://retail.economictimes.indiatimes.com/rss/topstories
   [    retail] fetching https://news.google.com/rss/search?q=India+retail+FMCG+ecommerce+consumer&hl=en&gl=US&ceid=US:en
-    HTTP 429 — skipping  https://news.google.com/rss/search?q=India+retail+FMCG+ecommerce+consumer&hl=en&gl=US&ceid=US:en
+    OK  (148,305 bytes)
+    → 75 items: 0 accepted, 75 too old, 0 no-date
   [    retail] fetching https://retail.economictimes.indiatimes.com/rss/topstories
     OK  (12,055 bytes)
-    + [retail] Amazon launches inventory-led export model for Made-in-India goods, starting wit
-    + [retail] Heritage Foods invests Rs 75 crore in paneer plant; total capacity rises to 34 M
-    → 10 items: 2 accepted, 0 too old, 0 no-date
-  [    retail] fetching https://www.thehindubusinessline.com/feeder/default.rss
-    OK  (47,565 bytes)
-    + [retail] Winning alpha game in active small-cap funds
-    + [retail] CDMO sector in spotlight
-    + [retail] Sans a ‘Fed Shock’ structural gold bull run has less to worry
-    + [retail] What RBI’s proposed wilful defaulter rules mean
-    + [retail] F&O Strategy: Buy Canara Bank futures
-    + [retail] Data centres to account for 1/3rd of power demand in Mumbai, Hyderabad, Chennai 
-    → 60 items: 6 accepted, 0 too old, 0 no-date
+    + [retail] From Rs 90 crore to Rs 1,000 crore: HyugaLife plans 10 stores, expands beyond su
+    + [retail] East India most open to fashion trends; North leads adoption, says Myntra-Kantar
+    + [retail] Dockers makes India debut with e-commerce launch; Thomas Scott to drive retail e
+    + [retail] Cupid converts 84 lakh Style Baazar warrants into shares; stake valued at Rs 520
+    + [retail] Delhi High Court declines blanket injunction sought by Nykaa-owned Dot & Key at 
+    + [retail] Meesho grants 1.03 lakh stock options to employees, covering 50.43 lakh shares
+    + [retail] Consumer health brand Frido raises Rs 250 cr to fund expansion
+    + [retail] PepsiCo backs front-of-pack nutrition labels, seeks science-based Indian framewo
+    → 10 items: 8 accepted, 0 too old, 0 no-date
+  [    retail] SKIP (section full) https://www.thehindubusinessline.com/feeder/default.rss
   [    retail] SKIP (section full) https://www.livemint.com/rss/industry
   [      tech] fetching https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms
     OK  (45,700 bytes)
@@ -94,18 +90,18 @@ Cutoff: 2026-12-02 22:31 UTC  (MAX_AGE_HOURS=240)
   [      tech] SKIP (section full) https://techcrunch.com/feed/
   [      tech] SKIP (section full) https://www.ndtv.com/feed/tech-gadgets
   [     world] fetching https://feeds.voanews.com/rss/english/news
-    OK  (48,193 bytes)
+    OK  (48,194 bytes)
   WARN parse: not well-formed (invalid token): line 6, column 154
   [     world] fetching https://feeds.npr.org/1004/rss.xml
-    OK  (15,757 bytes)
+    OK  (14,975 bytes)
+    + [world] Massive explosion rips through Serbian sky early Saturday morning
+    + [world] As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril
     + [world] Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exi
     + [world] Will the UN enter the new year without a secretary-general?
     + [world] Women drivers love these autorickshaws. So does Prince William's Earthshot Prize
     + [world] Huge blast at Serbian explosives factory kills at least 11 and injures over 1,70
     + [world] U.S. draw sets up Sweden showdown at 2027 Women's World Cup
     + [world] Guggenheim Abu Dhabi opens, casting a light on global pop art
-    + [world] Indonesia elects new vice president as authorities probe alleged plot
-    + [world] Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted
     → 10 items: 8 accepted, 0 too old, 0 no-date
   [     world] SKIP (section full) https://news.google.com/rss/search?q=India+world+news+international&hl=en&gl=US&ceid=US:en
   [     world] SKIP (section full) https://news.google.com/rss/search?q=world+news+geopolitics&hl=en&gl=US&ceid=US:en
@@ -114,18 +110,18 @@ Cutoff: 2026-12-02 22:31 UTC  (MAX_AGE_HOURS=240)
   [     world] SKIP (section full) https://feeds.reuters.com/reuters/topNews
   [     world] SKIP (section full) https://www.theguardian.com/world/rss
   [    sports] fetching https://news.google.com/rss/search?q=cricket+India+IPL+Test+match&hl=en&gl=US&ceid=US:en
-    OK  (160,678 bytes)
+    OK  (158,466 bytes)
     → 100 items: 0 accepted, 100 too old, 0 no-date
   [    sports] fetching https://www.espncricinfo.com/rss/content/story/feeds/0.xml
-    OK  (90,369 bytes)
+    OK  (90,445 bytes)
+    + [sports] Matthews tops Zulfiqar to take West Indies to T20I series win
+    + [sports] O'Rourke's five keeps New Zealand's victory hopes alive
+    + [sports] BBL previews: Eyes on Khawaja for Brisbane Heat, new era for Sydney Sixers
     + [sports] Ferreira century drives South Africa in rain-wrecked second T20I
     + [sports] Mandhana: Would be fascinating to have a World Test Championship for women
     + [sports] O'Rourke gives New Zealand chance of victory after Blundell ton
     + [sports] Blundell gives his sons a memory and NZ a shot at history
     + [sports] Shreyas Iyer dropped for first Sri Lanka ODI; Ishan Kishan to bat at No. 4
-    + [sports] India, South Africa play out dramatic draw after thrilling last hour
-    + [sports] Taskin returns as Bangladesh bowl first against SA
-    + [sports] Turner special hands Scorchers comfortable win in BBL opener in Chennai
     → 100 items: 8 accepted, 0 too old, 0 no-date
   [    sports] SKIP (section full) https://www.cricbuzz.com/rss-feeds/cricket-news
   [    sports] SKIP (section full) https://news.google.com/rss/search?q=football+soccer+Premier+League+UEFA+Champions+League&hl=en&gl=IN&ceid=IN:en
@@ -133,12 +129,9 @@ Cutoff: 2026-12-02 22:31 UTC  (MAX_AGE_HOURS=240)
   [    sports] SKIP (section full) https://feeds.bbci.co.uk/sport/football/rss.xml
   [    sports] SKIP (section full) https://timesofindia.indiatimes.com/rss/4719148.cms
   [   opinion] fetching https://news.google.com/rss/search?q=India+opinion+editorial+analysis&hl=en&gl=US&ceid=US:en
-    OK  (123,780 bytes)
-    + [opinion] Daily Editorial Analysis 3 December 2026
+    OK  (122,857 bytes)
     + [opinion] Henley Passport Index 2026: India Climbs One Place but Loses Visa-Free Access to
-    + [opinion] Nearly 9 Out of 10 Drops of Oil India Needs Come From Abroad
-    + [opinion] Legacy IAS Academy Offers Weekday and Weekend Batches for UPSC Aspirants
-    → 79 items: 4 accepted, 75 too old, 0 no-date
+    → 79 items: 1 accepted, 78 too old, 0 no-date
   [   opinion] fetching https://scroll.in/rss
     HTTP 404 — skipping  https://scroll.in/rss
   [   opinion] fetching https://thewire.in/feed
@@ -150,75 +143,97 @@ Cutoff: 2026-12-02 22:31 UTC  (MAX_AGE_HOURS=240)
     + [opinion] The great Indian guide to making it to the A-list
     + [opinion] Ikkis is the war film Hindi cinema needs but overlooked
     + [opinion] Variety is the spice of airways life
-    → 50 items: 4 accepted, 0 too old, 0 no-date
+    + [opinion] Lok Sabha's bigger, now go sit
+    + [opinion] Strength of softness
+    + [opinion] Serve it neat, keep it fair: Scotch dispute with UK shows what India's trade amb
+    → 50 items: 7 accepted, 0 too old, 0 no-date
   [   opinion] SKIP (section full) https://www.thehindu.com/opinion/feeder/default.rss
   [   opinion] SKIP (section full) https://theprint.in/category/opinion/feed/
 
 ── Page fetch (40 stories, 8 workers) ─────────────────────────────
-   ✓ [     legal] The Sibal Legacy: Boon or Burden?
-   ✓ [     legal] The Story of Dr Navanethem ‘Navi’ Pillay: A Champion of Inte
-   ✓ [     legal] Cyril Amarchand Mangaldas represents Encube Ethicals Limited
-   ✗ [  business] RBI's big rate hike: What it means for India's economy and b: no og:image/twitter:image tag found
-   ✓ [     legal] The Price of an Unelected Municipality: Part IX-A and Fiscal
-   ✗ [  business] "Enhanced market access for Indian businesses will unlock ne: no og:image/twitter:image tag found
-   ✗ [  business] As India, UK look to deepen economic ties, Sitharaman pushes: HTTP 429
    ✓ [     legal] Bhuvan Bam personality rights case: Delhi High Court makes i
-   ✓ [     legal] Delhi High Court exempts music company from pre-institution 
-   ✓ [      tech] Amazon quick commerce fast-growing in India, learnings help 
-   ✓ [     legal] Can a newsletter subscriber be a ‘consumer’ under the Video 
-   ✓ [     world] Huge blast at Serbian explosives factory kills at least 11 a
-   ✓ [     world] Women drivers love these autorickshaws. So does Prince Willi
-   ✓ [     world] Will the UN enter the new year without a secretary-general?
-   ✓ [     world] Catalan separatist Puigdemont returns to Spain after 9 years
-   ✓ [     world] U.S. draw sets up Sweden showdown at 2027 Women's World Cup
-   ✓ [     world] Eisenkot becomes Israel's new PM. And, why Diane Rehm wants 
-   ✓ [     world] Guggenheim Abu Dhabi opens, casting a light on global pop ar
+   ✓ [     legal] The Sibal Legacy: Boon or Burden?
    ✓ [     legal] Tax Law November 2026 Round Up: Section 147-A struck down, S
-   ✗ [   opinion] Daily Editorial Analysis 3 December 2026: no og:image/twitter:image tag found
-   ✗ [   opinion] Legacy IAS Academy Offers Weekday and Weekend Batches for UP: no og:image/twitter:image tag found
-   ✗ [   opinion] Nearly 9 Out of 10 Drops of Oil India Needs Come From Abroad: no og:image/twitter:image tag found
-   ✓ [     world] Indonesia elects new vice president as authorities probe all
+   ✓ [     legal] Cyril Amarchand Mangaldas represents Encube Ethicals Limited
+   ✓ [     legal] The Story of Dr Navanethem ‘Navi’ Pillay: A Champion of Inte
+   ✓ [     legal] The Price of an Unelected Municipality: Part IX-A and Fiscal
+   ✗ [  business] RBI's big rate hike: What it means for India's economy and b: no og:image/twitter:image tag found
+   ✗ [  business] Sensex Rebounds 1,200 Pts From Day's Low, Nifty Reclaims 25,: no og:image/twitter:image tag found
+   ✗ [  business] "Enhanced market access for Indian businesses will unlock ne: HTTP 429
+   ✗ [  business] As India, UK look to deepen economic ties, Sitharaman pushes: HTTP 429
+   ✗ [  reliance] Ambani's Reliance to pay $1.77 billion to the Indian governm: no og:image/twitter:image tag found
+   ✗ [  reliance] Isha Ambani, Radhika Merchant & Shloka Mehta at TIME100 Indi: no og:image/twitter:image tag found
+   ✗ [  reliance] Reliance to pay $1.8 billion to settle gas dispute with Indi: no og:image/twitter:image tag found
+   ✓ [     legal] Delhi High Court exempts music company from pre-institution 
+   ✗ [  reliance] Jio Platforms Share Price, IPO and Listing Details: no og:image/twitter:image tag found
+   ✗ [  reliance] Reliance agrees to pay Centre Rs 16,371 crore to settle KG b: no og:image/twitter:image tag found
+   ✓ [     legal] Can a newsletter subscriber be a ‘consumer’ under the Video 
+   ✓ [      tech] Amazon quick commerce fast-growing in India, learnings help 
+   ✓ [     world] Massive explosion rips through Serbian sky early Saturday mo
+   ✗ [  reliance] Billionaire Mukesh Ambani’s Reliance Paying $1.7 Billion To : HTTP 429
+   ✓ [     world] As attacks ramp up on Kyiv, Russia says diplomats remain at 
+   ✓ [     world] Catalan separatist Puigdemont returns to Spain after 9 years
+   ✓ [     world] Women drivers love these autorickshaws. So does Prince Willi
+   ✗ [  reliance] Reliance Industries to pay ₹16,371 crore to settle ONGC gas : HTTP 429
+   ✗ [  reliance] Reliance Industries To Pay Indian Government $1.77B To Settl: HTTP 429
+   ✓ [     world] Will the UN enter the new year without a secretary-general?
+   ✓ [     world] U.S. draw sets up Sweden showdown at 2027 Women's World Cup
+   ✓ [     world] Huge blast at Serbian explosives factory kills at least 11 a
    ✗ [   opinion] Henley Passport Index 2026: India Climbs One Place but Loses: HTTP 429
-   images: 17 found, 7 not found  |  page text: 17 stories
+   ✓ [     world] Guggenheim Abu Dhabi opens, casting a light on global pop ar
+   images: 17 found, 13 not found  |  page text: 12 stories
 
-── AI notes (24 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
-   ✓ [groq] Bhuvan Bam personality rights case: Delhi High Court makes i
-   ✓ [groq] The Price of an Unelected Municipality: Part IX-A and Fiscal
-   ✓ [groq] Cyril Amarchand Mangaldas represents Encube Ethicals Limited
-   ~ [groq] The Story of Dr Navanethem ‘Navi’ Pillay: A Champion of Inte  (names no court, regulator or statute)
-   ✓ [gemini] The Story of Dr Navanethem ‘Navi’ Pillay: A Champion of Inte
+── AI notes (22 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
+   ✓ [groq] Billionaire Mukesh Ambani’s Reliance Paying $1.7 Billion To 
+   ✓ [groq] Ambani's Reliance to pay $1.77 billion to the Indian governm
+   ~ [groq] Isha Ambani, Radhika Merchant & Shloka Mehta at TIME100 Indi  (names no court, regulator or statute)
+      [gemini] busy (HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "Th); retrying once
+      [gemini] error: HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+      [github] error: non-JSON reply (HTTP 200, text/plain, 4 bytes): b'OK\r\n'
+      [anthropic] exhausted: {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_i
+      [anthropic] disabled for the rest of this run (out of quota/credit)
+   ✓ [openai] Isha Ambani, Radhika Merchant & Shloka Mehta at TIME100 Indi
+   ✓ [groq] Reliance to pay $1.8 billion to settle gas dispute with Indi
+   ✓ [groq] Reliance Industries To Pay Indian Government $1.77B To Settl
+   ✓ [groq] Reliance Industries to pay ₹16,371 crore to settle ONGC gas 
+   ✓ [groq] Jio Platforms Share Price, IPO and Listing Details
+   ✓ [groq] Reliance agrees to pay Centre Rs 16,371 crore to settle KG b
    ✓ [groq] From Rs 90 crore to Rs 1,000 crore: HyugaLife plans 10 store
-   ~ [groq] East India most open to fashion trends; North leads adoption  (names no court, regulator or statute)
-   ✓ [gemini] East India most open to fashion trends; North leads adoption
+   ✓ [groq] East India most open to fashion trends; North leads adoption
    ✓ [groq] Dockers makes India debut with e-commerce launch; Thomas Sco
    ✓ [groq] Cupid converts 84 lakh Style Baazar warrants into shares; st
    ✓ [groq] Delhi High Court declines blanket injunction sought by Nykaa
    ✓ [groq] Meesho grants 1.03 lakh stock options to employees, covering
    ✓ [groq] Consumer health brand Frido raises Rs 250 cr to fund expansi
    ✓ [groq] PepsiCo backs front-of-pack nutrition labels, seeks science-
-   ✓ [groq] Stock Watch: 5 unique stocks held by a single mutual fund in
-   ✓ [groq] Amazon launches inventory-led export model for Made-in-India
-   ✓ [groq] Heritage Foods invests Rs 75 crore in paneer plant; total ca
-   ✓ [groq] Huge blast at Serbian explosives factory kills at least 11 a
-   ✓ [groq] Winning alpha game in active small-cap funds
-   ✓ [groq] CDMO sector in spotlight
-   ✓ [groq] Sans a ‘Fed Shock’ structural gold bull run has less to worr
-   ✓ [groq] F&O Strategy: Buy Canara Bank futures
-   ✓ [groq] Data centres to account for 1/3rd of power demand in Mumbai,
-   ✓ [groq] Success that looks right but feels wrong
-   ✓ [groq] The great Indian guide to making it to the A-list
-   ✓ [groq] Ikkis is the war film Hindi cinema needs but overlooked
+   ✓ [groq] Massive explosion rips through Serbian sky early Saturday mo
+   ✓ [groq] As attacks ramp up on Kyiv, Russia says diplomats remain at 
+   ✓ [groq] Sensex Rebounds 1,200 Pts From Day's Low, Nifty Reclaims 25,
+   ✓ [groq] Lok Sabha's bigger, now go sit
+   ✓ [groq] Strength of softness
+   ✓ [groq] Serve it neat, keep it fair: Scotch dispute with UK shows wh
 
-   Enrichment: 64 stories | reused 27 | native brief 5 | AI 24 (groq=22, gemini=2; 26 calls) | kept stale 0 | key points 0 | no brief 0
-   ~64,000 tokens not spent vs. enriching every story with AI
-   Accuracy check: 26 provider answers | 0 rejected (invented figure, hedging or restated headline) | 2 accepted with a minor flaw after trying a stronger provider
+   Enrichment: 64 stories | reused 30 | native brief 4 | AI 22 (groq=21, openai=1; 24 calls) | kept stale 0 | key points 0 | no brief 0
+   ~66,600 tokens not spent vs. enriching every story with AI
+   Accuracy check: 23 provider answers | 0 rejected (invented figure, hedging or restated headline) | 1 accepted with a minor flaw after trying a stronger provider
+   Providers disabled this run: anthropic
 
 ────────────────────────────────────────────────────────────
-Feeds:   15 OK  /  6 failed
+Feeds:   14 OK  /  4 failed
 Stories: 64 total  |  legal: 8, business: 8, reliance: 8, retail: 8, tech: 8, world: 8, sports: 8, opinion: 8
-Edition: 2026-12-13   Hero: business-b9dababf
+Edition: 2026-12-13   Hero: business-f6b741f5
 ────────────────────────────────────────────────────────────
 
 Wrote stories.json  (64 stories) ✓
 Wrote stories.fallback.json ✓  (fallback updated)
-Archive: 64 stories for 2026-12-13 | 6 stories continue an earlier one
+Archive: 89 stories for 2026-12-13 | 13 stories continue an earlier one
