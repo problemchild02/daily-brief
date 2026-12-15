@@ -1,40 +1,39 @@
 Daily Brief — RSS Fetcher
 
-Cutoff: 2026-12-05 02:20 UTC  (MAX_AGE_HOURS=240)
+Cutoff: 2026-12-05 10:12 UTC  (MAX_AGE_HOURS=240)
   [     legal] fetching https://www.livelaw.in/rss/top-stories
     HTTP 404 — skipping  https://www.livelaw.in/rss/top-stories
   [     legal] fetching https://www.barandbench.com/feed
-    OK  (6,356 bytes)
-    + [legal] Allahabad High Court annuls Prayagraj Bar Association polls over disruption duri
-    → 1 items: 1 accepted, 0 too old, 0 no-date
-  [     legal] fetching https://www.scconline.com/blog/feed/
-    OK  (127,685 bytes)
-    + [legal] IBA invites applications for Consultant under its Accelerating Justice Project i
-    + [legal] “Build something worthy of recognition”: CJI Surya Kant urges graduates to prior
-    + [legal] Supreme Court AoR alleges physical obstruction by security personnel; seeks SCBA
-    + [legal] Cyril Amarchand Mangaldas advises the placement agents on the QIP of Poonawalla 
-    + [legal] Supreme Court sets aside Ghazipur dumpsite tender award; Holds consortium inelig
-    + [legal] SAM advises the committee of creditors of Karanja Terminal & Logistics Pvt. Ltd.
-    + [legal] Intact hymen, signs of attempted penetration: Manipur HC converts rape convictio
-    → 10 items: 7 accepted, 0 too old, 0 no-date
+    OK  (114,560 bytes)
+    + [legal] Karnataka High Court quashes FIR against BJP MLA Y Bharath Shetty who called Rah
+    + [legal] Litigants cannot shift entire blame for filing delays to lawyers: NCDRC
+    + [legal] Publish apology or face action: Supreme Court to Kerala Congress on tweet seekin
+    + [legal] Supreme Court says it is reluctant to interfere with High Court's adjournment or
+    + [legal] Inside the ODR data: How court-referred online arbitration and mediation are per
+    + [legal] Transgender Amendment Act challenge: Supreme Court protects doctors offering con
+    + [legal] Supreme Court initiates contempt of court against Noida Bar Association for atta
+    + [legal] Air India crash: Supreme Court directs Centre to submit probe report in sealed c
+    → 19 items: 8 accepted, 0 too old, 0 no-date
+  [     legal] SKIP (section full) https://www.scconline.com/blog/feed/
   [     legal] SKIP (section full) https://feeds.feedburner.com/ndtvnews-law
   [     legal] SKIP (section full) https://theprint.in/category/judiciary/feed/
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=Supreme+Court+India+OR+High+Court+India&hl=en&gl=US&ceid=US:en
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=India+law+legal+court+judgment&hl=en&gl=US&ceid=US:en
   [  business] fetching https://news.google.com/rss/search?q=India+business+economy+market&hl=en&gl=US&ceid=US:en
-    OK  (208,165 bytes)
+    OK  (213,757 bytes)
     + [business] World's largest economy faces double hit as Canada targets C$70 billion trade wi
-    + [business] Stock Market LIVE Today: Nifty, Sensex Updates & Business News
-    + [business] India's stock returns tell little about how its economy compares with China
+    + [business] 'GM Food Products To Remain Outside Indian Market': Piyush Goyal On India-US Tra
+    + [business] Stronger India-US trade ties could expand role of capital markets in mobilising 
+    + [business] '10 FTAs In 4.5 Years': Piyush Goyal Says India Has Unlocked Markets With $60 Tr
+    ↳ dual-tag [reliance] '10 FTAs In 4.5 Years': Piyush Goyal Says India Has Unlocked Markets W
     + [business] "Enhanced market access for Indian businesses will unlock new opportunities": FM
     + [business] As India, UK look to deepen economic ties, Sitharaman pushes better market acces
-    → 100 items: 5 accepted, 95 too old, 0 no-date
+    → 100 items: 6 accepted, 94 too old, 0 no-date
   [  business] fetching https://news.google.com/rss/search?q=India+economy+finance+corporate+BSE+NSE&hl=en&gl=US&ceid=US:en
-    OK  (100,445 bytes)
+    OK  (92,147 bytes)
+    + [business] 6 out of 11 small finance banks set to undergo leadership reset in 2027
     + [business] Veritas Finance allotment today: How to check allotment status on NSE, BSE & reg
-    + [business] Top Losers Today - NSE Top Losers Stocks Live, BSE Top Losers Shares Today
-    + [business] NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updat
-    → 61 items: 3 accepted, 36 too old, 0 no-date
+    → 58 items: 2 accepted, 47 too old, 0 no-date
   [  business] SKIP (section full) https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms
   [  business] SKIP (section full) https://economictimes.indiatimes.com/industry/rssfeeds/13352306.cms
   [  business] SKIP (section full) https://www.thehindubusinessline.com/feeder/default.rss
@@ -42,44 +41,43 @@ Cutoff: 2026-12-05 02:20 UTC  (MAX_AGE_HOURS=240)
   [  business] SKIP (section full) https://www.livemint.com/rss/companies
   [  business] SKIP (section full) https://www.indiatoday.in/rss/1206514
   [  reliance] fetching https://news.google.com/rss/search?q=Reliance+Industries+OR+Jio+OR+Mukesh+Ambani&hl=en&gl=US&ceid=US:en
-    OK  (157,983 bytes)
+    OK  (152,829 bytes)
     + [reliance] Ambani's Reliance to pay $1.77 billion to the Indian government to settle gas mi
     + [reliance] Billionaire Mukesh Ambani’s Reliance Paying $1.7 Billion To Settle India Gas Dis
     + [reliance] Reliance and Jio to invest Rs 10 lakh crore over seven years for India’s AI tran
     + [reliance] Reliance to pay $1.8 billion to settle gas migration dispute
-    + [reliance] Indian billionaire Mukesh Ambani enters the chat, changing the game for UCG deve
     + [reliance] Reliance to pay $1.8 billion to settle gas dispute with India
-    + [reliance] Reliance Industries To Pay Indian Government $1.77B To Settle Gas Migration Disp
-    + [reliance] Reliance Industries to pay ₹16,371 crore to settle ONGC gas dispute
-    → 100 items: 8 accepted, 2 too old, 0 no-date
+    + [reliance] Indian billionaire Mukesh Ambani enters the chat, changing the game for UCG deve
+    + [reliance] Defence, satellites and chips: Where could Mukesh Ambani's next $100 billion gro
+    → 100 items: 7 accepted, 25 too old, 0 no-date
   [  reliance] SKIP (section full) https://economictimes.indiatimes.com/topic/reliance-industries/rssfeeds/52857114.cms
   [  reliance] SKIP (section full) https://retail.economictimes.indiatimes.com/rss/topstories
   [    retail] fetching https://news.google.com/rss/search?q=India+retail+FMCG+ecommerce+consumer&hl=en&gl=US&ceid=US:en
-    OK  (149,936 bytes)
+    OK  (151,991 bytes)
     → 76 items: 0 accepted, 76 too old, 0 no-date
   [    retail] fetching https://retail.economictimes.indiatimes.com/rss/topstories
-    OK  (9,874 bytes)
+    OK  (9,701 bytes)
+    + [retail] Titan's beYon targets 100 stores, plans 35 additions next year; explores quick c
+    + [retail] India-US deal: Over 1,850 product categories to get tariff relief, gain edge ove
+    + [retail] The premiumisation paradox: Indian consumers want better, but they still want va
+    + [retail] PepsiCo not worried by competition from Reliance's Campa, says CEO
+    + [retail] Ember Cookware hits Rs 100 crore run-rate in two years; targets 2.5x growth, pla
     + [retail] India warns Walmart unit Myntra, Tiger Global of penalties in e-commerce probe
     + [retail] How Unilever is quietly carving out a corner of the luxury beauty market
-    + [retail] Ember Cookware hits Rs 100 crore run-rate in two years; targets 2.5x growth, pla
     + [retail] Jewellery, garment exporters big gainers from Canada deal
-    + [retail] Mr. D.I.Y targets 1,000 stores by 2029; plans 170 additions in FY27, eyes 50 pc 
-    + [retail] ITC's Dark Fantasy looks beyond metros to fuel growth, as premium biscuit demand
-    + [retail] UK says around 1 million litres of Scotch whisky released after India tariff dis
-    + [retail] From Rs 90 crore to Rs 1,000 crore: HyugaLife plans 10 stores, expands beyond su
     → 9 items: 8 accepted, 0 too old, 0 no-date
   [    retail] SKIP (section full) https://www.thehindubusinessline.com/feeder/default.rss
   [    retail] SKIP (section full) https://www.livemint.com/rss/industry
   [      tech] fetching https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms
-    OK  (45,693 bytes)
-    + [tech] Russia to start fining Russian Telegram, YouTube advertisers in January
-    + [tech] Quick commerce players retreat from price wars, shift focus to profitability: Re
-    + [tech] Microsoft says Azure outage contained, customer data not at risk as recovery con
-    + [tech] Australia PM to tell AI leaders humans must stay in control
-    + [tech] Anthropic CEO Dario Amodei warns 'we don't know how' AI models work
-    + [tech] Microsoft Azure outage disrupts cloud services across multiple regions; 80% of a
-    + [tech] RadNet says cyber incidents may have exposed patient data, disrupted some servic
-    + [tech] SoftBank sold data centre startup SkyVault over possible Alice Huang link: WSJ r
+    OK  (45,059 bytes)
+    + [tech] Memory chip prices set to slide from 2028 as supply outpaces demand
+    + [tech] Nvidia offers Amazon up to a year to pay for AI chips: FT
+    + [tech] ABB to spend $200 million expanding factories for data centres, electrification 
+    + [tech] Cloudflare signs $8.6 billion AI deal, raises revenue forecasts
+    + [tech] Australian regulators urge financial firms to bolster cyber defences as attacks 
+    + [tech] Google launches Gemini AI assistant to handle emails and errands
+    + [tech] Apple delays some AI smartwatch features over privacy concerns
+    + [tech] Elon Musk's SpaceX faces mass litigation over AI-generated child sexual abuse im
     → 50 items: 8 accepted, 0 too old, 0 no-date
   [      tech] SKIP (section full) https://news.google.com/rss/search?q=India+tech+DPDP+MeitY+startup+AI+regulation&hl=en&gl=US&ceid=US:en
   [      tech] SKIP (section full) https://www.medianama.com/feed/
@@ -88,18 +86,18 @@ Cutoff: 2026-12-05 02:20 UTC  (MAX_AGE_HOURS=240)
   [      tech] SKIP (section full) https://techcrunch.com/feed/
   [      tech] SKIP (section full) https://www.ndtv.com/feed/tech-gadgets
   [     world] fetching https://feeds.voanews.com/rss/english/news
-    OK  (48,242 bytes)
+    OK  (48,243 bytes)
   WARN parse: not well-formed (invalid token): line 6, column 154
   [     world] fetching https://feeds.npr.org/1004/rss.xml
-    OK  (13,615 bytes)
+    OK  (14,501 bytes)
+    + [world] Cyberattack leaves shelves empty and halts online shopping at Australia's Woolwo
+    + [world] A fake job offer led a couple into the world of Southeast Asia's scam compounds
     + [world] Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94
     + [world] Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry
     + [world] Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa C
     + [world] Trump's Florida G20 summit begins Monday with some notable absences
     + [world] Strong earthquake in northwest China kills at least 62 as rescuers largely compl
     + [world] After 8 days on the lam in an Indian forest, an escaped tiger has been captured
-    + [world] A return to Haiti's Hotel Oloffson
-    + [world] The era of globalism is over, says the Trump administration ahead of G20 summit
     → 10 items: 8 accepted, 0 too old, 0 no-date
   [     world] SKIP (section full) https://news.google.com/rss/search?q=India+world+news+international&hl=en&gl=US&ceid=US:en
   [     world] SKIP (section full) https://news.google.com/rss/search?q=world+news+geopolitics&hl=en&gl=US&ceid=US:en
@@ -108,28 +106,29 @@ Cutoff: 2026-12-05 02:20 UTC  (MAX_AGE_HOURS=240)
   [     world] SKIP (section full) https://feeds.reuters.com/reuters/topNews
   [     world] SKIP (section full) https://www.theguardian.com/world/rss
   [    sports] fetching https://news.google.com/rss/search?q=cricket+India+IPL+Test+match&hl=en&gl=US&ceid=US:en
-    OK  (159,040 bytes)
+    OK  (161,036 bytes)
     + [sports] Cummins still plans to play IPL 2027 for SRH after Perth Test draw
     + [sports] Vaibhav Sooryavanshi
-    + [sports] Cummins confirms plans to feature in IPL 2027 for SRH, speaks on Mitch Marsh opt
-    → 100 items: 3 accepted, 97 too old, 0 no-date
+    → 100 items: 2 accepted, 97 too old, 0 no-date
   [    sports] fetching https://www.espncricinfo.com/rss/content/story/feeds/0.xml
-    OK  (90,245 bytes)
+    OK  (90,308 bytes)
+    + [sports] Bracewell signs PSL deal despite being in IPL auction; Brook declines Sultans of
+    + [sports] India look to restore normalcy as Sri Lanka eye milestone win
+    + [sports] Sharp to the fore again as New Zealand canter to T20I series sweep
     + [sports] Pathum Nissanka signs for PSL, will remain part of IPL auction
+    + [sports] Explainer: How PSL has found a way to poach players from IPL
     + [sports] BBL previews: Stokes vs Warner to start Strikers, Thunder seasons
-    + [sports] Marsh signs record USD 8.4 million three-year deal with Hyderabad Kingsmen
-    + [sports] ACB issues Hundred threat amid NOCs tussle with ECB
-    + [sports] Brydon Carse comes in from the cold with Test, ODI squad recalls
-    → 100 items: 5 accepted, 0 too old, 0 no-date
+    → 100 items: 6 accepted, 0 too old, 0 no-date
   [    sports] SKIP (section full) https://www.cricbuzz.com/rss-feeds/cricket-news
   [    sports] SKIP (section full) https://news.google.com/rss/search?q=football+soccer+Premier+League+UEFA+Champions+League&hl=en&gl=IN&ceid=IN:en
   [    sports] SKIP (section full) https://news.google.com/rss/search?q=Indian+Super+League+ISL+Indian+football+soccer&hl=en&gl=US&ceid=US:en
   [    sports] SKIP (section full) https://feeds.bbci.co.uk/sport/football/rss.xml
   [    sports] SKIP (section full) https://timesofindia.indiatimes.com/rss/4719148.cms
   [   opinion] fetching https://news.google.com/rss/search?q=India+opinion+editorial+analysis&hl=en&gl=US&ceid=US:en
-    OK  (120,128 bytes)
+    OK  (120,976 bytes)
     + [opinion] India and Canada Strike Trade Deal: What’s on the Table and What Remains Unresol
-    → 78 items: 1 accepted, 77 too old, 0 no-date
+    + [opinion] AI analysis of mobile data helps crack blind murder case in Hisar
+    → 78 items: 2 accepted, 76 too old, 0 no-date
   [   opinion] fetching https://scroll.in/rss
     HTTP 404 — skipping  https://scroll.in/rss
   [   opinion] fetching https://thewire.in/feed
@@ -143,84 +142,94 @@ Cutoff: 2026-12-05 02:20 UTC  (MAX_AGE_HOURS=240)
     + [opinion] A Rorschach trap, is it?
     + [opinion] Success that looks right but feels wrong
     + [opinion] The great Indian guide to making it to the A-list
-    + [opinion] Ikkis is the war film Hindi cinema needs but overlooked
-    → 50 items: 7 accepted, 0 too old, 0 no-date
+    → 50 items: 6 accepted, 0 too old, 0 no-date
   [   opinion] SKIP (section full) https://www.thehindu.com/opinion/feeder/default.rss
   [   opinion] SKIP (section full) https://theprint.in/category/opinion/feed/
 
-── Page fetch (43 stories, 8 workers) ─────────────────────────────
-   ✗ [  business] World's largest economy faces double hit as Canada targets C: no og:image/twitter:image tag found
-   ✗ [  business] Stock Market LIVE Today: Nifty, Sensex Updates & Business Ne: no og:image/twitter:image tag found
-   ✗ [  business] India's stock returns tell little about how its economy comp: no og:image/twitter:image tag found
+── Page fetch (47 stories, 8 workers) ─────────────────────────────
+   ✗ [  business] '10 FTAs In 4.5 Years': Piyush Goyal Says India Has Unlocked: no og:image/twitter:image tag found
+   ✗ [  reliance] '10 FTAs In 4.5 Years': Piyush Goyal Says India Has Unlocked: no og:image/twitter:image tag found
+   ✗ [  business] 'GM Food Products To Remain Outside Indian Market': Piyush G: no og:image/twitter:image tag found
+   ✗ [  business] Stronger India-US trade ties could expand role of capital ma: no og:image/twitter:image tag found
+   ✗ [  business] 6 out of 11 small finance banks set to undergo leadership re: no og:image/twitter:image tag found
+   ✗ [  business] As India, UK look to deepen economic ties, Sitharaman pushes: no og:image/twitter:image tag found
    ✗ [  business] "Enhanced market access for Indian businesses will unlock ne: no og:image/twitter:image tag found
-   ✓ [     legal] “Build something worthy of recognition”: CJI Surya Kant urge
    ✗ [  business] Veritas Finance allotment today: How to check allotment stat: no og:image/twitter:image tag found
-   ✗ [  business] As India, UK look to deepen economic ties, Sitharaman pushes: HTTP 429
-   ✗ [  business] NSE - National Stock Exchange of India Ltd: Live Share/Stock: no og:image/twitter:image tag found
-   ✗ [  business] Top Losers Today - NSE Top Losers Stocks Live, BSE Top Loser: no og:image/twitter:image tag found
-   ✓ [     legal] Supreme Court AoR alleges physical obstruction by security p
-   ✓ [     legal] Cyril Amarchand Mangaldas advises the placement agents on th
-   ✓ [     legal] IBA invites applications for Consultant under its Accelerati
-   ✗ [  reliance] Ambani's Reliance to pay $1.77 billion to the Indian governm: no og:image/twitter:image tag found
    ✗ [  reliance] Billionaire Mukesh Ambani’s Reliance Paying $1.7 Billion To : no og:image/twitter:image tag found
-   ✗ [  reliance] Reliance to pay $1.8 billion to settle gas migration dispute: no og:image/twitter:image tag found
-   ✓ [     legal] SAM advises the committee of creditors of Karanja Terminal &
-   ✗ [  reliance] Reliance to pay $1.8 billion to settle gas dispute with Indi: no og:image/twitter:image tag found
+   ✗ [  reliance] Ambani's Reliance to pay $1.77 billion to the Indian governm: no og:image/twitter:image tag found
+   ✗ [  reliance] Reliance and Jio to invest Rs 10 lakh crore over seven years: no og:image/twitter:image tag found
    ✗ [  reliance] Indian billionaire Mukesh Ambani enters the chat, changing t: no og:image/twitter:image tag found
-   ✗ [  reliance] Reliance Industries To Pay Indian Government $1.77B To Settl: no og:image/twitter:image tag found
-   ✗ [  reliance] Reliance Industries to pay ₹16,371 crore to settle ONGC gas : no og:image/twitter:image tag found
-   ✗ [  reliance] Reliance and Jio to invest Rs 10 lakh crore over seven years: HTTP 429
-   ✓ [     legal] Intact hymen, signs of attempted penetration: Manipur HC con
-   ✓ [     world] Brazil's Chief Raoni, who took the fight for the Amazon glob
+   ✗ [  reliance] Reliance to pay $1.8 billion to settle gas migration dispute: no og:image/twitter:image tag found
+   ✗ [  reliance] Reliance to pay $1.8 billion to settle gas dispute with Indi: no og:image/twitter:image tag found
+   ✗ [  reliance] Defence, satellites and chips: Where could Mukesh Ambani's n: no og:image/twitter:image tag found
+   ✗ [  business] World's largest economy faces double hit as Canada targets C: no og:image/twitter:image tag found
+   ✓ [     world] A fake job offer led a couple into the world of Southeast As
    ✓ [     world] Breaking with Netanyahu, Israel's new government launches Oc
    ✓ [     world] Trump hosts G20 summit in Florida. And, White House holds a 
-   ✓ [     world] Strong earthquake in northwest China kills at least 62 as re
-   ✓ [     world] A return to Haiti's Hotel Oloffson
-   ✓ [     world] The era of globalism is over, says the Trump administration 
-   ✓ [     legal] Supreme Court sets aside Ghazipur dumpsite tender award; Hol
-   ✓ [     world] After 8 days on the lam in an Indian forest, an escaped tige
+   ✓ [     world] Cyberattack leaves shelves empty and halts online shopping a
+   ✓ [     world] Brazil's Chief Raoni, who took the fight for the Amazon glob
    ✓ [     world] Trump's Florida G20 summit begins Monday with some notable a
-   ✗ [    sports] Cummins still plans to play IPL 2027 for SRH after Perth Tes: no og:image/twitter:image tag found
    ✗ [    sports] Vaibhav Sooryavanshi: no og:image/twitter:image tag found
-   ✗ [   opinion] India and Canada Strike Trade Deal: What’s on the Table and : HTTP 429
-   ✗ [    sports] Cummins confirms plans to feature in IPL 2027 for SRH, speak: HTTP 429
-   images: 15 found, 20 not found  |  page text: 11 stories
+   ✗ [    sports] Cummins still plans to play IPL 2027 for SRH after Perth Tes: no og:image/twitter:image tag found
+   ✓ [     world] After 8 days on the lam in an Indian forest, an escaped tige
+   ✓ [     world] Strong earthquake in northwest China kills at least 62 as re
+   ✗ [   opinion] AI analysis of mobile data helps crack blind murder case in : no og:image/twitter:image tag found
+   ✗ [   opinion] India and Canada Strike Trade Deal: What’s on the Table and : no og:image/twitter:image tag found
+   images: 8 found, 20 not found  |  page text: 18 stories
 
-── AI notes (16 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
-   ✓ [groq] Allahabad High Court annuls Prayagraj Bar Association polls 
-   ~ [groq] Reliance and Jio to invest Rs 10 lakh crore over seven years  (names no court, regulator or statute)
-   ✓ [gemini] Reliance and Jio to invest Rs 10 lakh crore over seven years
-   ✓ [groq] Indian billionaire Mukesh Ambani enters the chat, changing t
-   ✓ [groq] IBA invites applications for Consultant under its Accelerati
-   ✓ [groq] “Build something worthy of recognition”: CJI Surya Kant urge
-   ✓ [groq] Supreme Court AoR alleges physical obstruction by security p
-   ✓ [groq] Supreme Court sets aside Ghazipur dumpsite tender award; Hol
-   ✓ [groq] Intact hymen, signs of attempted penetration: Manipur HC con
-   ✓ [groq] Stock Market LIVE Today: Nifty, Sensex Updates & Business Ne
-   ✓ [groq] Russia to start fining Russian Telegram, YouTube advertisers
+── AI notes (28 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
+   ✓ [groq] Karnataka High Court quashes FIR against BJP MLA Y Bharath S
+   ✓ [groq] Litigants cannot shift entire blame for filing delays to law
+   ✓ [groq] Publish apology or face action: Supreme Court to Kerala Cong
+   ✓ [groq] Supreme Court says it is reluctant to interfere with High Co
+   ✓ [groq] Transgender Amendment Act challenge: Supreme Court protects 
+   ✓ [groq] Supreme Court initiates contempt of court against Noida Bar 
+   ✓ [groq] Air India crash: Supreme Court directs Centre to submit prob
+   ~ [groq] '10 FTAs In 4.5 Years': Piyush Goyal Says India Has Unlocked  (names no court, regulator or statute)
+      [gemini] busy (The read operation timed out); retrying once
+   ✓ [gemini] '10 FTAs In 4.5 Years': Piyush Goyal Says India Has Unlocked
+   ✓ [groq] Defence, satellites and chips: Where could Mukesh Ambani's n
+   ✓ [groq] 'GM Food Products To Remain Outside Indian Market': Piyush G
+   ✓ [groq] Stronger India-US trade ties could expand role of capital ma
+   ✓ [groq] '10 FTAs In 4.5 Years': Piyush Goyal Says India Has Unlocked
+   ✓ [groq] Titan's beYon targets 100 stores, plans 35 additions next ye
+   ✓ [groq] India-US deal: Over 1,850 product categories to get tariff r
+   ✓ [groq] The premiumisation paradox: Indian consumers want better, bu
+   ✓ [groq] PepsiCo not worried by competition from Reliance's Campa, sa
+   ✓ [groq] Memory chip prices set to slide from 2028 as supply outpaces
+   ✓ [groq] Nvidia offers Amazon up to a year to pay for AI chips: FT
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Brazil's Chief Raoni, who took the fight for the Amazon glob
+   ✓ [groq] ABB to spend $200 million expanding factories for data centr
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Strong earthquake in northwest China kills at least 62 as re
+   ✓ [groq] Cloudflare signs $8.6 billion AI deal, raises revenue foreca
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] NSE - National Stock Exchange of India Ltd: Live Share/Stock
+   ✓ [groq] Australian regulators urge financial firms to bolster cyber 
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Gold loan auctions: RBI, Finmin urge caution as prices fall
+   ✓ [groq] Google launches Gemini AI assistant to handle emails and err
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Things Getting Outageous! Microsoft's recurring cloud failur
+   ✓ [groq] Apple delays some AI smartwatch features over privacy concer
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Iran war, AI bubble and petrodollar's decline: Is US dollar 
+   ✓ [groq] Elon Musk's SpaceX faces mass litigation over AI-generated c
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Cyberattack leaves shelves empty and halts online shopping a
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] A fake job offer led a couple into the world of Southeast As
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] AI analysis of mobile data helps crack blind murder case in 
+      [groq] rate limited; waiting 6s then retrying
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] 6 out of 11 small finance banks set to undergo leadership re
 
-   Enrichment: 64 stories | reused 38 | native brief 2 | AI 16 (groq=15, gemini=1; 18 calls) | kept stale 0 | key points 0 | no brief 0
-   ~74,400 tokens not spent vs. enriching every story with AI
-   Accuracy check: 17 provider answers | 0 rejected (invented figure, hedging or restated headline) | 1 accepted with a minor flaw after trying a stronger provider
+   Enrichment: 64 stories | reused 27 | native brief 1 | AI 28 (groq=27, gemini=1; 30 calls) | kept stale 0 | key points 0 | no brief 0
+   ~58,800 tokens not spent vs. enriching every story with AI
+   Accuracy check: 29 provider answers | 0 rejected (invented figure, hedging or restated headline) | 1 accepted with a minor flaw after trying a stronger provider
 
 ────────────────────────────────────────────────────────────
-Feeds:   13 OK  /  4 failed
+Feeds:   12 OK  /  4 failed
 Stories: 64 total  |  legal: 8, business: 8, reliance: 8, retail: 8, tech: 8, world: 8, sports: 8, opinion: 8
-Edition: 2026-12-15   Hero: legal-ae5bb4fa
+Edition: 2026-12-15   Hero: legal-85d92bd0
 ────────────────────────────────────────────────────────────
 
 Wrote stories.json  (64 stories) ✓
 Wrote stories.fallback.json ✓  (fallback updated)
-Archive: 64 stories for 2026-12-15 | 17 stories continue an earlier one
+Archive: 97 stories for 2026-12-15 | 9 stories continue an earlier one
