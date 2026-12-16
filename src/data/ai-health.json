@@ -1,23 +1,59 @@
 {
-  "updatedAt": "2026-12-16T06:04:09+00:00",
+  "updatedAt": "2026-12-16T11:54:15+00:00",
   "stories": 64,
   "notes": {
-    "reused": 37,
-    "native_note": 0,
-    "ai_note": 19,
+    "reused": 38,
+    "native_note": 3,
+    "ai_note": 15,
     "stale": 0,
     "extract": 0,
     "no_note": 0
   },
   "providers": {
-    "groq": {
-      "answered": 19,
+    "anthropic": {
+      "answered": 0,
       "rejected": 0,
       "minorFlaws": 0,
+      "errors": 1,
+      "dead": "quota",
+      "lastError": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to u",
+      "lastAnsweredAt": null
+    },
+    "gemini": {
+      "answered": 0,
+      "rejected": 0,
+      "minorFlaws": 0,
+      "errors": 2,
+      "dead": null,
+      "lastError": "The read operation timed out",
+      "lastAnsweredAt": null
+    },
+    "github": {
+      "answered": 0,
+      "rejected": 0,
+      "minorFlaws": 0,
+      "errors": 2,
+      "dead": null,
+      "lastError": "non-JSON reply (HTTP 200, text/plain, 4 bytes): b'OK\\r\\n'",
+      "lastAnsweredAt": null
+    },
+    "groq": {
+      "answered": 15,
+      "rejected": 0,
+      "minorFlaws": 2,
       "errors": 0,
       "dead": null,
       "lastError": null,
-      "lastAnsweredAt": "2026-12-16T06:04:09+00:00"
+      "lastAnsweredAt": "2026-12-16T11:54:15+00:00"
+    },
+    "openai": {
+      "answered": 2,
+      "rejected": 0,
+      "minorFlaws": 1,
+      "errors": 0,
+      "dead": null,
+      "lastError": null,
+      "lastAnsweredAt": "2026-12-16T11:54:15+00:00"
     }
   }
 }
