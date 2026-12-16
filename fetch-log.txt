@@ -1,6 +1,6 @@
 Daily Brief — RSS Fetcher
 
-Cutoff: 2026-12-05 19:44 UTC  (MAX_AGE_HOURS=240)
+Cutoff: 2026-12-06 02:29 UTC  (MAX_AGE_HOURS=240)
   [     legal] fetching https://www.livelaw.in/rss/top-stories
     HTTP 404 — skipping  https://www.livelaw.in/rss/top-stories
   [     legal] fetching https://www.barandbench.com/feed
@@ -22,7 +22,7 @@ Cutoff: 2026-12-05 19:44 UTC  (MAX_AGE_HOURS=240)
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=Supreme+Court+India+OR+High+Court+India&hl=en&gl=US&ceid=US:en
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=India+law+legal+court+judgment&hl=en&gl=US&ceid=US:en
   [  business] fetching https://news.google.com/rss/search?q=India+business+economy+market&hl=en&gl=US&ceid=US:en
-    OK  (214,820 bytes)
+    OK  (213,168 bytes)
     + [business] World's largest economy faces double hit as Canada targets C$70 billion trade wi
     + [business] India-US trade deal to boost export prospects, attract investment: Experts
     + [business] '10 FTAs In 4.5 Years': Piyush Goyal Says India Has Unlocked Markets With $60 Tr
@@ -33,17 +33,18 @@ Cutoff: 2026-12-05 19:44 UTC  (MAX_AGE_HOURS=240)
     + [business] As India, UK look to deepen economic ties, Sitharaman pushes better market acces
     → 100 items: 7 accepted, 93 too old, 0 no-date
   [  business] fetching https://news.google.com/rss/search?q=India+economy+finance+corporate+BSE+NSE&hl=en&gl=US&ceid=US:en
-    OK  (87,474 bytes)
-    + [business] 6 out of 11 small finance banks set to undergo leadership reset in 2027
-    → 56 items: 1 accepted, 0 too old, 0 no-date
-  [  business] SKIP (section full) https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms
+    HTTP 429 — skipping  https://news.google.com/rss/search?q=India+economy+finance+corporate+BSE+NSE&hl=en&gl=US&ceid=US:en
+  [  business] fetching https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms
+    OK  (50,418 bytes)
+    + [business] Gold slips on Fed rate-hike bets
+    → 50 items: 1 accepted, 0 too old, 0 no-date
   [  business] SKIP (section full) https://economictimes.indiatimes.com/industry/rssfeeds/13352306.cms
   [  business] SKIP (section full) https://www.thehindubusinessline.com/feeder/default.rss
   [  business] SKIP (section full) https://www.business-standard.com/rss/home_page_top_stories.rss
   [  business] SKIP (section full) https://www.livemint.com/rss/companies
   [  business] SKIP (section full) https://www.indiatoday.in/rss/1206514
   [  reliance] fetching https://news.google.com/rss/search?q=Reliance+Industries+OR+Jio+OR+Mukesh+Ambani&hl=en&gl=US&ceid=US:en
-    OK  (163,789 bytes)
+    OK  (149,504 bytes)
     + [reliance] Ambani's Reliance to pay $1.77 billion to the Indian government to settle gas mi
     + [reliance] Billionaire Mukesh Ambani’s Reliance Paying $1.7 Billion To Settle India Gas Dis
     + [reliance] Reliance Industries Limited. . Founder and Chairperson of Reliance Foundation Mr
@@ -55,8 +56,8 @@ Cutoff: 2026-12-05 19:44 UTC  (MAX_AGE_HOURS=240)
   [  reliance] SKIP (section full) https://economictimes.indiatimes.com/topic/reliance-industries/rssfeeds/52857114.cms
   [  reliance] SKIP (section full) https://retail.economictimes.indiatimes.com/rss/topstories
   [    retail] fetching https://news.google.com/rss/search?q=India+retail+FMCG+ecommerce+consumer&hl=en&gl=US&ceid=US:en
-    OK  (155,626 bytes)
-    → 77 items: 0 accepted, 77 too old, 0 no-date
+    OK  (152,774 bytes)
+    → 76 items: 0 accepted, 76 too old, 0 no-date
   [    retail] fetching https://retail.economictimes.indiatimes.com/rss/topstories
     OK  (10,821 bytes)
     + [retail] The Power of Pink: Falguni Nayar on turning self-expression into a business move
@@ -88,12 +89,12 @@ Cutoff: 2026-12-05 19:44 UTC  (MAX_AGE_HOURS=240)
   [      tech] SKIP (section full) https://techcrunch.com/feed/
   [      tech] SKIP (section full) https://www.ndtv.com/feed/tech-gadgets
   [     world] fetching https://feeds.voanews.com/rss/english/news
-    OK  (48,351 bytes)
+    OK  (49,207 bytes)
   WARN parse: not well-formed (invalid token): line 6, column 154
   [     world] fetching https://feeds.npr.org/1004/rss.xml
-    OK  (15,826 bytes)
+    OK  (15,825 bytes)
     + [world] Saddam Hussein's interrogator reveals intimate details about the fallen dictator
-    + [world] Trump puts himself at the center of G20 in Miami
+    + [world] Takeaways from the Trump-hosted G20 summit
     + [world] Rescuers in India race to reach dozens trapped underground after mine blast
     + [world] G20 begins with notable absences. And, teen to be charged as adult in Liang kill
     + [world] Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny
@@ -108,29 +109,28 @@ Cutoff: 2026-12-05 19:44 UTC  (MAX_AGE_HOURS=240)
   [     world] SKIP (section full) https://feeds.reuters.com/reuters/topNews
   [     world] SKIP (section full) https://www.theguardian.com/world/rss
   [    sports] fetching https://news.google.com/rss/search?q=cricket+India+IPL+Test+match&hl=en&gl=US&ceid=US:en
-    OK  (154,407 bytes)
+    OK  (158,183 bytes)
+    + [sports] Virat Kohli record in Vizag: How has the Indian batter perform in Visakhapatnam 
     + [sports] Vaibhav Sooryavanshi
-    + [sports] Pat Cummins confirms IPL 2027 plans with Sunrisers Hyderabad
-    → 100 items: 2 accepted, 97 too old, 0 no-date
+    + [sports] Yashasvi Jaiswal keeps faith in his game despite limited white-ball chances
+    → 100 items: 3 accepted, 96 too old, 0 no-date
   [    sports] fetching https://www.espncricinfo.com/rss/content/story/feeds/0.xml
-    OK  (90,272 bytes)
+    OK  (90,156 bytes)
+    + [sports] Cummins ruled out of Adelaide Test, Smith to captain
+    + [sports] Root plans personal tribute to grandfather as he embraces underdog status
     + [sports] SA, India clash in ODIs for the first time since 2025 World Cup final
     + [sports] Liam Livingstone set to give up IPL contract for lucrative PSL offer
     + [sports] IPL vs PSL: Who are the players to have switched leagues?
-    + [sports] Ryan van Niekerk all praise for SL's 140 kph pace attack
-    + [sports] Nahid Rana, Taskin Ahmed, Hasan Mahmud make late entry into IPL auction shortlis
-    + [sports] Morkel: Want to give Gurnoor Brar 'the confidence that we back him' as ODI enfor
-    → 100 items: 6 accepted, 0 too old, 0 no-date
+    → 100 items: 5 accepted, 0 too old, 0 no-date
   [    sports] SKIP (section full) https://www.cricbuzz.com/rss-feeds/cricket-news
   [    sports] SKIP (section full) https://news.google.com/rss/search?q=football+soccer+Premier+League+UEFA+Champions+League&hl=en&gl=IN&ceid=IN:en
   [    sports] SKIP (section full) https://news.google.com/rss/search?q=Indian+Super+League+ISL+Indian+football+soccer&hl=en&gl=US&ceid=US:en
   [    sports] SKIP (section full) https://feeds.bbci.co.uk/sport/football/rss.xml
   [    sports] SKIP (section full) https://timesofindia.indiatimes.com/rss/4719148.cms
   [   opinion] fetching https://news.google.com/rss/search?q=India+opinion+editorial+analysis&hl=en&gl=US&ceid=US:en
-    OK  (120,521 bytes)
+    OK  (121,763 bytes)
     + [opinion] India and Canada Strike Trade Deal: What’s on the Table and What Remains Unresol
-    + [opinion] AI analysis of mobile data helps crack blind murder case in Hisar
-    → 78 items: 2 accepted, 76 too old, 0 no-date
+    → 78 items: 1 accepted, 77 too old, 0 no-date
   [   opinion] fetching https://scroll.in/rss
     HTTP 404 — skipping  https://scroll.in/rss
   [   opinion] fetching https://thewire.in/feed
@@ -144,110 +144,64 @@ Cutoff: 2026-12-05 19:44 UTC  (MAX_AGE_HOURS=240)
     + [opinion] Canada learns India's strategy of strategic interdependence
     + [opinion] Gold loan auctions: RBI, Finmin urge caution as prices fall
     + [opinion] Things Getting Outageous! Microsoft's recurring cloud failures expose the fragil
-    → 50 items: 6 accepted, 0 too old, 0 no-date
+    + [opinion] Iran war, AI bubble and petrodollar's decline: Is US dollar supremacy nearing it
+    → 50 items: 7 accepted, 0 too old, 0 no-date
   [   opinion] SKIP (section full) https://www.thehindu.com/opinion/feeder/default.rss
   [   opinion] SKIP (section full) https://theprint.in/category/opinion/feed/
 
-── Page fetch (48 stories, 8 workers) ─────────────────────────────
+── Page fetch (46 stories, 8 workers) ─────────────────────────────
    ✓ [     legal] Adamas University invites registrations for 1st Adamas Media
-   ✗ [  business] World's largest economy faces double hit as Canada targets C: no og:image/twitter:image tag found
+   ✓ [     legal] S&R Associates represents Citigroup Global Markets India in 
    ✓ [     legal] Why CORD’s Arbitration Rules for the Lending Sector were fra
    ✓ [     legal] Top Legal Developments [7 Dec  13 Dec 2026]: NEET UG, sanit
-   ✗ [  business] India-US trade deal to boost export prospects, attract inves: no og:image/twitter:image tag found
+   ✗ [  business] World's largest economy faces double hit as Canada targets C: no og:image/twitter:image tag found
    ✗ [  business] '10 FTAs In 4.5 Years': Piyush Goyal Says India Has Unlocked: no og:image/twitter:image tag found
-   ✓ [     legal] S&R Associates represents Citigroup Global Markets India in 
+   ✗ [  business] India-US trade deal to boost export prospects, attract inves: no og:image/twitter:image tag found
    ✗ [  business] 'GM Food Products To Remain Outside Indian Market': Piyush G: no og:image/twitter:image tag found
-   ✗ [  business] "Enhanced market access for Indian businesses will unlock ne: no og:image/twitter:image tag found
    ✗ [  reliance] '10 FTAs In 4.5 Years': Piyush Goyal Says India Has Unlocked: no og:image/twitter:image tag found
+   ✗ [  business] "Enhanced market access for Indian businesses will unlock ne: no og:image/twitter:image tag found
    ✗ [  business] As India, UK look to deepen economic ties, Sitharaman pushes: no og:image/twitter:image tag found
+   ✓ [     legal] Patiala House Court acquits accused in ₹2 lakh cheque bounce
    ✓ [     legal] Delhi High Court questions Sessions Court order containing A
-   ✓ [     legal] Bulk Scotch whisky under India-UK CETA: CBIC directs provisi
-   ✓ [     legal] Delhi HC grants relief to Greenlam Industries, restraining M
-   ✗ [  business] 6 out of 11 small finance banks set to undergo leadership re: no og:image/twitter:image tag found
-   ✗ [  business] Stronger India-US trade ties could expand role of capital ma: no og:image/twitter:image tag found
    ✗ [  reliance] Ambani's Reliance to pay $1.77 billion to the Indian governm: no og:image/twitter:image tag found
+   ✓ [     legal] Bulk Scotch whisky under India-UK CETA: CBIC directs provisi
+   ✗ [  reliance] Billionaire Mukesh Ambani’s Reliance Paying $1.7 Billion To : no og:image/twitter:image tag found
    ✗ [  reliance] Reliance Industries Limited. . Founder and Chairperson of Re: no og:image/twitter:image tag found
    ✗ [  reliance] Nita Ambani recalls 15-year-old dream behind bringing TIME10: no og:image/twitter:image tag found
+   ✓ [     legal] Delhi HC grants relief to Greenlam Industries, restraining M
    ✗ [  reliance] Reliance and Jio to invest Rs 10 lakh crore over seven years: no og:image/twitter:image tag found
    ✗ [  reliance] Reliance to pay $1.8 billion to settle gas migration dispute: no og:image/twitter:image tag found
-   ✗ [  reliance] Billionaire Mukesh Ambani’s Reliance Paying $1.7 Billion To : no og:image/twitter:image tag found
    ✗ [  reliance] Reliance to pay $1.8 billion to settle gas dispute with Indi: no og:image/twitter:image tag found
-   ✓ [     legal] Patiala House Court acquits accused in ₹2 lakh cheque bounce
+   ✓ [     world] Takeaways from the Trump-hosted G20 summit
    ✓ [     world] Saddam Hussein's interrogator reveals intimate details about
-   ✓ [     world] G20 begins with notable absences. And, teen to be charged as
-   ✓ [     world] Trump puts himself at the center of G20 in Miami
-   ✓ [     world] Rescuers in India race to reach dozens trapped underground a
-   ✓ [     world] A fake job offer led a couple into the world of Southeast As
-   ✓ [     world] Cyberattack leaves shelves empty and halts online shopping a
    ✓ [     world] Putin tells the G20 in a video address that Russia is open t
-   ✓ [     world] Nvidia partner Super Micro steps up lobbying amid chip smugg
+   ✓ [     world] G20 begins with notable absences. And, teen to be charged as
+   ✓ [     world] Cyberattack leaves shelves empty and halts online shopping a
+   ✓ [     world] Rescuers in India race to reach dozens trapped underground a
+   ✗ [    sports] Yashasvi Jaiswal keeps faith in his game despite limited whi: no og:image/twitter:image tag found
+   ✗ [    sports] Virat Kohli record in Vizag: How has the Indian batter perfo: no og:image/twitter:image tag found
    ✗ [    sports] Vaibhav Sooryavanshi: no og:image/twitter:image tag found
-   ✗ [    sports] Pat Cummins confirms IPL 2027 plans with Sunrisers Hyderabad: no og:image/twitter:image tag found
+   ✗ [  business] Stronger India-US trade ties could expand role of capital ma: no og:image/twitter:image tag found
+   ✓ [     world] A fake job offer led a couple into the world of Southeast As
+   ✓ [     world] Nvidia partner Super Micro steps up lobbying amid chip smugg
    ✗ [   opinion] India and Canada Strike Trade Deal: What’s on the Table and : no og:image/twitter:image tag found
-   ✗ [   opinion] AI analysis of mobile data helps crack blind murder case in : no og:image/twitter:image tag found
-   images: 16 found, 20 not found  |  page text: 11 stories
+   images: 16 found, 19 not found  |  page text: 11 stories
 
-── AI notes (25 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
-   ~ [groq] Reliance Industries Limited. . Founder and Chairperson of Re  (names no court, regulator or statute)
-      [gemini] busy (The read operation timed out); retrying once
-   ✓ [gemini] Reliance Industries Limited. . Founder and Chairperson of Re
-   ~ [groq] Nita Ambani recalls 15-year-old dream behind bringing TIME10  (names no court, regulator or statute)
-      [gemini] busy (The read operation timed out); retrying once
-      [gemini] error: The read operation timed out
-      [github] error: non-JSON reply (HTTP 200, text/plain, 4 bytes): b'OK\r\n'
-      [anthropic] exhausted: {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_i
-      [anthropic] disabled for the rest of this run (out of quota/credit)
-   ✓ [openai] Nita Ambani recalls 15-year-old dream behind bringing TIME10
-   ✓ [groq] Patiala House Court acquits accused in ₹2 lakh cheque bounce
-   ✓ [groq] Delhi High Court questions Sessions Court order containing A
-   ✓ [groq] S&R Associates represents Citigroup Global Markets India in 
-   ✓ [groq] Adamas University invites registrations for 1st Adamas Media
-   ✓ [groq] Top Legal Developments [7 Dec  13 Dec 2026]: NEET UG, sanit
-   ✓ [groq] India-US trade deal to boost export prospects, attract inves
-   ✓ [groq] The Power of Pink: Falguni Nayar on turning self-expression 
-   ✓ [groq] Globus targets Rs 150 crore revenue in FY27; quick commerce 
-   ✓ [groq] Pernod Ricard India likely to file papers for $1 billion IPO
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] ixigo’s Yatra takeover could redraw India’s travel map, comb
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] UK orders Meta to let rival AI agents on WhatsApp
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] New York Times signs expanded AI content deal with Google
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Oracle rises as cloud growth eases funding worries, but AI f
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Saddam Hussein's interrogator reveals intimate details about
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Trump puts himself at the center of G20 in Miami
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Rescuers in India race to reach dozens trapped underground a
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] G20 begins with notable absences. And, teen to be charged as
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Nvidia partner Super Micro steps up lobbying amid chip smugg
-      [groq] rate limited; waiting 6s then retrying
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Putin tells the G20 in a video address that Russia is open t
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Through the eyes of love
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Trans-Europe express: With Canada under its belt, and US in 
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Reinvent the Teamwork Wheel: India Inc must share growth wit
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Canada learns India's strategy of strategic interdependence
+── AI notes (3 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
+   ✓ [groq] Gold slips on Fed rate-hike bets
+   ✓ [groq] Takeaways from the Trump-hosted G20 summit
+   ✓ [groq] Iran war, AI bubble and petrodollar's decline: Is US dollar 
 
-   Enrichment: 64 stories | reused 27 | native brief 4 | AI 25 (gemini=1, openai=1, groq=23; 29 calls) | kept stale 0 | key points 0 | no brief 0
-   ~62,700 tokens not spent vs. enriching every story with AI
-   Accuracy check: 27 provider answers | 0 rejected (invented figure, hedging or restated headline) | 2 accepted with a minor flaw after trying a stronger provider
-   Providers disabled this run: anthropic
+   Enrichment: 64 stories | reused 49 | native brief 4 | AI 3 (groq=3; 3 calls) | kept stale 0 | key points 0 | no brief 0
+   ~91,300 tokens not spent vs. enriching every story with AI
+   Accuracy check: 3 provider answers | 0 rejected (invented figure, hedging or restated headline) | 0 accepted with a minor flaw after trying a stronger provider
 
 ────────────────────────────────────────────────────────────
-Feeds:   13 OK  /  4 failed
+Feeds:   13 OK  /  5 failed
 Stories: 64 total  |  legal: 8, business: 8, reliance: 8, retail: 8, tech: 8, world: 8, sports: 8, opinion: 8
 Edition: 2026-12-16   Hero: business-4b79f188
 ────────────────────────────────────────────────────────────
 
 Wrote stories.json  (64 stories) ✓
 Wrote stories.fallback.json ✓  (fallback updated)
-Archive: 64 stories for 2026-12-16 | 13 stories continue an earlier one
+Archive: 70 stories for 2026-12-16 | 13 stories continue an earlier one
