@@ -1,39 +1,40 @@
 Daily Brief — RSS Fetcher
 
-Cutoff: 2026-12-06 17:26 UTC  (MAX_AGE_HOURS=240)
+Cutoff: 2026-12-06 21:17 UTC  (MAX_AGE_HOURS=240)
   [     legal] fetching https://www.livelaw.in/rss/top-stories
     HTTP 404 — skipping  https://www.livelaw.in/rss/top-stories
   [     legal] fetching https://www.barandbench.com/feed
-    OK  (54,851 bytes)
-    + [legal] TVS family feud: Here is why Venu Srinivasan says his joint family ceased to exi
-    + [legal] Madhya Pradesh relieves Prashant Singh as Advocate General; appoints Manoj Dwive
-    + [legal] ASG cannot appear in Excise policy case in Delhi High Court unless he is notifie
-    + [legal] Three years to buy, twelve years to recover: The curious case of an advance unde
-    + [legal] Collegium recommends elevation of Justice Ashwani Kumar Mishra to Supreme Court
-    + [legal] Can't take advantage of roster change: Madhya Pradesh High Court refuses urgent 
-    + [legal] ASP Advocates is looking to hire Senior Associates and Associates in Delhi
-    + [legal] Delhi High Court rejects Pappu Yadav plea for Z+ security but asks MHA to make f
-    → 9 items: 8 accepted, 0 too old, 0 no-date
-  [     legal] SKIP (section full) https://www.scconline.com/blog/feed/
+    OK  (2,864 bytes)
+    + [legal] Supreme Court Collegium recommends seven advocates as judges of Delhi High Court
+    → 1 items: 1 accepted, 0 too old, 0 no-date
+  [     legal] fetching https://www.scconline.com/blog/feed/
+    OK  (139,110 bytes)
+    + [legal] Ex ante or ex post? London Arbitration Week 2026 panel weighs market value again
+    + [legal] Shardul Amarchand Mangaldas & Co advises Motilal Oswal, Jefferies and J.P. Morga
+    + [legal] Can specialised investigative agencies’ officers file chargesheet under Section 
+    + [legal] S&R Associates advises selling shareholders on ₹9.75 billion IPO and pre-IPO sec
+    + [legal] Matters concerning one-time settlement, restructuring of dues and recovery proce
+    + [legal] Foreign law degree holders take note: BCI announces 25th Qualifying Examination 
+    + [legal] WBNUJS, Kolkata holds 16th convocation for Batch of 2026; EBC Endowment Medal aw
+    → 10 items: 7 accepted, 0 too old, 0 no-date
   [     legal] SKIP (section full) https://feeds.feedburner.com/ndtvnews-law
   [     legal] SKIP (section full) https://theprint.in/category/judiciary/feed/
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=Supreme+Court+India+OR+High+Court+India&hl=en&gl=US&ceid=US:en
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=India+law+legal+court+judgment&hl=en&gl=US&ceid=US:en
   [  business] fetching https://news.google.com/rss/search?q=India+business+economy+market&hl=en&gl=US&ceid=US:en
-    OK  (189,423 bytes)
-    + [business] Stock Market LIVE Today: Nifty, Sensex Updates & Business News
+    OK  (215,808 bytes)
     + [business] India-US Trade Deal May Help India Become A $30 Trillion Economy: Amitabh Kant
     ↳ dual-tag [reliance] India-US Trade Deal May Help India Become A $30 Trillion Economy: Amit
+    + [business] India-US trade deal to boost export prospects, attract investment: Experts
+    + [business] India-US trade deal could open ₹39 lakh crore market for MSMEs, ₹20 lakh crore f
     + [business] Stronger India-US trade ties could expand role of capital markets in mobilising 
     + [business] "Enhanced market access for Indian businesses will unlock new opportunities": FM
-    → 93 items: 4 accepted, 89 too old, 0 no-date
-  [  business] fetching https://news.google.com/rss/search?q=India+economy+finance+corporate+BSE+NSE&hl=en&gl=US&ceid=US:en
-    OK  (88,583 bytes)
-    + [business] Budget 2027: What Shareholders Want Changed In Buyback And Dividend Tax
-    + [business] Veritas Finance shares make a muted debut, list at 7% discount to IPO price on B
-    + [business] Runwal Enterprises Cash Flow, Financial Statements
-    + [business] Veritas Finance IPO allotment: How to check live status on BSE, NSE and Kfin Tec
-    → 53 items: 4 accepted, 41 too old, 0 no-date
+    + [business] India-EU FTA to open new export markets, boost MSMEs and create jobs: CAIT
+    + [business] India-EU FTA signed: How the ‘mother of all deals’ will unlock a $10 trillion ma
+    ↳ dual-tag [reliance] India-EU FTA signed: How the ‘mother of all deals’ will unlock a $10 t
+    + [business] As India, UK look to deepen economic ties, Sitharaman pushes better market acces
+    → 100 items: 8 accepted, 80 too old, 0 no-date
+  [  business] SKIP (section full) https://news.google.com/rss/search?q=India+economy+finance+corporate+BSE+NSE&hl=en&gl=US&ceid=US:en
   [  business] SKIP (section full) https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms
   [  business] SKIP (section full) https://economictimes.indiatimes.com/industry/rssfeeds/13352306.cms
   [  business] SKIP (section full) https://www.thehindubusinessline.com/feeder/default.rss
@@ -41,19 +42,18 @@ Cutoff: 2026-12-06 17:26 UTC  (MAX_AGE_HOURS=240)
   [  business] SKIP (section full) https://www.livemint.com/rss/companies
   [  business] SKIP (section full) https://www.indiatoday.in/rss/1206514
   [  reliance] fetching https://news.google.com/rss/search?q=Reliance+Industries+OR+Jio+OR+Mukesh+Ambani&hl=en&gl=US&ceid=US:en
-    OK  (158,777 bytes)
-    + [reliance] Ambani's Reliance to pay $1.77 billion to the Indian government to settle gas mi
+    OK  (158,636 bytes)
     + [reliance] Billionaire Mukesh Ambani’s Reliance Paying $1.7 Billion To Settle India Gas Dis
+    + [reliance] Ambani's Reliance to pay $1.77 billion to the Indian government to settle gas mi
     + [reliance] Reliance Industries Limited. . Founder and Chairperson of Reliance Foundation Mr
     + [reliance] Reliance and Jio to invest Rs 10 lakh crore over seven years for India’s AI tran
     + [reliance] Reliance to pay $1.8 billion to settle gas migration dispute
     + [reliance] Reliance to pay $1.8 billion to settle gas dispute with India
-    + [reliance] Nita Ambani recalls 15-year-old dream behind bringing TIME100 Next to India
-    → 100 items: 7 accepted, 29 too old, 0 no-date
+    → 100 items: 6 accepted, 3 too old, 0 no-date
   [  reliance] SKIP (section full) https://economictimes.indiatimes.com/topic/reliance-industries/rssfeeds/52857114.cms
   [  reliance] SKIP (section full) https://retail.economictimes.indiatimes.com/rss/topstories
   [    retail] fetching https://news.google.com/rss/search?q=India+retail+FMCG+ecommerce+consumer&hl=en&gl=US&ceid=US:en
-    OK  (148,613 bytes)
+    OK  (148,884 bytes)
     → 75 items: 0 accepted, 75 too old, 0 no-date
   [    retail] fetching https://retail.economictimes.indiatimes.com/rss/topstories
     OK  (10,323 bytes)
@@ -86,10 +86,11 @@ Cutoff: 2026-12-06 17:26 UTC  (MAX_AGE_HOURS=240)
   [      tech] SKIP (section full) https://techcrunch.com/feed/
   [      tech] SKIP (section full) https://www.ndtv.com/feed/tech-gadgets
   [     world] fetching https://feeds.voanews.com/rss/english/news
-    OK  (48,427 bytes)
+    OK  (49,842 bytes)
   WARN parse: not well-formed (invalid token): line 6, column 154
   [     world] fetching https://feeds.npr.org/1004/rss.xml
-    OK  (15,495 bytes)
+    OK  (15,177 bytes)
+    + [world] 'Morning Edition' hosts revisit their favorite interviews of 2026
     + [world] Greetings from India's Himalayan village dotted with 'ghost houses'
     + [world] Officer charged with murder in death of Alex Pretti. And, takeaways from G20
     + [world] Russia and Ukraine say they've exchanged 500 prisoners from each side
@@ -97,7 +98,6 @@ Cutoff: 2026-12-06 17:26 UTC  (MAX_AGE_HOURS=240)
     + [world] Takeaways from the Trump-hosted G20 summit
     + [world] Rescuers in India race to reach dozens trapped underground after mine blast
     + [world] G20 begins with notable absences. And, teen to be charged as adult in Liang kill
-    + [world] Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny
     → 10 items: 8 accepted, 0 too old, 0 no-date
   [     world] SKIP (section full) https://news.google.com/rss/search?q=India+world+news+international&hl=en&gl=US&ceid=US:en
   [     world] SKIP (section full) https://news.google.com/rss/search?q=world+news+geopolitics&hl=en&gl=US&ceid=US:en
@@ -106,18 +106,18 @@ Cutoff: 2026-12-06 17:26 UTC  (MAX_AGE_HOURS=240)
   [     world] SKIP (section full) https://feeds.reuters.com/reuters/topNews
   [     world] SKIP (section full) https://www.theguardian.com/world/rss
   [    sports] fetching https://news.google.com/rss/search?q=cricket+India+IPL+Test+match&hl=en&gl=US&ceid=US:en
-    OK  (154,512 bytes)
-    → 100 items: 0 accepted, 99 too old, 0 no-date
+    OK  (152,085 bytes)
+    → 100 items: 0 accepted, 98 too old, 0 no-date
   [    sports] fetching https://www.espncricinfo.com/rss/content/story/feeds/0.xml
-    OK  (90,256 bytes)
+    OK  (90,225 bytes)
+    + [sports] How Sonny Baker became the IPL's highest-paid Englishman
     + [sports] Rohit 179 makes it 1-1 after India survive Wellalage scare
+    + [sports] PCB denies Shadab NOC to play in BBL for Melbourne Stars
+    + [sports] Bairstow joins Islamabad United, two-year deal worth USD 600,000
     + [sports] Abbotabad come from behind to clinch Quaid-e-Azam Silver crown
     + [sports] Old-school rules as No. 1-ranked South Africa await Fleming's England
     + [sports] Tribe called up to Test squad as McKinney heads home with fractured finger
     + [sports] Wiaan Mulder signs for 2027 as Essex look to offset Paul Walter loss
-    + [sports] How Sonny Baker became the IPL's highest-paid Englishman
-    + [sports] Harmanpreet Kaur century puts India 1-0 up
-    + [sports] Matheesha Pathirana becomes most expensive player in IPL auction history
     → 100 items: 8 accepted, 0 too old, 0 no-date
   [    sports] SKIP (section full) https://www.cricbuzz.com/rss-feeds/cricket-news
   [    sports] SKIP (section full) https://news.google.com/rss/search?q=football+soccer+Premier+League+UEFA+Champions+League&hl=en&gl=IN&ceid=IN:en
@@ -125,7 +125,7 @@ Cutoff: 2026-12-06 17:26 UTC  (MAX_AGE_HOURS=240)
   [    sports] SKIP (section full) https://feeds.bbci.co.uk/sport/football/rss.xml
   [    sports] SKIP (section full) https://timesofindia.indiatimes.com/rss/4719148.cms
   [   opinion] fetching https://news.google.com/rss/search?q=India+opinion+editorial+analysis&hl=en&gl=US&ceid=US:en
-    OK  (119,976 bytes)
+    OK  (117,667 bytes)
     + [opinion] India and Canada Strike Trade Deal: What’s on the Table and What Remains Unresol
     → 78 items: 1 accepted, 77 too old, 0 no-date
   [   opinion] fetching https://scroll.in/rss
@@ -134,82 +134,87 @@ Cutoff: 2026-12-06 17:26 UTC  (MAX_AGE_HOURS=240)
     OK  (12,119 bytes)
   WARN parse: syntax error: line 1, column 0
   [   opinion] fetching https://economictimes.indiatimes.com/opinion/rssfeeds/897228639.cms
-    OK  (51,480 bytes)
+    OK  (51,400 bytes)
+    + [opinion] Don't just AI talk, make it count: Indian IT's AI revenue needs a common yardsti
+    + [opinion] The Great Indian Trade Fair: Modi's Canada, EU and US deals strengthen India's g
+    + [opinion] Earnings boom is real, but what about stock prices?
     + [opinion] Through the eyes of love
     + [opinion] Trans-Europe express: With Canada under its belt, and US in line, India-EU FTA w
     + [opinion] Reinvent the Teamwork Wheel: India Inc must share growth with workers
     + [opinion] Canada learns India's strategy of strategic interdependence
-    + [opinion] Gold loan auctions: RBI, Finmin urge caution as prices fall
-    + [opinion] Things Getting Outageous! Microsoft's recurring cloud failures expose the fragil
-    + [opinion] Iran war, AI bubble and petrodollar's decline: Is US dollar supremacy nearing it
     → 50 items: 7 accepted, 0 too old, 0 no-date
   [   opinion] SKIP (section full) https://www.thehindu.com/opinion/feeder/default.rss
   [   opinion] SKIP (section full) https://theprint.in/category/opinion/feed/
 
 ── Page fetch (46 stories, 8 workers) ─────────────────────────────
-   ✗ [  business] Stock Market LIVE Today: Nifty, Sensex Updates & Business Ne: no og:image/twitter:image tag found
+   ✗ [  business] India-US Trade Deal May Help India Become A $30 Trillion Eco: no og:image/twitter:image tag found
+   ✗ [  business] India-US trade deal to boost export prospects, attract inves: no og:image/twitter:image tag found
+   ✓ [     legal] Ex ante or ex post? London Arbitration Week 2026 panel weigh
+   ✗ [  business] India-US trade deal could open ₹39 lakh crore market for MSM: no og:image/twitter:image tag found
+   ✗ [  business] Stronger India-US trade ties could expand role of capital ma: no og:image/twitter:image tag found
    ✗ [  business] "Enhanced market access for Indian businesses will unlock ne: no og:image/twitter:image tag found
-   ✗ [  business] Budget 2027: What Shareholders Want Changed In Buyback And D: no og:image/twitter:image tag found
-   ✗ [  business] Veritas Finance shares make a muted debut, list at 7% discou: no og:image/twitter:image tag found
-   ✗ [  business] Runwal Enterprises Cash Flow, Financial Statements: no og:image/twitter:image tag found
-   ✗ [  business] India-US Trade Deal May Help India Become A $30 Trillion Eco: HTTP 429
-   ✗ [  business] Veritas Finance IPO allotment: How to check live status on B: no og:image/twitter:image tag found
-   ✗ [  business] Stronger India-US trade ties could expand role of capital ma: HTTP 429
+   ✗ [  business] India-EU FTA signed: How the ‘mother of all deals’ will unlo: no og:image/twitter:image tag found
+   ✗ [  business] India-EU FTA to open new export markets, boost MSMEs and cre: no og:image/twitter:image tag found
    ✗ [  reliance] India-US Trade Deal May Help India Become A $30 Trillion Eco: no og:image/twitter:image tag found
-   ✗ [  reliance] Ambani's Reliance to pay $1.77 billion to the Indian governm: no og:image/twitter:image tag found
+   ✗ [  reliance] India-EU FTA signed: How the ‘mother of all deals’ will unlo: no og:image/twitter:image tag found
+   ✓ [     legal] Shardul Amarchand Mangaldas & Co advises Motilal Oswal, Jeff
+   ✓ [     legal] Foreign law degree holders take note: BCI announces 25th Qua
+   ✓ [     legal] WBNUJS, Kolkata holds 16th convocation for Batch of 2026; EB
+   ✓ [     legal] S&R Associates advises selling shareholders on ₹9.75 billion
+   ✗ [  business] As India, UK look to deepen economic ties, Sitharaman pushes: no og:image/twitter:image tag found
    ✗ [  reliance] Billionaire Mukesh Ambani’s Reliance Paying $1.7 Billion To : no og:image/twitter:image tag found
+   ✓ [     legal] Matters concerning one-time settlement, restructuring of due
+   ✗ [  reliance] Ambani's Reliance to pay $1.77 billion to the Indian governm: no og:image/twitter:image tag found
+   ✗ [  reliance] Reliance Industries Limited. . Founder and Chairperson of Re: no og:image/twitter:image tag found
    ✗ [  reliance] Reliance and Jio to invest Rs 10 lakh crore over seven years: no og:image/twitter:image tag found
    ✗ [  reliance] Reliance to pay $1.8 billion to settle gas migration dispute: no og:image/twitter:image tag found
-   ✗ [  reliance] Reliance Industries Limited. . Founder and Chairperson of Re: no og:image/twitter:image tag found
    ✗ [  reliance] Reliance to pay $1.8 billion to settle gas dispute with Indi: no og:image/twitter:image tag found
-   ✗ [  reliance] Nita Ambani recalls 15-year-old dream behind bringing TIME10: no og:image/twitter:image tag found
-   ✓ [     world] Saddam Hussein's interrogator reveals intimate details about
-   ✓ [     world] Officer charged with murder in death of Alex Pretti. And, ta
    ✓ [     world] Greetings from India's Himalayan village dotted with 'ghost 
+   ✓ [     world] 'Morning Edition' hosts revisit their favorite interviews of
+   ✓ [     world] Officer charged with murder in death of Alex Pretti. And, ta
+   ✓ [     world] Saddam Hussein's interrogator reveals intimate details about
    ✓ [     world] Takeaways from the Trump-hosted G20 summit
-   ✓ [     world] Rescuers in India race to reach dozens trapped underground a
    ✓ [     world] Russia and Ukraine say they've exchanged 500 prisoners from 
+   ✓ [     world] Rescuers in India race to reach dozens trapped underground a
    ✓ [     world] G20 begins with notable absences. And, teen to be charged as
-   ✓ [     world] Nvidia partner Super Micro steps up lobbying amid chip smugg
    ✗ [   opinion] India and Canada Strike Trade Deal: What’s on the Table and : no og:image/twitter:image tag found
-   images: 8 found, 17 not found  |  page text: 15 stories
+   ✓ [     legal] Can specialised investigative agencies’ officers file charge
+   images: 15 found, 17 not found  |  page text: 12 stories
 
 ── AI notes (17 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
-   ✓ [groq] TVS family feud: Here is why Venu Srinivasan says his joint 
-   ✓ [groq] Madhya Pradesh relieves Prashant Singh as Advocate General; 
-   ✓ [groq] ASG cannot appear in Excise policy case in Delhi High Court 
-   ✓ [groq] Three years to buy, twelve years to recover: The curious cas
-   ✓ [groq] Collegium recommends elevation of Justice Ashwani Kumar Mish
-   ✓ [groq] Can't take advantage of roster change: Madhya Pradesh High C
-   ~ [groq] ASP Advocates is looking to hire Senior Associates and Assoc  (names no court, regulator or statute)
-   ✓ [gemini] ASP Advocates is looking to hire Senior Associates and Assoc
-   ✓ [groq] Delhi High Court rejects Pappu Yadav plea for Z+ security bu
-   ~ [groq] India-US Trade Deal May Help India Become A $30 Trillion Eco  (names no court, regulator or statute)
-   ✓ [gemini] India-US Trade Deal May Help India Become A $30 Trillion Eco
-   ~ [groq] Nita Ambani recalls 15-year-old dream behind bringing TIME10  (names no court, regulator or statute)
-   ✓ [gemini] Nita Ambani recalls 15-year-old dream behind bringing TIME10
-   ✓ [groq] India-US Trade Deal May Help India Become A $30 Trillion Eco
-   ✓ [groq] Greetings from India's Himalayan village dotted with 'ghost 
-   ✓ [groq] Officer charged with murder in death of Alex Pretti. And, ta
+   ✓ [groq] Supreme Court Collegium recommends seven advocates as judges
+   ✓ [groq] India-EU FTA signed: How the ‘mother of all deals’ will unlo
+   ✓ [groq] Shardul Amarchand Mangaldas & Co advises Motilal Oswal, Jeff
+   ✓ [groq] Can specialised investigative agencies’ officers file charge
+   ✓ [groq] S&R Associates advises selling shareholders on ₹9.75 billion
+   ✓ [groq] Matters concerning one-time settlement, restructuring of due
+   ✓ [groq] Foreign law degree holders take note: BCI announces 25th Qua
+   ~ [groq] WBNUJS, Kolkata holds 16th convocation for Batch of 2026; EB  (names no court, regulator or statute)
+   ✓ [gemini] WBNUJS, Kolkata holds 16th convocation for Batch of 2026; EB
+   ✓ [groq] India-US trade deal to boost export prospects, attract inves
+   ✓ [groq] India-US trade deal could open ₹39 lakh crore market for MSM
+   ✓ [groq] India-EU FTA to open new export markets, boost MSMEs and cre
+   ✓ [groq] India-EU FTA signed: How the ‘mother of all deals’ will unlo
+   ✓ [groq] As India, UK look to deepen economic ties, Sitharaman pushes
+   ✓ [groq] 'Morning Edition' hosts revisit their favorite interviews of
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Budget 2027: What Shareholders Want Changed In Buyback And D
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Veritas Finance shares make a muted debut, list at 7% discou
+   ✓ [groq] Don't just AI talk, make it count: Indian IT's AI revenue ne
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Runwal Enterprises Cash Flow, Financial Statements
+   ✓ [groq] The Great Indian Trade Fair: Modi's Canada, EU and US deals 
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Veritas Finance IPO allotment: How to check live status on B
+   ✓ [groq] Earnings boom is real, but what about stock prices?
 
-   Enrichment: 64 stories | reused 37 | native brief 2 | AI 17 (groq=14, gemini=3; 21 calls) | kept stale 0 | key points 0 | no brief 0
+   Enrichment: 64 stories | reused 36 | native brief 3 | AI 17 (groq=16, gemini=1; 19 calls) | kept stale 0 | key points 0 | no brief 0
    ~73,100 tokens not spent vs. enriching every story with AI
-   Accuracy check: 20 provider answers | 0 rejected (invented figure, hedging or restated headline) | 3 accepted with a minor flaw after trying a stronger provider
+   Accuracy check: 18 provider answers | 0 rejected (invented figure, hedging or restated headline) | 1 accepted with a minor flaw after trying a stronger provider
 
 ────────────────────────────────────────────────────────────
 Feeds:   12 OK  /  4 failed
 Stories: 64 total  |  legal: 8, business: 8, reliance: 8, retail: 8, tech: 8, world: 8, sports: 8, opinion: 8
-Edition: 2026-12-16   Hero: legal-7501a14e
+Edition: 2026-12-17   Hero: legal-f0bebb98
 ────────────────────────────────────────────────────────────
 
 Wrote stories.json  (64 stories) ✓
 Wrote stories.fallback.json ✓  (fallback updated)
-Archive: 140 stories for 2026-12-16 | 11 stories continue an earlier one
+Archive: 64 stories for 2026-12-17 | 11 stories continue an earlier one
