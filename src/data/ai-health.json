@@ -1,59 +1,23 @@
 {
-  "updatedAt": "2026-12-17T13:39:23+00:00",
+  "updatedAt": "2026-12-17T18:02:14+00:00",
   "stories": 64,
   "notes": {
-    "reused": 31,
+    "reused": 34,
     "native_note": 1,
-    "ai_note": 24,
+    "ai_note": 21,
     "stale": 0,
     "extract": 0,
     "no_note": 0
   },
   "providers": {
-    "anthropic": {
-      "answered": 0,
-      "rejected": 0,
-      "minorFlaws": 0,
-      "errors": 1,
-      "dead": "quota",
-      "lastError": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to u",
-      "lastAnsweredAt": null
-    },
-    "gemini": {
-      "answered": 0,
-      "rejected": 0,
-      "minorFlaws": 0,
-      "errors": 3,
-      "dead": "failures",
-      "lastError": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a",
-      "lastAnsweredAt": null
-    },
-    "github": {
-      "answered": 0,
-      "rejected": 0,
-      "minorFlaws": 0,
-      "errors": 3,
-      "dead": "failures",
-      "lastError": "non-JSON reply (HTTP 200, text/plain, 4 bytes): b'OK\\r\\n'",
-      "lastAnsweredAt": null
-    },
     "groq": {
-      "answered": 24,
+      "answered": 21,
       "rejected": 0,
-      "minorFlaws": 4,
+      "minorFlaws": 0,
       "errors": 0,
       "dead": null,
       "lastError": null,
-      "lastAnsweredAt": "2026-12-17T13:39:23+00:00"
-    },
-    "openai": {
-      "answered": 4,
-      "rejected": 0,
-      "minorFlaws": 2,
-      "errors": 0,
-      "dead": null,
-      "lastError": null,
-      "lastAnsweredAt": "2026-12-17T13:39:23+00:00"
+      "lastAnsweredAt": "2026-12-17T18:02:14+00:00"
     }
   }
 }

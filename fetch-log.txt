@@ -1,40 +1,41 @@
 Daily Brief — RSS Fetcher
 
-Cutoff: 2026-12-07 13:34 UTC  (MAX_AGE_HOURS=240)
+Cutoff: 2026-12-07 17:59 UTC  (MAX_AGE_HOURS=240)
   [     legal] fetching https://www.livelaw.in/rss/top-stories
     HTTP 404 — skipping  https://www.livelaw.in/rss/top-stories
   [     legal] fetching https://www.barandbench.com/feed
-    OK  (176,932 bytes)
-    + [legal] Delhi court refuses to order FIR against BJP's T Raja Singh over call to poison 
-    + [legal] 1st NALSAR-MKBAC Indian Vis Pre-Moot to be held in February 2027
-    + [legal] Independent arbitrator James Castello to succeed Christopher Style KC as Chairma
-    + [legal] Will invoke President's rule; deploy CRPF: Madras High Court warns TN for not im
-    + [legal] Madras High Court orders police to produce Axis Bank's South India head before i
-    + [legal] Shankarrao Chavan Law College, Pune to host 13th edition of Late Justice PB Sawa
-    + [legal] T-Series, Sony, Universal, Warner move Delhi High Court against OpenAI's use of 
-    + [legal] Hotels can price water bottles above MRP: Karnataka High Court grants relief to 
-    → 31 items: 8 accepted, 0 too old, 0 no-date
-  [     legal] SKIP (section full) https://www.scconline.com/blog/feed/
+    OK  (49,505 bytes)
+    + [legal] Compassionate appointment should match qualification; BPharm graduate should not
+    + [legal] Revisiting the All India Judicial Service: A constitutional perspective
+    + [legal] Excise Policy case: ASG SV Raju tells Delhi High Court he is authorised to appea
+    + [legal] Supreme Court bans all construction across Ganga floodplains; orders immediate r
+    + [legal] The Maatrubhumi controversy: A case of judicial overreach?
+    + [legal] Working from early morning till late night: Judges' drivers move Kerala High Cou
+    → 6 items: 6 accepted, 0 too old, 0 no-date
+  [     legal] fetching https://www.scconline.com/blog/feed/
+    OK  (171,197 bytes)
+    + [legal] TIAC Nikonov International Tech Moot 2026 brings together 14 teams from Uzbekist
+    + [legal] SC Collegium recommends 17 Advocates and Judicial Officers as Judges of Delhi, P
+    → 10 items: 2 accepted, 0 too old, 0 no-date
   [     legal] SKIP (section full) https://feeds.feedburner.com/ndtvnews-law
   [     legal] SKIP (section full) https://theprint.in/category/judiciary/feed/
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=Supreme+Court+India+OR+High+Court+India&hl=en&gl=US&ceid=US:en
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=India+law+legal+court+judgment&hl=en&gl=US&ceid=US:en
   [  business] fetching https://news.google.com/rss/search?q=India+business+economy+market&hl=en&gl=US&ceid=US:en
-    OK  (190,050 bytes)
-    + [business] India-US Trade Deal May Help India Become A $30 Trillion Economy: Amitabh Kant
-    ↳ dual-tag [reliance] India-US Trade Deal May Help India Become A $30 Trillion Economy: Amit
+    OK  (184,791 bytes)
+    + [business] Share Market Live, Share Market Today: Latest Share Market News, Share Market Li
     + [business] India-EU FTA signed: How the ‘mother of all deals’ will unlock a $10 trillion ma
     ↳ dual-tag [reliance] India-EU FTA signed: How the ‘mother of all deals’ will unlock a $10 t
     + [business] "Enhanced market access for Indian businesses will unlock new opportunities": FM
-    → 93 items: 3 accepted, 90 too old, 0 no-date
+    → 91 items: 3 accepted, 88 too old, 0 no-date
   [  business] fetching https://news.google.com/rss/search?q=India+economy+finance+corporate+BSE+NSE&hl=en&gl=US&ceid=US:en
-    OK  (95,071 bytes)
-    + [business] Budget 2027: What Shareholders Want Changed In Buyback And Dividend Tax
-    + [business] Top Losers Today - NSE Top Losers Stocks Live, BSE Top Losers Shares Today
+    OK  (89,566 bytes)
     + [business] Veritas Finance shares make a muted debut, list at 7% discount to IPO price on B
+    + [business] Budget 2027: What Shareholders Want Changed In Buyback And Dividend Tax
+    + [business] Veritas Finance allotment today: How to check allotment status on NSE, BSE & reg
     + [business] TMC Transformers Cash Flow, Financial Statements
-    + [business] Runwal Enterprises Cash Flow, Financial Statements
-    → 58 items: 5 accepted, 39 too old, 0 no-date
+    + [business] Dudani Retail Cash Flow, Financial Statements
+    → 53 items: 5 accepted, 23 too old, 0 no-date
   [  business] SKIP (section full) https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms
   [  business] SKIP (section full) https://economictimes.indiatimes.com/industry/rssfeeds/13352306.cms
   [  business] SKIP (section full) https://www.thehindubusinessline.com/feeder/default.rss
@@ -42,14 +43,15 @@ Cutoff: 2026-12-07 13:34 UTC  (MAX_AGE_HOURS=240)
   [  business] SKIP (section full) https://www.livemint.com/rss/companies
   [  business] SKIP (section full) https://www.indiatoday.in/rss/1206514
   [  reliance] fetching https://news.google.com/rss/search?q=Reliance+Industries+OR+Jio+OR+Mukesh+Ambani&hl=en&gl=US&ceid=US:en
-    OK  (160,980 bytes)
-    + [reliance] Ambani’s Streaming Unit to Widen Global Net as Diaspora Tunes In
-    + [reliance] Billionaire Mukesh Ambani’s Reliance Paying $1.7 Billion To Settle India Gas Dis
+    OK  (160,474 bytes)
+    + [reliance] Indian Billionaire Mukesh Ambani’s Reliance, Partners To Develop Oilfield In Ven
     + [reliance] Ambani's Reliance to pay $1.77 billion to the Indian government to settle gas mi
+    + [reliance] Ambani’s Streaming Unit to Widen Global Net as Diaspora Tunes In
     + [reliance] Reliance Industries Limited. . Founder and Chairperson of Reliance Foundation Mr
-    + [reliance] Nita Ambani recalls 15-year-old dream behind bringing TIME100 Next to India
-    + [reliance] Reliance Industries shares: Why Morgan Stanley, Goldman Sachs, Jefferies are bul
-    → 100 items: 6 accepted, 36 too old, 0 no-date
+    + [reliance] Billionaire Mukesh Ambani’s Reliance Paying $1.7 Billion To Settle India Gas Dis
+    + [reliance] Reliance to pay $1.8 billion to settle gas dispute with India
+    + [reliance] Reliance to pay $1.8 billion to settle gas migration dispute
+    → 100 items: 7 accepted, 18 too old, 0 no-date
   [  reliance] SKIP (section full) https://economictimes.indiatimes.com/topic/reliance-industries/rssfeeds/52857114.cms
   [  reliance] SKIP (section full) https://retail.economictimes.indiatimes.com/rss/topstories
   [    retail] fetching https://news.google.com/rss/search?q=India+retail+FMCG+ecommerce+consumer&hl=en&gl=US&ceid=US:en
@@ -69,15 +71,15 @@ Cutoff: 2026-12-07 13:34 UTC  (MAX_AGE_HOURS=240)
   [    retail] SKIP (section full) https://www.thehindubusinessline.com/feeder/default.rss
   [    retail] SKIP (section full) https://www.livemint.com/rss/industry
   [      tech] fetching https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms
-    OK  (45,603 bytes)
+    OK  (45,816 bytes)
+    + [tech] US appeals court overturns $525 million patent verdict against Amazon
+    + [tech] TikTok fined $2 billion as EU targets features that keep users scrolling
+    + [tech] Foxconn cooperating with police after reported Nvidia chip theft in Taiwan
+    + [tech] 82% of Indian Organisations Report Higher Storage Costs Amid NAND Flash Price Hi
     + [tech] Poland's Orlen hit by cyberattack, halts gas trading
     + [tech] Chinese companies hunt for access to AI chips in cat-and-mouse game with US
     + [tech] Nvidia's H200 is most advanced chip US will sell to China but limit will rise, B
     + [tech] Google rolls out Gemini Titanium as AI-driven cyber threats raise security conce
-    + [tech] Physical Intelligence launches new model after raising $1.5 billion in new round
-    + [tech] New York attorney general is investigating Nvidia
-    + [tech] Meta bringing AI token budgets in January to rein in costs
-    + [tech] Anthropic halts work with AI data startup Mercor after cyberattack
     → 50 items: 8 accepted, 0 too old, 0 no-date
   [      tech] SKIP (section full) https://news.google.com/rss/search?q=India+tech+DPDP+MeitY+startup+AI+regulation&hl=en&gl=US&ceid=US:en
   [      tech] SKIP (section full) https://www.medianama.com/feed/
@@ -86,18 +88,18 @@ Cutoff: 2026-12-07 13:34 UTC  (MAX_AGE_HOURS=240)
   [      tech] SKIP (section full) https://techcrunch.com/feed/
   [      tech] SKIP (section full) https://www.ndtv.com/feed/tech-gadgets
   [     world] fetching https://feeds.voanews.com/rss/english/news
-    OK  (49,696 bytes)
+    OK  (48,785 bytes)
   WARN parse: not well-formed (invalid token): line 6, column 154
   [     world] fetching https://feeds.npr.org/1004/rss.xml
-    OK  (14,195 bytes)
+    OK  (14,490 bytes)
     + [world] Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's
     + [world] Philippine senators find Sara Duterte guilty of having unexplained wealth
+    + [world] Four states are suing AI giants. New Mexico's attorney general explains why
     + [world] Amid U.S. pressure, Cuba agrees to release over 700 prisoners
     + [world] Cuba frees 700 prisoners as Trump turns up pressure
     + [world] 'Morning Edition' hosts revisit their favorite interviews of 2026
     + [world] Greetings from India's Himalayan village dotted with 'ghost houses'
     + [world] Officer charged with murder in death of Alex Pretti. And, takeaways from G20
-    + [world] Russia and Ukraine say they've exchanged 500 prisoners from each side
     → 10 items: 8 accepted, 0 too old, 0 no-date
   [     world] SKIP (section full) https://news.google.com/rss/search?q=India+world+news+international&hl=en&gl=US&ceid=US:en
   [     world] SKIP (section full) https://news.google.com/rss/search?q=world+news+geopolitics&hl=en&gl=US&ceid=US:en
@@ -106,152 +108,125 @@ Cutoff: 2026-12-07 13:34 UTC  (MAX_AGE_HOURS=240)
   [     world] SKIP (section full) https://feeds.reuters.com/reuters/topNews
   [     world] SKIP (section full) https://www.theguardian.com/world/rss
   [    sports] fetching https://news.google.com/rss/search?q=cricket+India+IPL+Test+match&hl=en&gl=US&ceid=US:en
-    OK  (149,526 bytes)
+    OK  (149,410 bytes)
     + [sports] Marco Jansen's IPL Exit Backfires As Pakistan Super League Move Hits Trouble: Re
     + [sports] Stokes snapped up for $1.52m as Pathirana sold for IPL record
     + [sports] Vaibhav Sooryavanshi
     + [sports] Live Cricket Match Predictions & Win Probability
-    → 100 items: 4 accepted, 95 too old, 0 no-date
+    + [sports] Vaibhav Sooryavanshi Auction Price & Team - IPL 2026
+    → 100 items: 5 accepted, 94 too old, 0 no-date
   [    sports] fetching https://www.espncricinfo.com/rss/content/story/feeds/0.xml
-    OK  (90,372 bytes)
-    + [sports] All-round Labuschagne stars for Heat as wounded Hurricanes go down
-    + [sports] South Africa hit back after Duckett-Gay put on 173 stand
-    + [sports] Mark Alleyne departs as Gloucestershire head coach
-    + [sports] Starc brings Australia back after Latham and Conway hit fifties
-    → 100 items: 4 accepted, 0 too old, 0 no-date
+    OK  (90,365 bytes)
+    + [sports] Balbirnie left out of Ireland's ODI squad for Pakistan tour
+    + [sports] Steve Elworthy to step down as Surrey chief executive
+    + [sports] Danny Briggs to captain Sussex in T20 Blast
+    → 100 items: 3 accepted, 0 too old, 0 no-date
   [    sports] SKIP (section full) https://www.cricbuzz.com/rss-feeds/cricket-news
   [    sports] SKIP (section full) https://news.google.com/rss/search?q=football+soccer+Premier+League+UEFA+Champions+League&hl=en&gl=IN&ceid=IN:en
   [    sports] SKIP (section full) https://news.google.com/rss/search?q=Indian+Super+League+ISL+Indian+football+soccer&hl=en&gl=US&ceid=US:en
   [    sports] SKIP (section full) https://feeds.bbci.co.uk/sport/football/rss.xml
   [    sports] SKIP (section full) https://timesofindia.indiatimes.com/rss/4719148.cms
   [   opinion] fetching https://news.google.com/rss/search?q=India+opinion+editorial+analysis&hl=en&gl=US&ceid=US:en
-    OK  (116,487 bytes)
+    OK  (117,792 bytes)
     + [opinion] India and Canada Strike Trade Deal: What’s on the Table and What Remains Unresol
-    → 78 items: 1 accepted, 77 too old, 0 no-date
+    → 79 items: 1 accepted, 78 too old, 0 no-date
   [   opinion] fetching https://scroll.in/rss
     HTTP 404 — skipping  https://scroll.in/rss
   [   opinion] fetching https://thewire.in/feed
     OK  (12,119 bytes)
   WARN parse: syntax error: line 1, column 0
   [   opinion] fetching https://economictimes.indiatimes.com/opinion/rssfeeds/897228639.cms
-    OK  (51,117 bytes)
+    OK  (51,261 bytes)
+    + [opinion] Beginning of the end of…? With Basel 3, Wall St has won its 15-yr war over capit
+    + [opinion] Trade deals have opened the door. Indian industry must now walk through it
+    + [opinion] Indian IT must move beyond H-1B, focus on talent and innovation
     + [opinion] The India–US Trade Deal: A diplomatic breakthrough with global implications
     + [opinion] Don't just AI talk, make it count: Indian IT's AI revenue needs a common yardsti
     + [opinion] The Great Indian Trade Fair: Modi's Canada, EU and US deals strengthen India's g
     + [opinion] Earnings boom is real, but what about stock prices?
-    + [opinion] Through the eyes of love
-    + [opinion] Trans-Europe express: With Canada under its belt, and US in line, India-EU FTA w
-    + [opinion] Reinvent the Teamwork Wheel: India Inc must share growth with workers
     → 50 items: 7 accepted, 0 too old, 0 no-date
   [   opinion] SKIP (section full) https://www.thehindu.com/opinion/feeder/default.rss
   [   opinion] SKIP (section full) https://theprint.in/category/opinion/feed/
 
-── Page fetch (46 stories, 8 workers) ─────────────────────────────
-   ✗ [  business] India-US Trade Deal May Help India Become A $30 Trillion Eco: no og:image/twitter:image tag found
-   ✗ [  reliance] India-US Trade Deal May Help India Become A $30 Trillion Eco: no og:image/twitter:image tag found
-   ✗ [  business] TMC Transformers Cash Flow, Financial Statements: no og:image/twitter:image tag found
-   ✗ [  business] Runwal Enterprises Cash Flow, Financial Statements: no og:image/twitter:image tag found
+── Page fetch (44 stories, 8 workers) ─────────────────────────────
+   ✗ [  business] Share Market Live, Share Market Today: Latest Share Market N: no og:image/twitter:image tag found
    ✗ [  business] "Enhanced market access for Indian businesses will unlock ne: no og:image/twitter:image tag found
-   ✗ [  business] India-EU FTA signed: How the ‘mother of all deals’ will unlo: no og:image/twitter:image tag found
-   ✗ [  business] Veritas Finance shares make a muted debut, list at 7% discou: no og:image/twitter:image tag found
-   ✗ [  business] Top Losers Today - NSE Top Losers Stocks Live, BSE Top Loser: no og:image/twitter:image tag found
    ✗ [  business] Budget 2027: What Shareholders Want Changed In Buyback And D: no og:image/twitter:image tag found
+   ✗ [  business] Veritas Finance shares make a muted debut, list at 7% discou: no og:image/twitter:image tag found
+   ✗ [  business] India-EU FTA signed: How the ‘mother of all deals’ will unlo: no og:image/twitter:image tag found
+   ✗ [  business] TMC Transformers Cash Flow, Financial Statements: no og:image/twitter:image tag found
+   ✗ [  business] Veritas Finance allotment today: How to check allotment stat: no og:image/twitter:image tag found
+   ✗ [  business] Dudani Retail Cash Flow, Financial Statements: no og:image/twitter:image tag found
+   ✗ [  reliance] Indian Billionaire Mukesh Ambani’s Reliance, Partners To Dev: no og:image/twitter:image tag found
    ✗ [  reliance] India-EU FTA signed: How the ‘mother of all deals’ will unlo: no og:image/twitter:image tag found
-   ✗ [  reliance] Billionaire Mukesh Ambani’s Reliance Paying $1.7 Billion To : no og:image/twitter:image tag found
-   ✗ [  reliance] Ambani’s Streaming Unit to Widen Global Net as Diaspora Tune: no og:image/twitter:image tag found
-   ✗ [  reliance] Nita Ambani recalls 15-year-old dream behind bringing TIME10: no og:image/twitter:image tag found
-   ✗ [  reliance] Reliance Industries Limited. . Founder and Chairperson of Re: no og:image/twitter:image tag found
    ✗ [  reliance] Ambani's Reliance to pay $1.77 billion to the Indian governm: no og:image/twitter:image tag found
-   ✗ [  reliance] Reliance Industries shares: Why Morgan Stanley, Goldman Sach: no og:image/twitter:image tag found
-   ✓ [     world] Amid U.S. pressure, Cuba agrees to release over 700 prisoner
-   ✓ [     world] Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal 
+   ✗ [  reliance] Reliance Industries Limited. . Founder and Chairperson of Re: no og:image/twitter:image tag found
+   ✗ [  reliance] Ambani’s Streaming Unit to Widen Global Net as Diaspora Tune: no og:image/twitter:image tag found
+   ✗ [  reliance] Billionaire Mukesh Ambani’s Reliance Paying $1.7 Billion To : no og:image/twitter:image tag found
+   ✗ [  reliance] Reliance to pay $1.8 billion to settle gas dispute with Indi: no og:image/twitter:image tag found
+   ✗ [  reliance] Reliance to pay $1.8 billion to settle gas migration dispute: no og:image/twitter:image tag found
    ✓ [     world] Philippine senators find Sara Duterte guilty of having unexp
+   ✓ [     world] Four states are suing AI giants. New Mexico's attorney gener
+   ✓ [     world] Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal 
+   ✓ [     world] Amid U.S. pressure, Cuba agrees to release over 700 prisoner
    ✓ [     world] Cuba frees 700 prisoners as Trump turns up pressure
-   ✓ [     world] 'Morning Edition' hosts revisit their favorite interviews of
    ✓ [     world] Greetings from India's Himalayan village dotted with 'ghost 
    ✓ [     world] Officer charged with murder in death of Alex Pretti. And, ta
-   ✓ [     world] Russia and Ukraine say they've exchanged 500 prisoners from 
-   ✗ [    sports] Vaibhav Sooryavanshi: no og:image/twitter:image tag found
-   ✗ [    sports] Live Cricket Match Predictions & Win Probability: no og:image/twitter:image tag found
-   ✗ [    sports] Stokes snapped up for $1.52m as Pathirana sold for IPL recor: no og:image/twitter:image tag found
    ✗ [    sports] Marco Jansen's IPL Exit Backfires As Pakistan Super League M: no og:image/twitter:image tag found
+   ✓ [     world] 'Morning Edition' hosts revisit their favorite interviews of
+   ✗ [    sports] Stokes snapped up for $1.52m as Pathirana sold for IPL recor: no og:image/twitter:image tag found
+   ✗ [    sports] Vaibhav Sooryavanshi: no og:image/twitter:image tag found
+   ✗ [    sports] Vaibhav Sooryavanshi Auction Price & Team - IPL 2026: no og:image/twitter:image tag found
+   ✗ [    sports] Live Cricket Match Predictions & Win Probability: no og:image/twitter:image tag found
    ✗ [   opinion] India and Canada Strike Trade Deal: What’s on the Table and : no og:image/twitter:image tag found
-   images: 8 found, 21 not found  |  page text: 14 stories
+   ✓ [     legal] TIAC Nikonov International Tech Moot 2026 brings together 14
+   ✓ [     legal] SC Collegium recommends 17 Advocates and Judicial Officers a
+   images: 10 found, 22 not found  |  page text: 14 stories
 
-── AI notes (24 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
-   ✓ [groq] Delhi court refuses to order FIR against BJP's T Raja Singh 
-   ~ [groq] 1st NALSAR-MKBAC Indian Vis Pre-Moot to be held in February   (names no court, regulator or statute)
-      [gemini] busy (The read operation timed out); retrying once
-      [gemini] error: The read operation timed out
-      [github] error: non-JSON reply (HTTP 200, text/plain, 4 bytes): b'OK\r\n'
-      [anthropic] exhausted: {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_i
-      [anthropic] disabled for the rest of this run (out of quota/credit)
-   ✓ [openai] 1st NALSAR-MKBAC Indian Vis Pre-Moot to be held in February 
-   ✓ [groq] Will invoke President's rule; deploy CRPF: Madras High Court
-   ✓ [groq] Madras High Court orders police to produce Axis Bank's South
-   ~ [groq] Shankarrao Chavan Law College, Pune to host 13th edition of   (names no court, regulator or statute)
-      [gemini] busy (HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "Th); retrying once
-      [gemini] error: The read operation timed out
-      [github] error: non-JSON reply (HTTP 200, text/plain, 4 bytes): b'OK\r\n'
-   ~ [openai] Shankarrao Chavan Law College, Pune to host 13th edition of   (names no court, regulator or statute)
-   ✓ [groq] T-Series, Sony, Universal, Warner move Delhi High Court agai
-   ✓ [groq] Hotels can price water bottles above MRP: Karnataka High Cou
-   ✓ [groq] Ambani’s Streaming Unit to Widen Global Net as Diaspora Tune
-   ~ [groq] Nita Ambani recalls 15-year-old dream behind bringing TIME10  (names no court, regulator or statute)
-      [gemini] busy (HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "Th); retrying once
-      [gemini] error: HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
+── AI notes (21 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
+   ✓ [groq] Compassionate appointment should match qualification; BPharm
+   ✓ [groq] Revisiting the All India Judicial Service: A constitutional 
+   ✓ [groq] Excise Policy case: ASG SV Raju tells Delhi High Court he is
+   ✓ [groq] Supreme Court bans all construction across Ganga floodplains
+   ✓ [groq] The Maatrubhumi controversy: A case of judicial overreach?
+   ✓ [groq] Working from early morning till late night: Judges' drivers 
+   ✓ [groq] Indian Billionaire Mukesh Ambani’s Reliance, Partners To Dev
+   ✓ [groq] Reliance to pay $1.8 billion to settle gas dispute with Indi
+   ✓ [groq] Reliance to pay $1.8 billion to settle gas migration dispute
+   ✓ [groq] SC Collegium recommends 17 Advocates and Judicial Officers a
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Share Market Live, Share Market Today: Latest Share Market N
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] US appeals court overturns $525 million patent verdict again
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] TikTok fined $2 billion as EU targets features that keep use
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Foxconn cooperating with police after reported Nvidia chip t
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] 82% of Indian Organisations Report Higher Storage Costs Amid
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Four states are suing AI giants. New Mexico's attorney gener
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Veritas Finance allotment today: How to check allotment stat
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Dudani Retail Cash Flow, Financial Statements
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Beginning of the end of…? With Basel 3, Wall St has won its 
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Trade deals have opened the door. Indian industry must now w
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Indian IT must move beyond H-1B, focus on talent and innovat
 
-      [gemini] disabled for the rest of this run (3 failures in a row)
-      [github] error: non-JSON reply (HTTP 200, text/plain, 4 bytes): b'OK\r\n'
-      [github] disabled for the rest of this run (3 failures in a row)
-   ~ [openai] Nita Ambani recalls 15-year-old dream behind bringing TIME10  (names no court, regulator or statute)
-   ~ [groq] Reliance Industries shares: Why Morgan Stanley, Goldman Sach  (names no court, regulator or statute)
-   ✓ [openai] Reliance Industries shares: Why Morgan Stanley, Goldman Sach
-   ✓ [groq] Adani-backed Cococart targets Rs 500 crore revenue; bets big
-   ✓ [groq] BMWs, chocolates, wines & more: What could get cheaper in In
-   ✓ [groq] Epiq Capital deploys two-thirds of Fund II, sees AI and deep
-   ✓ [groq] Denver targets Rs 1,200 crore revenue by 2028; plans Rs 150 
-   ✓ [groq] Poland's Orlen hit by cyberattack, halts gas trading
-   ✓ [groq] Chinese companies hunt for access to AI chips in cat-and-mou
-   ✓ [groq] Nvidia's H200 is most advanced chip US will sell to China bu
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal 
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Philippine senators find Sara Duterte guilty of having unexp
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Amid U.S. pressure, Cuba agrees to release over 700 prisoner
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Top Losers Today - NSE Top Losers Stocks Live, BSE Top Loser
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] TMC Transformers Cash Flow, Financial Statements
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Runwal Enterprises Cash Flow, Financial Statements
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Reinvent the Teamwork Wheel: India Inc must share growth wit
-
-   Enrichment: 64 stories | reused 31 | native brief 1 | AI 24 (groq=22, openai=2; 30 calls) | kept stale 0 | key points 0 | no brief 0
-   ~64,000 tokens not spent vs. enriching every story with AI
-   Accuracy check: 28 provider answers | 0 rejected (invented figure, hedging or restated headline) | 6 accepted with a minor flaw after trying a stronger provider
-   Providers disabled this run: gemini, github, anthropic
+   Enrichment: 64 stories | reused 34 | native brief 1 | AI 21 (groq=21; 21 calls) | kept stale 0 | key points 0 | no brief 0
+   ~67,900 tokens not spent vs. enriching every story with AI
+   Accuracy check: 21 provider answers | 0 rejected (invented figure, hedging or restated headline) | 0 accepted with a minor flaw after trying a stronger provider
 
 ────────────────────────────────────────────────────────────
-Feeds:   12 OK  /  4 failed
+Feeds:   13 OK  /  4 failed
 Stories: 64 total  |  legal: 8, business: 8, reliance: 8, retail: 8, tech: 8, world: 8, sports: 8, opinion: 8
-Edition: 2026-12-17   Hero: legal-5121c6b9
+Edition: 2026-12-17   Hero: legal-eed65344
 ────────────────────────────────────────────────────────────
 
 Wrote stories.json  (64 stories) ✓
 Wrote stories.fallback.json ✓  (fallback updated)
-Archive: 127 stories for 2026-12-17 | 6 stories continue an earlier one
+Archive: 150 stories for 2026-12-17 | 13 stories continue an earlier one
