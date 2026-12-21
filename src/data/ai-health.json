@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-21T15:59:34+00:00",
+  "updatedAt": "2026-12-21T21:16:29+00:00",
   "stories": 64,
   "notes": {
-    "reused": 22,
-    "native_note": 1,
-    "ai_note": 33,
+    "reused": 34,
+    "native_note": 2,
+    "ai_note": 20,
     "stale": 0,
     "extract": 0,
     "no_note": 0
@@ -23,7 +23,7 @@
       "answered": 0,
       "rejected": 0,
       "minorFlaws": 0,
-      "errors": 2,
+      "errors": 1,
       "dead": null,
       "lastError": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a",
       "lastAnsweredAt": null
@@ -32,28 +32,28 @@
       "answered": 0,
       "rejected": 0,
       "minorFlaws": 0,
-      "errors": 2,
+      "errors": 1,
       "dead": null,
       "lastError": "non-JSON reply (HTTP 200, text/plain, 4 bytes): b'OK\\r\\n'",
       "lastAnsweredAt": null
     },
     "groq": {
-      "answered": 33,
-      "rejected": 0,
-      "minorFlaws": 2,
-      "errors": 0,
-      "dead": null,
-      "lastError": null,
-      "lastAnsweredAt": "2026-12-21T15:59:34+00:00"
-    },
-    "openai": {
-      "answered": 2,
+      "answered": 20,
       "rejected": 0,
       "minorFlaws": 1,
       "errors": 0,
       "dead": null,
       "lastError": null,
-      "lastAnsweredAt": "2026-12-21T15:59:34+00:00"
+      "lastAnsweredAt": "2026-12-21T21:16:29+00:00"
+    },
+    "openai": {
+      "answered": 1,
+      "rejected": 1,
+      "minorFlaws": 0,
+      "errors": 0,
+      "dead": null,
+      "lastError": null,
+      "lastAnsweredAt": "2026-12-21T21:16:29+00:00"
     }
   }
 }
