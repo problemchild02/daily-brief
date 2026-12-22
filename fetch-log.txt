@@ -1,73 +1,79 @@
 Daily Brief — RSS Fetcher
 
-Cutoff: 2026-12-12 14:26 UTC  (MAX_AGE_HOURS=240)
+Cutoff: 2026-12-12 19:31 UTC  (MAX_AGE_HOURS=240)
   [     legal] fetching https://www.livelaw.in/rss/top-stories
     HTTP 404 — skipping  https://www.livelaw.in/rss/top-stories
   [     legal] fetching https://www.barandbench.com/feed
-    OK  (86,012 bytes)
-    + [legal] Sabarimala crowd crisis: NHRC issues notice to Kerala Chief Secretary, DGP over 
-    + [legal] CLAT 2027: Consortium of NLUs says it will move Supreme Court to transfer answer
-    + [legal] Yusuf Pathan files defamation case before Delhi High Court against TMC MP Mahua 
-    + [legal] Delhi Arbitration Weekend 2027 to be held on February 25-28; Registration open!
-    + [legal] Call for Papers: 3rd GAJE-NLUO Mediation and Negotiation Conclave 2027
-    + [legal] Bombay High Court slams BMC for "insensitive" approach in Mumbai fish market rel
-    + [legal] Kwality Wall’s scoops up 63.7% majority stake in Go Zero; Anagram Partners, S&R 
-    + [legal] Why expunging Justice Swaminathan’s remarks is not enough
-    → 18 items: 8 accepted, 0 too old, 0 no-date
-  [     legal] SKIP (section full) https://www.scconline.com/blog/feed/
+    OK  (13,971 bytes)
+    + [legal] Madras High Court strikes down backward class reservation for several Christian 
+    + [legal] CLAT 2027: Rajasthan High Court issues notice on plea challenging final answer k
+    → 2 items: 2 accepted, 0 too old, 0 no-date
+  [     legal] fetching https://www.scconline.com/blog/feed/
+    OK  (115,964 bytes)
+    + [legal] GGSIPU Organises Mediation Training Workshop on National Law Day 2026
+    + [legal] Shardul Amarchand Mangaldas & Co. advises Oravel Stays Limited on its ₹3,350 cro
+    + [legal] Justice Deepak Sibal appointed Acting Chief Justice of Punjab and Haryana High C
+    + [legal] Cyril Amarchand Mangaldas acts as Indian legal counsel to Social Worth Technolog
+    + [legal] Bombay HC quashes CIDCO’s cancellation of plot allotments; directs execution of 
+    + [legal] Shardul Amarchand Mangaldas & Co. appoints Preksha Malik as Partner in General C
+    → 10 items: 6 accepted, 0 too old, 0 no-date
   [     legal] SKIP (section full) https://feeds.feedburner.com/ndtvnews-law
   [     legal] SKIP (section full) https://theprint.in/category/judiciary/feed/
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=Supreme+Court+India+OR+High+Court+India&hl=en&gl=US&ceid=US:en
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=India+law+legal+court+judgment&hl=en&gl=US&ceid=US:en
   [  business] fetching https://news.google.com/rss/search?q=India+business+economy+market&hl=en&gl=US&ceid=US:en
-    OK  (199,014 bytes)
+    OK  (145,003 bytes)
     + [business] ‘Effort local, market global’: PM Modi says trade deals open ‘half of world econ
-    → 98 items: 1 accepted, 97 too old, 0 no-date
+    + [business] Trade deals with US, Canada, EU open access to $60 trn market: Piyush Goyal
+    → 78 items: 2 accepted, 76 too old, 0 no-date
   [  business] fetching https://news.google.com/rss/search?q=India+economy+finance+corporate+BSE+NSE&hl=en&gl=US&ceid=US:en
-    HTTP 429 — skipping  https://news.google.com/rss/search?q=India+economy+finance+corporate+BSE+NSE&hl=en&gl=US&ceid=US:en
-  [  business] fetching https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms
-    OK  (47,202 bytes)
-    + [business] US Stock Market live: US stock futures fall as chip export-control bill revives 
-    + [business] Waaree Energies among 11 stocks that hit 52-week lows and slipped up to 22% in a
-    ↳ dual-tag [reliance] Waaree Energies among 11 stocks that hit 52-week lows and slipped up t
-    + [business] BSE, NSE trading holidays 2027: Markets to be shut on 10 weekdays; check full li
-    ↳ dual-tag [reliance] BSE, NSE trading holidays 2027: Markets to be shut on 10 weekdays; che
-    + [business] Vedanta Aluminium announces Rs 3,400 crore share buyback; fixes December 29 as r
-    + [business] Rupee logs 5th straight session of loss, slips 39 paise to 92.79 as Brent spikes
-    + [business] Acko is bringing its IPO to D-Street: 5 key things to know
-    + [business] Religare picks HAL among 10 names for its 2027 portfolio. Do you own any?
-    → 50 items: 7 accepted, 0 too old, 0 no-date
+    OK  (101,294 bytes)
+    + [business] Veritas Finance shares make a muted debut, list at 7% discount to IPO price on B
+    + [business] Lakshmi Finance Target Share Price, Lakshmi Finance Share Price Forecast
+    + [business] Monomark Engineering Cash Flow, Financial Statements
+    + [business] Sampark India Logis. Cash Flow, Financial Statements
+    + [business] Lalbaba Engineering Cash Flow, Financial Statements
+    + [business] Cloud Interiors Cash Flow, Financial Statements
+    → 66 items: 6 accepted, 41 too old, 0 no-date
+  [  business] SKIP (section full) https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms
   [  business] SKIP (section full) https://economictimes.indiatimes.com/industry/rssfeeds/13352306.cms
   [  business] SKIP (section full) https://www.thehindubusinessline.com/feeder/default.rss
   [  business] SKIP (section full) https://www.business-standard.com/rss/home_page_top_stories.rss
   [  business] SKIP (section full) https://www.livemint.com/rss/companies
   [  business] SKIP (section full) https://www.indiatoday.in/rss/1206514
   [  reliance] fetching https://news.google.com/rss/search?q=Reliance+Industries+OR+Jio+OR+Mukesh+Ambani&hl=en&gl=US&ceid=US:en
-    OK  (168,147 bytes)
-    + [reliance] Indian Billionaire Mukesh Ambani’s Reliance, Partners To Develop Oilfield In Ven
-    + [reliance] RIL shareholding: Did you know Mukesh Ambani, Nita Ambani, children own just 0.1
-    + [reliance] For Tata, a Year to Forget. Ambani and Adani Emerge as Winners
-    + [reliance] Ambani’s Streaming Unit to Widen Global Net as Diaspora Tunes In
-    + [reliance] Quote of the Day by Anant Ambani: 'There are many people in more pain than me, h
-    + [reliance] RIL shareholding: Did you know Mukesh Ambani, Nita Ambani, children own just 0.1
-    → 100 items: 6 accepted, 46 too old, 0 no-date
-  [  reliance] SKIP (section full) https://economictimes.indiatimes.com/topic/reliance-industries/rssfeeds/52857114.cms
-  [  reliance] SKIP (section full) https://retail.economictimes.indiatimes.com/rss/topstories
+    HTTP 429 — skipping  https://news.google.com/rss/search?q=Reliance+Industries+OR+Jio+OR+Mukesh+Ambani&hl=en&gl=US&ceid=US:en
+  [  reliance] fetching https://economictimes.indiatimes.com/topic/reliance-industries/rssfeeds/52857114.cms
+    OK  (1,347 bytes)
+    → 1 items: 0 accepted, 1 too old, 0 no-date
+  [  reliance] fetching https://retail.economictimes.indiatimes.com/rss/topstories
+    OK  (11,354 bytes)
+    + [reliance] SLMG Beverages appoints former HCCB executive Kayan Sharma as chief business off
+    + [reliance] About 40 pc of India's exports may be exempted from US additional tariffs, 53 pc
+    + [reliance] Harleen Bhatti appointed CEO of Conscious Chemist
+    + [reliance] Traya raises Rs 500 crore in Series C round led by Verlinvest to expand offline 
+    + [reliance] Consumer durables industry bets on 2027 recovery after margin squeeze, TV slump;
+    + [reliance] India’s online dining market to reach Rs 17,000 crore in 2026, grows twice as fa
+    + [reliance] India orders 10.68 crore biryanis on Swiggy in 2026; gulab jamun tops dessert ch
+    + [reliance] Ferrero brings Kinder Bueno to India, prices packs at Rs 130 and Rs 390
+    → 10 items: 8 accepted, 0 too old, 0 no-date
   [    retail] fetching https://news.google.com/rss/search?q=India+retail+FMCG+ecommerce+consumer&hl=en&gl=US&ceid=US:en
-    OK  (148,355 bytes)
-    → 76 items: 0 accepted, 76 too old, 0 no-date
+    OK  (148,677 bytes)
+    → 77 items: 0 accepted, 77 too old, 0 no-date
   [    retail] fetching https://retail.economictimes.indiatimes.com/rss/topstories
     OK  (11,354 bytes)
-    + [retail] SLMG Beverages appoints former HCCB executive Kayan Sharma as chief business off
-    + [retail] About 40 pc of India's exports may be exempted from US additional tariffs, 53 pc
-    + [retail] Harleen Bhatti appointed CEO of Conscious Chemist
-    + [retail] Traya raises Rs 500 crore in Series C round led by Verlinvest to expand offline 
-    + [retail] Consumer durables industry bets on 2027 recovery after margin squeeze, TV slump;
-    + [retail] India’s online dining market to reach Rs 17,000 crore in 2026, grows twice as fa
-    + [retail] India orders 10.68 crore biryanis on Swiggy in 2026; gulab jamun tops dessert ch
-    + [retail] Ferrero brings Kinder Bueno to India, prices packs at Rs 130 and Rs 390
-    → 10 items: 8 accepted, 0 too old, 0 no-date
-  [    retail] SKIP (section full) https://www.thehindubusinessline.com/feeder/default.rss
+    + [retail] India's trade deals with US, EU, Canada could double textile, jewellery exports:
+    + [retail] India faces Rs 1.2 lakh crore crop loss as El Niño hammers rabi sowing
+    → 10 items: 2 accepted, 0 too old, 0 no-date
+  [    retail] fetching https://www.thehindubusinessline.com/feeder/default.rss
+    OK  (47,323 bytes)
+    + [retail] Sagar Defence IPO: Autonomous growth, at premium valuations
+    + [retail] Advantage India?
+    + [retail] India draws back tech talent amid US immigration uncertainty and layoffs
+    + [retail] CFO Story Club puts tough financial questions to India’s finance leaders
+    + [retail] Gold loans shine amid growing risks
+    + [retail] UP tops in PM Surya Ghar with thermal power capacity increased by 80%, says FM S
+    → 60 items: 6 accepted, 0 too old, 0 no-date
   [    retail] SKIP (section full) https://www.livemint.com/rss/industry
   [      tech] fetching https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms
     OK  (46,091 bytes)
@@ -87,10 +93,11 @@ Cutoff: 2026-12-12 14:26 UTC  (MAX_AGE_HOURS=240)
   [      tech] SKIP (section full) https://techcrunch.com/feed/
   [      tech] SKIP (section full) https://www.ndtv.com/feed/tech-gadgets
   [     world] fetching https://feeds.voanews.com/rss/english/news
-    OK  (47,806 bytes)
+    OK  (48,348 bytes)
   WARN parse: not well-formed (invalid token): line 6, column 154
   [     world] fetching https://feeds.npr.org/1004/rss.xml
-    OK  (14,863 bytes)
+    OK  (14,827 bytes)
+    + [world] As famine looms, the people of the world's youngest nation are losing hope
     + [world] China warns of countermeasures if U.S. enacts Congress' AI export controls
     + [world] North Korean leader Kim calls for further expansion of nuclear forces in 2027
     + [world] Australia says criminal groups, not state actors, are behind a wave of cyberatta
@@ -98,7 +105,6 @@ Cutoff: 2026-12-12 14:26 UTC  (MAX_AGE_HOURS=240)
     + [world] UN Security Council backs interim secretary-general
     + [world] Trump calls Taiwan chips 'made in China,' raising U.S. policy questions
     + [world] 3 people survive U.S. strike on boat in Eastern Pacific
-    + [world] Hunger and child malnutrition worsening in Haiti, aid worker warns
     → 10 items: 8 accepted, 0 too old, 0 no-date
   [     world] SKIP (section full) https://news.google.com/rss/search?q=India+world+news+international&hl=en&gl=US&ceid=US:en
   [     world] SKIP (section full) https://news.google.com/rss/search?q=world+news+geopolitics&hl=en&gl=US&ceid=US:en
@@ -107,26 +113,25 @@ Cutoff: 2026-12-12 14:26 UTC  (MAX_AGE_HOURS=240)
   [     world] SKIP (section full) https://feeds.reuters.com/reuters/topNews
   [     world] SKIP (section full) https://www.theguardian.com/world/rss
   [    sports] fetching https://news.google.com/rss/search?q=cricket+India+IPL+Test+match&hl=en&gl=US&ceid=US:en
-    OK  (146,311 bytes)
-    + [sports] When was the first Test match played?
-    + [sports] 'A big decision': Pat Cummins reacts to Mitchell Marsh's IPL exit, opens up on h
-    + [sports] Stokes snapped up for $1.52m as Pathirana sold for IPL record
-    → 100 items: 3 accepted, 96 too old, 0 no-date
+    HTTP 429 — skipping  https://news.google.com/rss/search?q=cricket+India+IPL+Test+match&hl=en&gl=US&ceid=US:en
   [    sports] fetching https://www.espncricinfo.com/rss/content/story/feeds/0.xml
-    OK  (90,266 bytes)
+    OK  (90,183 bytes)
+    + [sports] Axar, Abhishek, Kishan help India cruise to 1-0 lead
+    + [sports] Mandhana and Shafali's epic centuries power India to 378
     + [sports] Vaibhav Sooryavanshi makes home T20I debut as India bowl first
     + [sports] Former Namibia captain Yasmeen Khan debuts for SA as India bat
     + [sports] Multan Sultans retain Smith for USD 700,000 per season
     + [sports] Kishan in line to lead India in ODI series against Zimbabwe
     + [sports] Fraser-McGurk smashes 32-ball century, the fastest in BBL history
-    → 100 items: 5 accepted, 0 too old, 0 no-date
+    + [sports] Start of Afghanistan Premier League pushed back by 11 days
+    → 100 items: 8 accepted, 0 too old, 0 no-date
   [    sports] SKIP (section full) https://www.cricbuzz.com/rss-feeds/cricket-news
   [    sports] SKIP (section full) https://news.google.com/rss/search?q=football+soccer+Premier+League+UEFA+Champions+League&hl=en&gl=IN&ceid=IN:en
   [    sports] SKIP (section full) https://news.google.com/rss/search?q=Indian+Super+League+ISL+Indian+football+soccer&hl=en&gl=US&ceid=US:en
   [    sports] SKIP (section full) https://feeds.bbci.co.uk/sport/football/rss.xml
   [    sports] SKIP (section full) https://timesofindia.indiatimes.com/rss/4719148.cms
   [   opinion] fetching https://news.google.com/rss/search?q=India+opinion+editorial+analysis&hl=en&gl=US&ceid=US:en
-    OK  (115,451 bytes)
+    OK  (111,704 bytes)
     → 78 items: 0 accepted, 78 too old, 0 no-date
   [   opinion] fetching https://scroll.in/rss
     HTTP 404 — skipping  https://scroll.in/rss
@@ -134,114 +139,113 @@ Cutoff: 2026-12-12 14:26 UTC  (MAX_AGE_HOURS=240)
     OK  (12,119 bytes)
   WARN parse: syntax error: line 1, column 0
   [   opinion] fetching https://economictimes.indiatimes.com/opinion/rssfeeds/897228639.cms
-    OK  (52,293 bytes)
+    OK  (52,147 bytes)
+    + [opinion] Clear runway for MSMEs: Why trade facilitation must be India's next big economic
+    + [opinion] AI trading copilots risk reinforcing investor bias through sycophancy
+    + [opinion] Immortal jellyfish: Can we reverse age-related impairments?
     + [opinion] River deep, mountain high: Why India and Canada must look beyond trade
     + [opinion] Moo-ve along, human census: When cattle went digital, humans went back to paper
     + [opinion] Everyone loves a disaster: From heat deaths to hurricanes, climate disasterism m
     + [opinion] Like Law of Gravity, there is Law of Grace too
     + [opinion] India must turn trade deals into fresh manufacturing investments
-    + [opinion] Reforms first, deals later: Why a decade of domestic reforms paved the way for g
-    + [opinion] Meditate for a better world
-    + [opinion] Why just a triopoly? More players, lower costs and fairer rules are vital for gr
     → 50 items: 8 accepted, 0 too old, 0 no-date
   [   opinion] SKIP (section full) https://www.thehindu.com/opinion/feeder/default.rss
   [   opinion] SKIP (section full) https://theprint.in/category/opinion/feed/
 
-── Page fetch (32 stories, 8 workers) ─────────────────────────────
+── Page fetch (38 stories, 8 workers) ─────────────────────────────
    ✗ [  business] ‘Effort local, market global’: PM Modi says trade deals open: no og:image/twitter:image tag found
-   ✗ [  reliance] RIL shareholding: Did you know Mukesh Ambani, Nita Ambani, c: no og:image/twitter:image tag found
-   ✗ [  reliance] Quote of the Day by Anant Ambani: 'There are many people in : no og:image/twitter:image tag found
-   ✗ [  reliance] RIL shareholding: Did you know Mukesh Ambani, Nita Ambani, c: no og:image/twitter:image tag found
-   ✗ [  reliance] Indian Billionaire Mukesh Ambani’s Reliance, Partners To Dev: no og:image/twitter:image tag found
-   ✗ [  reliance] Ambani’s Streaming Unit to Widen Global Net as Diaspora Tune: no og:image/twitter:image tag found
-   ✗ [  reliance] For Tata, a Year to Forget. Ambani and Adani Emerge as Winne: HTTP 429
-   ✓ [     world] Australia says criminal groups, not state actors, are behind
+   ✗ [  business] Trade deals with US, Canada, EU open access to $60 trn marke: no og:image/twitter:image tag found
+   ✗ [  business] Veritas Finance shares make a muted debut, list at 7% discou: HTTP 429
+   ✗ [  business] Monomark Engineering Cash Flow, Financial Statements: no og:image/twitter:image tag found
+   ✗ [  business] Lakshmi Finance Target Share Price, Lakshmi Finance Share Pr: HTTP 429
+   ✗ [  business] Sampark India Logis. Cash Flow, Financial Statements: HTTP 429
+   ✗ [  business] Lalbaba Engineering Cash Flow, Financial Statements: HTTP 429
+   ✗ [  business] Cloud Interiors Cash Flow, Financial Statements: HTTP 429
+   ✓ [     legal] Shardul Amarchand Mangaldas & Co. advises Oravel Stays Limit
+   ✓ [     legal] Shardul Amarchand Mangaldas & Co. appoints Preksha Malik as 
    ✓ [     world] North Korean leader Kim calls for further expansion of nucle
-   ✓ [     world] UN Security Council backs interim secretary-general
    ✓ [     world] China warns of countermeasures if U.S. enacts Congress' AI e
-   ✓ [     world] Trump calls Taiwan chips 'made in China,' raising U.S. polic
+   ✓ [     legal] Justice Deepak Sibal appointed Acting Chief Justice of Punja
+   ✓ [     legal] Cyril Amarchand Mangaldas acts as Indian legal counsel to So
+   ✓ [     legal] GGSIPU Organises Mediation Training Workshop on National Law
+   ✓ [     world] As famine looms, the people of the world's youngest nation a
+   ✓ [     world] Australia says criminal groups, not state actors, are behind
    ✓ [     world] 119th Congress comes to a close. And, Trump aims to expand f
+   ✓ [     world] UN Security Council backs interim secretary-general
    ✓ [     world] 3 people survive U.S. strike on boat in Eastern Pacific
-   ✓ [     world] Hunger and child malnutrition worsening in Haiti, aid worker
-   ✗ [    sports] Stokes snapped up for $1.52m as Pathirana sold for IPL recor: no og:image/twitter:image tag found
-   ✗ [    sports] 'A big decision': Pat Cummins reacts to Mitchell Marsh's IPL: no og:image/twitter:image tag found
-   ✗ [    sports] When was the first Test match played?: HTTP 429
-   images: 8 found, 10 not found  |  page text: 16 stories
+   ✓ [     legal] Bombay HC quashes CIDCO’s cancellation of plot allotments; d
+   ✓ [     world] Trump calls Taiwan chips 'made in China,' raising U.S. polic
+   images: 14 found, 8 not found  |  page text: 18 stories
 
-── AI notes (31 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
-   ✓ [groq] Sabarimala crowd crisis: NHRC issues notice to Kerala Chief 
-   ✓ [groq] CLAT 2027: Consortium of NLUs says it will move Supreme Cour
-   ✓ [groq] Yusuf Pathan files defamation case before Delhi High Court a
-   ~ [groq] Call for Papers: 3rd GAJE-NLUO Mediation and Negotiation Con  (names no court, regulator or statute)
-      [gemini] busy (HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "Th); retrying once
+── AI notes (34 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
+   ✓ [groq] Madras High Court strikes down backward class reservation fo
+   ✓ [groq] CLAT 2027: Rajasthan High Court issues notice on plea challe
+   ✓ [groq] GGSIPU Organises Mediation Training Workshop on National Law
+   ✓ [groq] Shardul Amarchand Mangaldas & Co. advises Oravel Stays Limit
+   ✓ [groq] Justice Deepak Sibal appointed Acting Chief Justice of Punja
+   ✓ [groq] Cyril Amarchand Mangaldas acts as Indian legal counsel to So
+   ✓ [groq] Bombay HC quashes CIDCO’s cancellation of plot allotments; d
+   ✓ [groq] Shardul Amarchand Mangaldas & Co. appoints Preksha Malik as 
+   ✓ [groq] SLMG Beverages appoints former HCCB executive Kayan Sharma a
+   ✓ [groq] About 40 pc of India's exports may be exempted from US addit
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Harleen Bhatti appointed CEO of Conscious Chemist
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Traya raises Rs 500 crore in Series C round led by Verlinves
+      [groq] rate limited; waiting 6s then retrying
+   ~ [groq] Consumer durables industry bets on 2027 recovery after margi  (names no court, regulator or statute)
+      [gemini] busy (The read operation timed out); retrying once
       [gemini] error: The read operation timed out
       [github] error: non-JSON reply (HTTP 200, text/plain, 4 bytes): b'OK\r\n'
       [anthropic] exhausted: {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_i
       [anthropic] disabled for the rest of this run (out of quota/credit)
-   ✓ [openai] Call for Papers: 3rd GAJE-NLUO Mediation and Negotiation Con
-   ✓ [groq] Bombay High Court slams BMC for "insensitive" approach in Mu
-   ✓ [groq] Kwality Wall’s scoops up 63.7% majority stake in Go Zero; An
-   ✓ [groq] Why expunging Justice Swaminathan’s remarks is not enough
-   ~ [groq] Waaree Energies among 11 stocks that hit 52-week lows and sl  (names no court, regulator or statute)
-      [gemini] busy (The read operation timed out); retrying once
-      [gemini] error: The read operation timed out
-      [github] error: non-JSON reply (HTTP 200, text/plain, 4 bytes): b'OK\r\n'
-   ✓ [openai] Waaree Energies among 11 stocks that hit 52-week lows and sl
-   ✓ [groq] BSE, NSE trading holidays 2027: Markets to be shut on 10 wee
-   ✓ [groq] Ambani’s Streaming Unit to Widen Global Net as Diaspora Tune
-   ~ [groq] Quote of the Day by Anant Ambani: 'There are many people in   (names no court, regulator or statute)
-      [gemini] busy (The read operation timed out); retrying once
-      [gemini] error: The read operation timed out
-      [gemini] disabled for the rest of this run (3 failures in a row)
-      [github] error: non-JSON reply (HTTP 200, text/plain, 4 bytes): b'OK\r\n'
-      [github] disabled for the rest of this run (3 failures in a row)
-   ~ [openai] Quote of the Day by Anant Ambani: 'There are many people in   (names no court, regulator or statute)
-   ✓ [groq] US Stock Market live: US stock futures fall as chip export-c
-   ✓ [groq] Waaree Energies among 11 stocks that hit 52-week lows and sl
-   ✓ [groq] BSE, NSE trading holidays 2027: Markets to be shut on 10 wee
-   ✓ [groq] Vedanta Aluminium announces Rs 3,400 crore share buyback; fi
-   ✓ [groq] Rupee logs 5th straight session of loss, slips 39 paise to 9
-   ✓ [groq] Acko is bringing its IPO to D-Street: 5 key things to know
-   ✓ [groq] Religare picks HAL among 10 names for its 2027 portfolio. Do
-   ✓ [groq] SLMG Beverages appoints former HCCB executive Kayan Sharma a
-   ✓ [groq] About 40 pc of India's exports may be exempted from US addit
-   ✓ [groq] Harleen Bhatti appointed CEO of Conscious Chemist
+   ✓ [openai] Consumer durables industry bets on 2027 recovery after margi
+   ~ [groq] India’s online dining market to reach Rs 17,000 crore in 202  (names no court, regulator or statute)
+   ✓ [gemini] India’s online dining market to reach Rs 17,000 crore in 202
+   ✓ [groq] India orders 10.68 crore biryanis on Swiggy in 2026; gulab j
+   ✓ [groq] Ferrero brings Kinder Bueno to India, prices packs at Rs 130
+   ✓ [groq] Trade deals with US, Canada, EU open access to $60 trn marke
+   ✓ [groq] India's trade deals with US, EU, Canada could double textile
+   ✓ [groq] India faces Rs 1.2 lakh crore crop loss as El Niño hammers r
+   ✓ [groq] As famine looms, the people of the world's youngest nation a
+   ✓ [groq] Veritas Finance shares make a muted debut, list at 7% discou
+   ✓ [groq] Lakshmi Finance Target Share Price, Lakshmi Finance Share Pr
+   ✓ [groq] Monomark Engineering Cash Flow, Financial Statements
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Consumer durables industry bets on 2027 recovery after margi
+   ✓ [groq] Sampark India Logis. Cash Flow, Financial Statements
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Israel signs $780 million deal with Nebius for AI computing 
+   ✓ [groq] Lalbaba Engineering Cash Flow, Financial Statements
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] AI giants seek to shape US rules ahead of Democratic takeove
+   ✓ [groq] Cloud Interiors Cash Flow, Financial Statements
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] WhatsApp hit with India antitrust scrutiny over its blocking
+   ✓ [groq] Sagar Defence IPO: Autonomous growth, at premium valuations
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] China warns of countermeasures if U.S. enacts Congress' AI e
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] North Korean leader Kim calls for further expansion of nucle
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Australia says criminal groups, not state actors, are behind
+   ✓ [groq] Advantage India?
       [groq] rate limited; waiting 6s then retrying
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] 119th Congress comes to a close. And, Trump aims to expand f
+   ✓ [groq] India draws back tech talent amid US immigration uncertainty
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] River deep, mountain high: Why India and Canada must look be
+   ✓ [groq] CFO Story Club puts tough financial questions to India’s fin
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Why just a triopoly? More players, lower costs and fairer ru
+   ✓ [groq] Gold loans shine amid growing risks
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Clear runway for MSMEs: Why trade facilitation must be India
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] AI trading copilots risk reinforcing investor bias through s
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Immortal jellyfish: Can we reverse age-related impairments?
 
-   Enrichment: 64 stories | reused 24 | native brief 1 | AI 31 (groq=29, openai=2; 35 calls) | kept stale 0 | key points 0 | no brief 0
-   ~54,900 tokens not spent vs. enriching every story with AI
-   Accuracy check: 34 provider answers | 0 rejected (invented figure, hedging or restated headline) | 4 accepted with a minor flaw after trying a stronger provider
-   Providers disabled this run: gemini, github, anthropic
+   Enrichment: 64 stories | reused 21 | native brief 1 | AI 34 (groq=32, openai=1, gemini=1; 38 calls) | kept stale 0 | key points 0 | no brief 0
+   ~51,000 tokens not spent vs. enriching every story with AI
+   Accuracy check: 36 provider answers | 0 rejected (invented figure, hedging or restated headline) | 2 accepted with a minor flaw after trying a stronger provider
+   Providers disabled this run: anthropic
 
 ────────────────────────────────────────────────────────────
-Feeds:   12 OK  /  5 failed
+Feeds:   14 OK  /  6 failed
 Stories: 64 total  |  legal: 8, business: 8, reliance: 8, retail: 8, tech: 8, world: 8, sports: 8, opinion: 8
-Edition: 2026-12-22   Hero: legal-7f697b78
+Edition: 2026-12-23   Hero: legal-e4feefd4
 ────────────────────────────────────────────────────────────
 
 Wrote stories.json  (64 stories) ✓
 Wrote stories.fallback.json ✓  (fallback updated)
-Archive: 133 stories for 2026-12-22 | 14 stories continue an earlier one
+Archive: 64 stories for 2026-12-23 | 14 stories continue an earlier one
