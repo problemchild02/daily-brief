@@ -1,40 +1,39 @@
 Daily Brief — RSS Fetcher
 
-Cutoff: 2026-12-12 19:31 UTC  (MAX_AGE_HOURS=240)
+Cutoff: 2026-12-13 06:23 UTC  (MAX_AGE_HOURS=240)
   [     legal] fetching https://www.livelaw.in/rss/top-stories
     HTTP 404 — skipping  https://www.livelaw.in/rss/top-stories
   [     legal] fetching https://www.barandbench.com/feed
-    OK  (13,971 bytes)
-    + [legal] Madras High Court strikes down backward class reservation for several Christian 
-    + [legal] CLAT 2027: Rajasthan High Court issues notice on plea challenging final answer k
-    → 2 items: 2 accepted, 0 too old, 0 no-date
-  [     legal] fetching https://www.scconline.com/blog/feed/
-    OK  (115,964 bytes)
-    + [legal] GGSIPU Organises Mediation Training Workshop on National Law Day 2026
-    + [legal] Shardul Amarchand Mangaldas & Co. advises Oravel Stays Limited on its ₹3,350 cro
-    + [legal] Justice Deepak Sibal appointed Acting Chief Justice of Punjab and Haryana High C
-    + [legal] Cyril Amarchand Mangaldas acts as Indian legal counsel to Social Worth Technolog
-    + [legal] Bombay HC quashes CIDCO’s cancellation of plot allotments; directs execution of 
-    + [legal] Shardul Amarchand Mangaldas & Co. appoints Preksha Malik as Partner in General C
-    → 10 items: 6 accepted, 0 too old, 0 no-date
+    OK  (75,526 bytes)
+    + [legal] Delhi High Court refers Yusuf Pathan's defamation suit against Mahua Moitra to m
+    + [legal] Kerala High Court grants bail to Indian Oil-Adani Gas official booked for Guruva
+    + [legal] How AI is finding its way into Indian courts, from paperless filings to automate
+    + [legal] Saraf and Partners advises TR Capital on investment in VVDN Technologies
+    + [legal] DSK Legal advises Symbio on $20 million fundraise
+    + [legal] Desai & Diwanji, TT&A act on Shapoorji Pallonji group's $390 million fundraise
+    + [legal] Khaitan & Co advises lead investor Unbound on TBX $30 million Series C fundraise
+    + [legal] Cyril Amarchand Mangaldas, TT&A, Hogan Lovells Cadwalader act on Capri Loans ₹3,
+    → 14 items: 8 accepted, 0 too old, 0 no-date
+  [     legal] SKIP (section full) https://www.scconline.com/blog/feed/
   [     legal] SKIP (section full) https://feeds.feedburner.com/ndtvnews-law
   [     legal] SKIP (section full) https://theprint.in/category/judiciary/feed/
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=Supreme+Court+India+OR+High+Court+India&hl=en&gl=US&ceid=US:en
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=India+law+legal+court+judgment&hl=en&gl=US&ceid=US:en
   [  business] fetching https://news.google.com/rss/search?q=India+business+economy+market&hl=en&gl=US&ceid=US:en
-    OK  (145,003 bytes)
+    OK  (193,050 bytes)
     + [business] ‘Effort local, market global’: PM Modi says trade deals open ‘half of world econ
     + [business] Trade deals with US, Canada, EU open access to $60 trn market: Piyush Goyal
-    → 78 items: 2 accepted, 76 too old, 0 no-date
+    → 95 items: 2 accepted, 93 too old, 0 no-date
   [  business] fetching https://news.google.com/rss/search?q=India+economy+finance+corporate+BSE+NSE&hl=en&gl=US&ceid=US:en
-    OK  (101,294 bytes)
+    OK  (82,014 bytes)
+    + [business] Stocks in news: NSE, BSE, L&T, Vedanta Aluminium, Jio Financial, Maruti Suzuki, 
+    ↳ dual-tag [reliance] Stocks in news: NSE, BSE, L&T, Vedanta Aluminium, Jio Financial, Marut
     + [business] Veritas Finance shares make a muted debut, list at 7% discount to IPO price on B
+    + [business] Fibe's parent Social Worth Technologies shares list at 2% discount on NSE, BSE
     + [business] Lakshmi Finance Target Share Price, Lakshmi Finance Share Price Forecast
+    + [business] Veritas Finance allotment today: How to check allotment status on NSE, BSE & reg
     + [business] Monomark Engineering Cash Flow, Financial Statements
-    + [business] Sampark India Logis. Cash Flow, Financial Statements
-    + [business] Lalbaba Engineering Cash Flow, Financial Statements
-    + [business] Cloud Interiors Cash Flow, Financial Statements
-    → 66 items: 6 accepted, 41 too old, 0 no-date
+    → 53 items: 6 accepted, 26 too old, 0 no-date
   [  business] SKIP (section full) https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms
   [  business] SKIP (section full) https://economictimes.indiatimes.com/industry/rssfeeds/13352306.cms
   [  business] SKIP (section full) https://www.thehindubusinessline.com/feeder/default.rss
@@ -42,67 +41,64 @@ Cutoff: 2026-12-12 19:31 UTC  (MAX_AGE_HOURS=240)
   [  business] SKIP (section full) https://www.livemint.com/rss/companies
   [  business] SKIP (section full) https://www.indiatoday.in/rss/1206514
   [  reliance] fetching https://news.google.com/rss/search?q=Reliance+Industries+OR+Jio+OR+Mukesh+Ambani&hl=en&gl=US&ceid=US:en
-    HTTP 429 — skipping  https://news.google.com/rss/search?q=Reliance+Industries+OR+Jio+OR+Mukesh+Ambani&hl=en&gl=US&ceid=US:en
-  [  reliance] fetching https://economictimes.indiatimes.com/topic/reliance-industries/rssfeeds/52857114.cms
-    OK  (1,347 bytes)
-    → 1 items: 0 accepted, 1 too old, 0 no-date
-  [  reliance] fetching https://retail.economictimes.indiatimes.com/rss/topstories
-    OK  (11,354 bytes)
-    + [reliance] SLMG Beverages appoints former HCCB executive Kayan Sharma as chief business off
-    + [reliance] About 40 pc of India's exports may be exempted from US additional tariffs, 53 pc
-    + [reliance] Harleen Bhatti appointed CEO of Conscious Chemist
-    + [reliance] Traya raises Rs 500 crore in Series C round led by Verlinvest to expand offline 
-    + [reliance] Consumer durables industry bets on 2027 recovery after margin squeeze, TV slump;
-    + [reliance] India’s online dining market to reach Rs 17,000 crore in 2026, grows twice as fa
-    + [reliance] India orders 10.68 crore biryanis on Swiggy in 2026; gulab jamun tops dessert ch
-    + [reliance] Ferrero brings Kinder Bueno to India, prices packs at Rs 130 and Rs 390
-    → 10 items: 8 accepted, 0 too old, 0 no-date
+    OK  (166,376 bytes)
+    + [reliance] In 2021, Indian billionaire Mukesh Ambani’s company paid £57 million for Stoke P
+    + [reliance] Indian Billionaire Mukesh Ambani’s Reliance, Partners To Develop Oilfield In Ven
+    + [reliance] RIL shareholding: Did you know Mukesh Ambani, Nita Ambani, children own just 0.1
+    + [reliance] For Tata, a Year to Forget. Ambani and Adani Emerge as Winners
+    + [reliance] RIL shareholding: Did you know Mukesh Ambani, Nita Ambani, children own just 0.1
+    + [reliance] Quote of the Day by Anant Ambani: 'There are many people in more pain than me, h
+    + [reliance] Only one Indian family features in world’s 10 richest in 2026; Waltons top Bloom
+    → 100 items: 7 accepted, 85 too old, 0 no-date
+  [  reliance] SKIP (section full) https://economictimes.indiatimes.com/topic/reliance-industries/rssfeeds/52857114.cms
+  [  reliance] SKIP (section full) https://retail.economictimes.indiatimes.com/rss/topstories
   [    retail] fetching https://news.google.com/rss/search?q=India+retail+FMCG+ecommerce+consumer&hl=en&gl=US&ceid=US:en
-    OK  (148,677 bytes)
-    → 77 items: 0 accepted, 77 too old, 0 no-date
+    OK  (146,261 bytes)
+    → 76 items: 0 accepted, 76 too old, 0 no-date
   [    retail] fetching https://retail.economictimes.indiatimes.com/rss/topstories
-    OK  (11,354 bytes)
-    + [retail] India's trade deals with US, EU, Canada could double textile, jewellery exports:
-    + [retail] India faces Rs 1.2 lakh crore crop loss as El Niño hammers rabi sowing
-    → 10 items: 2 accepted, 0 too old, 0 no-date
-  [    retail] fetching https://www.thehindubusinessline.com/feeder/default.rss
-    OK  (47,323 bytes)
-    + [retail] Sagar Defence IPO: Autonomous growth, at premium valuations
-    + [retail] Advantage India?
-    + [retail] India draws back tech talent amid US immigration uncertainty and layoffs
-    + [retail] CFO Story Club puts tough financial questions to India’s finance leaders
-    + [retail] Gold loans shine amid growing risks
-    + [retail] UP tops in PM Surya Ghar with thermal power capacity increased by 80%, says FM S
-    → 60 items: 6 accepted, 0 too old, 0 no-date
+    OK  (11,379 bytes)
+    + [retail] Wow! Momo Foods enters burger segment with cloud kitchen brand Drip Burger acros
+    + [retail] A91 Partners invests Rs 250 crore in Bergner India to back expansion, manufactur
+    + [retail] FSSAI grants licences to 7,324 manufacturers of health supplements, nutraceutica
+    + [retail] V-Bazaar adds 665 jobs as it opens 17 stores across five states
+    + [retail] SLMG Beverages appoints former HCCB executive Kayan Sharma as chief business off
+    + [retail] About 40 pc of India's exports may be exempted from US additional tariffs, 53 pc
+    + [retail] Harleen Bhatti appointed CEO of Conscious Chemist
+    + [retail] Traya raises Rs 500 crore in Series C round led by Verlinvest to expand offline 
+    → 10 items: 8 accepted, 0 too old, 0 no-date
+  [    retail] SKIP (section full) https://www.thehindubusinessline.com/feeder/default.rss
   [    retail] SKIP (section full) https://www.livemint.com/rss/industry
   [      tech] fetching https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms
-    OK  (46,091 bytes)
-    + [tech] Israel signs $780 million deal with Nebius for AI computing power
-    + [tech] AI giants seek to shape US rules ahead of Democratic takeover of Congress
-    + [tech] WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents
-    + [tech] SpaceX launches Starship in bid for first full rocket recovery
-    + [tech] Australia warns second wave of cyberattacks could be coming
-    + [tech] Singapore appoints inspector to probe Megaspeed in Nvidia chip scandal
-    + [tech] AI poses harder-to-predict risks for insurers in 2027
-    + [tech] Anthropic opens Claude's safety training process, acknowledges limits in AI test
-    → 50 items: 8 accepted, 0 too old, 0 no-date
-  [      tech] SKIP (section full) https://news.google.com/rss/search?q=India+tech+DPDP+MeitY+startup+AI+regulation&hl=en&gl=US&ceid=US:en
-  [      tech] SKIP (section full) https://www.medianama.com/feed/
+    HTTP 403 — skipping  https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms
+  [      tech] fetching https://news.google.com/rss/search?q=India+tech+DPDP+MeitY+startup+AI+regulation&hl=en&gl=US&ceid=US:en
+    OK  (85,121 bytes)
+    → 51 items: 0 accepted, 51 too old, 0 no-date
+  [      tech] fetching https://www.medianama.com/feed/
+    OK  (109,206 bytes)
+    + [tech] 32 e-Commerce platforms have self-audited for dark patterns, but opacity persist
+    + [tech] TRAI leaves dedicated private telecom connections pricing to open markets under 
+    + [tech] UPI frauds cross Rs 1,700 crore in eight months; government revises historical d
+    + [tech] Snap received 6.89 lakh in-app reports in India in November; enforcements rose 2
+    + [tech] Kerala HC seeks blocking order for Mangalam Online’s Facebook page from Meta and
+    + [tech] PhonePe and Google Pay’s combined UPI app share falls to 77% in November 2026
+    + [tech] Exclusive: Meta’s API link to Sahyog Portal brought content takedown time to und
+    + [tech] IPO-bound Battery Smart’s FY26 loss widens to Rs 280 cr, revenue jumps 33%
+    → 10 items: 8 accepted, 0 too old, 0 no-date
   [      tech] SKIP (section full) https://inc42.com/feed/
   [      tech] SKIP (section full) https://yourstory.com/feed
   [      tech] SKIP (section full) https://techcrunch.com/feed/
   [      tech] SKIP (section full) https://www.ndtv.com/feed/tech-gadgets
   [     world] fetching https://feeds.voanews.com/rss/english/news
-    OK  (48,348 bytes)
+    OK  (48,221 bytes)
   WARN parse: not well-formed (invalid token): line 6, column 154
   [     world] fetching https://feeds.npr.org/1004/rss.xml
-    OK  (14,827 bytes)
+    OK  (15,319 bytes)
+    + [world] Trump says he and Israel's Eisenkot have 'no immediate plan' for new military ac
     + [world] As famine looms, the people of the world's youngest nation are losing hope
     + [world] China warns of countermeasures if U.S. enacts Congress' AI export controls
     + [world] North Korean leader Kim calls for further expansion of nuclear forces in 2027
     + [world] Australia says criminal groups, not state actors, are behind a wave of cyberatta
     + [world] 119th Congress comes to a close. And, Trump aims to expand federal childcare pro
-    + [world] UN Security Council backs interim secretary-general
     + [world] Trump calls Taiwan chips 'made in China,' raising U.S. policy questions
     + [world] 3 people survive U.S. strike on boat in Eastern Pacific
     → 10 items: 8 accepted, 0 too old, 0 no-date
@@ -113,25 +109,26 @@ Cutoff: 2026-12-12 19:31 UTC  (MAX_AGE_HOURS=240)
   [     world] SKIP (section full) https://feeds.reuters.com/reuters/topNews
   [     world] SKIP (section full) https://www.theguardian.com/world/rss
   [    sports] fetching https://news.google.com/rss/search?q=cricket+India+IPL+Test+match&hl=en&gl=US&ceid=US:en
-    HTTP 429 — skipping  https://news.google.com/rss/search?q=cricket+India+IPL+Test+match&hl=en&gl=US&ceid=US:en
+    OK  (142,989 bytes)
+    + [sports] Top 10 most attended cricket matches in India & worldwide
+    + [sports] When was the first Test match played?
+    + [sports] Stokes snapped up for $1.52m as Pathirana sold for IPL record
+    + [sports] 'A big decision': Pat Cummins reacts to Mitchell Marsh's IPL exit, opens up on h
+    → 100 items: 4 accepted, 94 too old, 0 no-date
   [    sports] fetching https://www.espncricinfo.com/rss/content/story/feeds/0.xml
-    OK  (90,183 bytes)
-    + [sports] Axar, Abhishek, Kishan help India cruise to 1-0 lead
-    + [sports] Mandhana and Shafali's epic centuries power India to 378
-    + [sports] Vaibhav Sooryavanshi makes home T20I debut as India bowl first
-    + [sports] Former Namibia captain Yasmeen Khan debuts for SA as India bat
-    + [sports] Multan Sultans retain Smith for USD 700,000 per season
-    + [sports] Kishan in line to lead India in ODI series against Zimbabwe
-    + [sports] Fraser-McGurk smashes 32-ball century, the fastest in BBL history
-    + [sports] Start of Afghanistan Premier League pushed back by 11 days
-    → 100 items: 8 accepted, 0 too old, 0 no-date
+    OK  (90,553 bytes)
+    + [sports] Melie and Jess Kerr, Nensi Patel combine to seal 3-0 sweep over Bangladesh
+    + [sports] IPL ratifies new RCB and Royals ownership structure
+    + [sports] Shreyas Iyer to lead India in Zimbabwe ODIs as Test regulars prepare for BGT
+    + [sports] Fraser-McGurk's record BBL hundreds sets up Renegades victory
+    → 100 items: 4 accepted, 0 too old, 0 no-date
   [    sports] SKIP (section full) https://www.cricbuzz.com/rss-feeds/cricket-news
   [    sports] SKIP (section full) https://news.google.com/rss/search?q=football+soccer+Premier+League+UEFA+Champions+League&hl=en&gl=IN&ceid=IN:en
   [    sports] SKIP (section full) https://news.google.com/rss/search?q=Indian+Super+League+ISL+Indian+football+soccer&hl=en&gl=US&ceid=US:en
   [    sports] SKIP (section full) https://feeds.bbci.co.uk/sport/football/rss.xml
   [    sports] SKIP (section full) https://timesofindia.indiatimes.com/rss/4719148.cms
   [   opinion] fetching https://news.google.com/rss/search?q=India+opinion+editorial+analysis&hl=en&gl=US&ceid=US:en
-    OK  (111,704 bytes)
+    OK  (114,918 bytes)
     → 78 items: 0 accepted, 78 too old, 0 no-date
   [   opinion] fetching https://scroll.in/rss
     HTTP 404 — skipping  https://scroll.in/rss
@@ -139,113 +136,148 @@ Cutoff: 2026-12-12 19:31 UTC  (MAX_AGE_HOURS=240)
     OK  (12,119 bytes)
   WARN parse: syntax error: line 1, column 0
   [   opinion] fetching https://economictimes.indiatimes.com/opinion/rssfeeds/897228639.cms
-    OK  (52,147 bytes)
-    + [opinion] Clear runway for MSMEs: Why trade facilitation must be India's next big economic
-    + [opinion] AI trading copilots risk reinforcing investor bias through sycophancy
-    + [opinion] Immortal jellyfish: Can we reverse age-related impairments?
-    + [opinion] River deep, mountain high: Why India and Canada must look beyond trade
-    + [opinion] Moo-ve along, human census: When cattle went digital, humans went back to paper
-    + [opinion] Everyone loves a disaster: From heat deaths to hurricanes, climate disasterism m
-    + [opinion] Like Law of Gravity, there is Law of Grace too
-    + [opinion] India must turn trade deals into fresh manufacturing investments
-    → 50 items: 8 accepted, 0 too old, 0 no-date
-  [   opinion] SKIP (section full) https://www.thehindu.com/opinion/feeder/default.rss
+    HTTP 403 — skipping  https://economictimes.indiatimes.com/opinion/rssfeeds/897228639.cms
+  [   opinion] fetching https://www.thehindu.com/opinion/feeder/default.rss
+    OK  (39,192 bytes)
+    + [opinion] Should private universities be feared?
+    + [opinion] India must rein in the coaching industry
+    + [opinion] Letters to The Editor — December 23, 2026
+    + [opinion] A summit that may recast West Asian geopolitics
+    + [opinion] A democratic state needs a democratic police
+    + [opinion] All in a name: on the CBFC and the film Makkal Kavalan
+    + [opinion] Weakest link: on banks and the December cyber attacks
+    + [opinion] On the draw: December 22, 2026
+    → 60 items: 8 accepted, 0 too old, 0 no-date
   [   opinion] SKIP (section full) https://theprint.in/category/opinion/feed/
 
-── Page fetch (38 stories, 8 workers) ─────────────────────────────
+── Page fetch (55 stories, 8 workers) ─────────────────────────────
+   ✗ [  business] Stocks in news: NSE, BSE, L&T, Vedanta Aluminium, Jio Financ: no og:image/twitter:image tag found
+   ✗ [  reliance] Stocks in news: NSE, BSE, L&T, Vedanta Aluminium, Jio Financ: no og:image/twitter:image tag found
    ✗ [  business] ‘Effort local, market global’: PM Modi says trade deals open: no og:image/twitter:image tag found
+   ✗ [  business] Veritas Finance shares make a muted debut, list at 7% discou: no og:image/twitter:image tag found
    ✗ [  business] Trade deals with US, Canada, EU open access to $60 trn marke: no og:image/twitter:image tag found
-   ✗ [  business] Veritas Finance shares make a muted debut, list at 7% discou: HTTP 429
+   ✗ [  business] Fibe's parent Social Worth Technologies shares list at 2% di: no og:image/twitter:image tag found
+   ✗ [  business] Lakshmi Finance Target Share Price, Lakshmi Finance Share Pr: no og:image/twitter:image tag found
    ✗ [  business] Monomark Engineering Cash Flow, Financial Statements: no og:image/twitter:image tag found
-   ✗ [  business] Lakshmi Finance Target Share Price, Lakshmi Finance Share Pr: HTTP 429
-   ✗ [  business] Sampark India Logis. Cash Flow, Financial Statements: HTTP 429
-   ✗ [  business] Lalbaba Engineering Cash Flow, Financial Statements: HTTP 429
-   ✗ [  business] Cloud Interiors Cash Flow, Financial Statements: HTTP 429
-   ✓ [     legal] Shardul Amarchand Mangaldas & Co. advises Oravel Stays Limit
-   ✓ [     legal] Shardul Amarchand Mangaldas & Co. appoints Preksha Malik as 
-   ✓ [     world] North Korean leader Kim calls for further expansion of nucle
-   ✓ [     world] China warns of countermeasures if U.S. enacts Congress' AI e
-   ✓ [     legal] Justice Deepak Sibal appointed Acting Chief Justice of Punja
-   ✓ [     legal] Cyril Amarchand Mangaldas acts as Indian legal counsel to So
-   ✓ [     legal] GGSIPU Organises Mediation Training Workshop on National Law
+   ✗ [  business] Veritas Finance allotment today: How to check allotment stat: no og:image/twitter:image tag found
+   ✗ [  reliance] For Tata, a Year to Forget. Ambani and Adani Emerge as Winne: no og:image/twitter:image tag found
+   ✗ [  reliance] Indian Billionaire Mukesh Ambani’s Reliance, Partners To Dev: no og:image/twitter:image tag found
+   ✗ [  reliance] RIL shareholding: Did you know Mukesh Ambani, Nita Ambani, c: no og:image/twitter:image tag found
+   ✗ [  reliance] In 2021, Indian billionaire Mukesh Ambani’s company paid £57: no og:image/twitter:image tag found
+   ✗ [  reliance] Quote of the Day by Anant Ambani: 'There are many people in : no og:image/twitter:image tag found
+   ✗ [  reliance] RIL shareholding: Did you know Mukesh Ambani, Nita Ambani, c: no og:image/twitter:image tag found
+   ✗ [  reliance] Only one Indian family features in world’s 10 richest in 202: no og:image/twitter:image tag found
+   ✓ [      tech] 32 e-Commerce platforms have self-audited for dark patterns,
+   ✓ [      tech] PhonePe and Google Pay’s combined UPI app share falls to 77%
+   ✓ [     world] Trump says he and Israel's Eisenkot have 'no immediate plan'
    ✓ [     world] As famine looms, the people of the world's youngest nation a
-   ✓ [     world] Australia says criminal groups, not state actors, are behind
+   ✓ [     world] China warns of countermeasures if U.S. enacts Congress' AI e
+   ✓ [     world] North Korean leader Kim calls for further expansion of nucle
    ✓ [     world] 119th Congress comes to a close. And, Trump aims to expand f
-   ✓ [     world] UN Security Council backs interim secretary-general
-   ✓ [     world] 3 people survive U.S. strike on boat in Eastern Pacific
-   ✓ [     legal] Bombay HC quashes CIDCO’s cancellation of plot allotments; d
+   ✓ [      tech] TRAI leaves dedicated private telecom connections pricing to
+   ✓ [      tech] UPI frauds cross Rs 1,700 crore in eight months; government 
+   ✓ [      tech] Snap received 6.89 lakh in-app reports in India in November;
+   ✓ [     world] Australia says criminal groups, not state actors, are behind
+   ✓ [      tech] IPO-bound Battery Smart’s FY26 loss widens to Rs 280 cr, rev
+   ✓ [      tech] Exclusive: Meta’s API link to Sahyog Portal brought content 
+   ✓ [      tech] Kerala HC seeks blocking order for Mangalam Online’s Faceboo
    ✓ [     world] Trump calls Taiwan chips 'made in China,' raising U.S. polic
-   images: 14 found, 8 not found  |  page text: 18 stories
+   ✓ [     world] 3 people survive U.S. strike on boat in Eastern Pacific
+   ✗ [    sports] Top 10 most attended cricket matches in India & worldwide: no og:image/twitter:image tag found
+   ✗ [    sports] When was the first Test match played?: no og:image/twitter:image tag found
+   ✗ [    sports] Stokes snapped up for $1.52m as Pathirana sold for IPL recor: no og:image/twitter:image tag found
+   ✗ [    sports] 'A big decision': Pat Cummins reacts to Mitchell Marsh's IPL: no og:image/twitter:image tag found
+   ✓ [   opinion] Letters to The Editor — December 23, 2026
+   ✓ [   opinion] Weakest link: on banks and the December cyber attacks
+   ✓ [   opinion] All in a name: on the CBFC and the film Makkal Kavalan
+   images: 19 found, 20 not found  |  page text: 25 stories
 
-── AI notes (34 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
-   ✓ [groq] Madras High Court strikes down backward class reservation fo
-   ✓ [groq] CLAT 2027: Rajasthan High Court issues notice on plea challe
-   ✓ [groq] GGSIPU Organises Mediation Training Workshop on National Law
-   ✓ [groq] Shardul Amarchand Mangaldas & Co. advises Oravel Stays Limit
-   ✓ [groq] Justice Deepak Sibal appointed Acting Chief Justice of Punja
-   ✓ [groq] Cyril Amarchand Mangaldas acts as Indian legal counsel to So
-   ✓ [groq] Bombay HC quashes CIDCO’s cancellation of plot allotments; d
-   ✓ [groq] Shardul Amarchand Mangaldas & Co. appoints Preksha Malik as 
-   ✓ [groq] SLMG Beverages appoints former HCCB executive Kayan Sharma a
-   ✓ [groq] About 40 pc of India's exports may be exempted from US addit
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Harleen Bhatti appointed CEO of Conscious Chemist
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Traya raises Rs 500 crore in Series C round led by Verlinves
-      [groq] rate limited; waiting 6s then retrying
-   ~ [groq] Consumer durables industry bets on 2027 recovery after margi  (names no court, regulator or statute)
+── AI notes (42 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
+   ✓ [groq] Delhi High Court refers Yusuf Pathan's defamation suit again
+   ✓ [groq] Kerala High Court grants bail to Indian Oil-Adani Gas offici
+   ✓ [groq] How AI is finding its way into Indian courts, from paperless
+   ✓ [groq] Saraf and Partners advises TR Capital on investment in VVDN 
+   ✓ [groq] DSK Legal advises Symbio on $20 million fundraise
+   ✓ [groq] Desai & Diwanji, TT&A act on Shapoorji Pallonji group's $390
+   ~ [groq] Khaitan & Co advises lead investor Unbound on TBX $30 millio  (names no court, regulator or statute)
       [gemini] busy (The read operation timed out); retrying once
+   ✓ [gemini] Khaitan & Co advises lead investor Unbound on TBX $30 millio
+   ✓ [groq] Cyril Amarchand Mangaldas, TT&A, Hogan Lovells Cadwalader ac
+   ✓ [groq] In 2021, Indian billionaire Mukesh Ambani’s company paid £57
+   ✓ [groq] Indian Billionaire Mukesh Ambani’s Reliance, Partners To Dev
+   ✓ [groq] RIL shareholding: Did you know Mukesh Ambani, Nita Ambani, c
+   ✓ [groq] For Tata, a Year to Forget. Ambani and Adani Emerge as Winne
+   ✓ [groq] RIL shareholding: Did you know Mukesh Ambani, Nita Ambani, c
+   ~ [groq] Quote of the Day by Anant Ambani: 'There are many people in   (names no court, regulator or statute)
+      [gemini] busy (HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "Th); retrying once
       [gemini] error: The read operation timed out
       [github] error: non-JSON reply (HTTP 200, text/plain, 4 bytes): b'OK\r\n'
       [anthropic] exhausted: {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_i
       [anthropic] disabled for the rest of this run (out of quota/credit)
-   ✓ [openai] Consumer durables industry bets on 2027 recovery after margi
-   ~ [groq] India’s online dining market to reach Rs 17,000 crore in 202  (names no court, regulator or statute)
-   ✓ [gemini] India’s online dining market to reach Rs 17,000 crore in 202
-   ✓ [groq] India orders 10.68 crore biryanis on Swiggy in 2026; gulab j
-   ✓ [groq] Ferrero brings Kinder Bueno to India, prices packs at Rs 130
-   ✓ [groq] Trade deals with US, Canada, EU open access to $60 trn marke
-   ✓ [groq] India's trade deals with US, EU, Canada could double textile
-   ✓ [groq] India faces Rs 1.2 lakh crore crop loss as El Niño hammers r
-   ✓ [groq] As famine looms, the people of the world's youngest nation a
-   ✓ [groq] Veritas Finance shares make a muted debut, list at 7% discou
-   ✓ [groq] Lakshmi Finance Target Share Price, Lakshmi Finance Share Pr
-   ✓ [groq] Monomark Engineering Cash Flow, Financial Statements
+   ✓ [openai] Quote of the Day by Anant Ambani: 'There are many people in 
+   ✓ [groq] Only one Indian family features in world’s 10 richest in 202
+   ✓ [groq] Stocks in news: NSE, BSE, L&T, Vedanta Aluminium, Jio Financ
+   ✓ [groq] Wow! Momo Foods enters burger segment with cloud kitchen bra
+   ✓ [groq] A91 Partners invests Rs 250 crore in Bergner India to back e
+   ✓ [groq] FSSAI grants licences to 7,324 manufacturers of health suppl
+   ✓ [groq] V-Bazaar adds 665 jobs as it opens 17 stores across five sta
+   ✓ [groq] SLMG Beverages appoints former HCCB executive Kayan Sharma a
+   ✓ [groq] About 40 pc of India's exports may be exempted from US addit
+   ✓ [groq] Harleen Bhatti appointed CEO of Conscious Chemist
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Sampark India Logis. Cash Flow, Financial Statements
+   ✓ [groq] Traya raises Rs 500 crore in Series C round led by Verlinves
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Lalbaba Engineering Cash Flow, Financial Statements
+   ✓ [groq] TRAI leaves dedicated private telecom connections pricing to
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Cloud Interiors Cash Flow, Financial Statements
+   ✓ [groq] Snap received 6.89 lakh in-app reports in India in November;
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Sagar Defence IPO: Autonomous growth, at premium valuations
+   ✓ [groq] Kerala HC seeks blocking order for Mangalam Online’s Faceboo
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Advantage India?
+   ✓ [groq] PhonePe and Google Pay’s combined UPI app share falls to 77%
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Exclusive: Meta’s API link to Sahyog Portal brought content 
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] IPO-bound Battery Smart’s FY26 loss widens to Rs 280 cr, rev
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Trump says he and Israel's Eisenkot have 'no immediate plan'
       [groq] rate limited; waiting 6s then retrying
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] India draws back tech talent amid US immigration uncertainty
+   ✓ [groq] Stocks in news: NSE, BSE, L&T, Vedanta Aluminium, Jio Financ
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] CFO Story Club puts tough financial questions to India’s fin
+   ✓ [groq] Fibe's parent Social Worth Technologies shares list at 2% di
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Gold loans shine amid growing risks
+   ✓ [groq] Veritas Finance allotment today: How to check allotment stat
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Clear runway for MSMEs: Why trade facilitation must be India
+   ✓ [groq] Should private universities be feared?
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] AI trading copilots risk reinforcing investor bias through s
+   ✓ [groq] India must rein in the coaching industry
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Immortal jellyfish: Can we reverse age-related impairments?
+   ✓ [groq] Letters to The Editor — December 23, 2026
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] A summit that may recast West Asian geopolitics
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] A democratic state needs a democratic police
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] All in a name: on the CBFC and the film Makkal Kavalan
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Weakest link: on banks and the December cyber attacks
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] On the draw: December 22, 2026
 
-   Enrichment: 64 stories | reused 21 | native brief 1 | AI 34 (groq=32, openai=1, gemini=1; 38 calls) | kept stale 0 | key points 0 | no brief 0
-   ~51,000 tokens not spent vs. enriching every story with AI
-   Accuracy check: 36 provider answers | 0 rejected (invented figure, hedging or restated headline) | 2 accepted with a minor flaw after trying a stronger provider
+   Enrichment: 64 stories | reused 12 | native brief 2 | AI 42 (groq=40, gemini=1, openai=1; 46 calls) | kept stale 0 | key points 0 | no brief 0
+   ~40,600 tokens not spent vs. enriching every story with AI
+   Accuracy check: 44 provider answers | 0 rejected (invented figure, hedging or restated headline) | 2 accepted with a minor flaw after trying a stronger provider
    Providers disabled this run: anthropic
 
 ────────────────────────────────────────────────────────────
-Feeds:   14 OK  /  6 failed
+Feeds:   13 OK  /  6 failed
 Stories: 64 total  |  legal: 8, business: 8, reliance: 8, retail: 8, tech: 8, world: 8, sports: 8, opinion: 8
-Edition: 2026-12-23   Hero: legal-e4feefd4
+Edition: 2026-12-23   Hero: legal-ae8ebe4d
 ────────────────────────────────────────────────────────────
 
 Wrote stories.json  (64 stories) ✓
 Wrote stories.fallback.json ✓  (fallback updated)
-Archive: 64 stories for 2026-12-23 | 14 stories continue an earlier one
+Archive: 116 stories for 2026-12-23 | 9 stories continue an earlier one
