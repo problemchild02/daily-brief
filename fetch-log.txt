@@ -1,31 +1,33 @@
 Daily Brief — RSS Fetcher
 
-Cutoff: 2026-12-15 14:07 UTC  (MAX_AGE_HOURS=240)
+Cutoff: 2026-12-15 18:53 UTC  (MAX_AGE_HOURS=240)
   [     legal] fetching https://www.livelaw.in/rss/top-stories
     HTTP 404 — skipping  https://www.livelaw.in/rss/top-stories
   [     legal] fetching https://www.barandbench.com/feed
-    OK  (23,318 bytes)
-    + [legal] Madras High Court orders police protection for Chidambaram temple rituals amid r
-    + [legal] J&K High Court to examine LG’s Power to frame rules without Presidential authori
-    + [legal] Bombay High Court restrains 100 entities from selling fake Purplle cosmetics on 
-    + [legal] Calcutta High Court grants bail to TMC MP Abhishek Banerjee's aide Sumit Roy in 
-    + [legal] Utmost commendation: Allahabad High Court praises Noida DM Medha Roopam for exec
-    → 5 items: 5 accepted, 0 too old, 0 no-date
+    OK  (6,941 bytes)
+    + [legal] Delhi riots: Karkardooma court acquits six accused in rioting, murder cases
+    → 1 items: 1 accepted, 0 too old, 0 no-date
   [     legal] fetching https://www.scconline.com/blog/feed/
     OK  (85,541 bytes)
     + [legal] WhatsApp account disabled without reasons or hearing: Bombay High Court issues n
     + [legal] Semicon 2.0 Demands “Innovate in India”, Not Only “Make in India”
     + [legal] S&R Associates represents Citigroup in three simultaneous open offers by RHI Mag
-    → 10 items: 3 accepted, 0 too old, 0 no-date
+    + [legal] Delhi High Court appoints Local Commissioners to inspect Lord of the Drinks outl
+    + [legal] Cyril Amarchand Mangaldas advises Platinum Invictus B 2025 RSC Ltd. (a wholly ow
+    + [legal] National Anti-Doping (Amendment) Bill, 2026: up to five years’ jail for traffick
+    + [legal] Delhi HC grants Kuldeep Singh Sengar 1-week custody parole for medical examinati
+    → 10 items: 7 accepted, 0 too old, 0 no-date
   [     legal] SKIP (section full) https://feeds.feedburner.com/ndtvnews-law
   [     legal] SKIP (section full) https://theprint.in/category/judiciary/feed/
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=Supreme+Court+India+OR+High+Court+India&hl=en&gl=US&ceid=US:en
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=India+law+legal+court+judgment&hl=en&gl=US&ceid=US:en
   [  business] fetching https://news.google.com/rss/search?q=India+business+economy+market&hl=en&gl=US&ceid=US:en
-    OK  (144,818 bytes)
-    → 78 items: 0 accepted, 78 too old, 0 no-date
+    OK  (146,620 bytes)
+    + [business] Budget 2027: 10 expectations for the Indian economy and capital markets
+    + [business] Flashback 2026: Trade Deals, Oil Shock, IPO Boom - The Business Events That Defi
+    → 78 items: 2 accepted, 76 too old, 0 no-date
   [  business] fetching https://news.google.com/rss/search?q=India+economy+finance+corporate+BSE+NSE&hl=en&gl=US&ceid=US:en
-    OK  (109,046 bytes)
+    OK  (106,081 bytes)
     + [business] Stocks in news: NSE, BSE, L&T, Vedanta Aluminium, Jio Financial, Maruti Suzuki, 
     ↳ dual-tag [reliance] Stocks in news: NSE, BSE, L&T, Vedanta Aluminium, Jio Financial, Marut
     + [business] 'The first bank to bet on me was Kotak': Swatantra's founder Ananya Birla recall
@@ -33,9 +35,7 @@ Cutoff: 2026-12-15 14:07 UTC  (MAX_AGE_HOURS=240)
     + [business] ROX Hi-Tech Cash Flow, Financial Statements
     + [business] Corporate India returns to double-digit revenue growth in FY26 after two years
     + [business] KKR-backed InCred Holdings shares make a muted start, list flat on BSE, NSE
-    + [business] Stock market holiday: Are BSE, NSE closed on December 25 for Christmas?
-    + [business] Ananya Birla's Svatantra Microfin shares list at 2% premium on BSE, NSE over IPO
-    → 66 items: 8 accepted, 23 too old, 0 no-date
+    → 65 items: 6 accepted, 23 too old, 0 no-date
   [  business] SKIP (section full) https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms
   [  business] SKIP (section full) https://economictimes.indiatimes.com/industry/rssfeeds/13352306.cms
   [  business] SKIP (section full) https://www.thehindubusinessline.com/feeder/default.rss
@@ -43,7 +43,7 @@ Cutoff: 2026-12-15 14:07 UTC  (MAX_AGE_HOURS=240)
   [  business] SKIP (section full) https://www.livemint.com/rss/companies
   [  business] SKIP (section full) https://www.indiatoday.in/rss/1206514
   [  reliance] fetching https://news.google.com/rss/search?q=Reliance+Industries+OR+Jio+OR+Mukesh+Ambani&hl=en&gl=US&ceid=US:en
-    OK  (165,556 bytes)
+    OK  (165,588 bytes)
     + [reliance] Ambani’s next ‘Jio moment’ will call for ingenuity
     + [reliance] In 2021, Indian billionaire Mukesh Ambani’s company paid £57 million for Stoke P
     + [reliance] Indian Billionaire Mukesh Ambani’s Reliance, Partners To Develop Oilfield In Ven
@@ -59,7 +59,7 @@ Cutoff: 2026-12-15 14:07 UTC  (MAX_AGE_HOURS=240)
     + [reliance] Wearable devices move beyond step counts with push into women's health
     → 10 items: 2 accepted, 0 too old, 0 no-date
   [    retail] fetching https://news.google.com/rss/search?q=India+retail+FMCG+ecommerce+consumer&hl=en&gl=US&ceid=US:en
-    OK  (151,154 bytes)
+    OK  (149,007 bytes)
     → 76 items: 0 accepted, 76 too old, 0 no-date
   [    retail] fetching https://retail.economictimes.indiatimes.com/rss/topstories
     OK  (10,893 bytes)
@@ -112,18 +112,18 @@ Cutoff: 2026-12-15 14:07 UTC  (MAX_AGE_HOURS=240)
   [     world] SKIP (section full) https://feeds.reuters.com/reuters/topNews
   [     world] SKIP (section full) https://www.theguardian.com/world/rss
   [    sports] fetching https://news.google.com/rss/search?q=cricket+India+IPL+Test+match&hl=en&gl=US&ceid=US:en
-    OK  (154,576 bytes)
-    + [sports] Top 10 most attended cricket matches in India & worldwide
+    OK  (155,554 bytes)
     + [sports] Cricket in 2026: India makes history, RCB dominate IPL, UAE leagues and Test cri
     + [sports] England Face Fresh Virus Threat Ahead Of South Africa Test, Debutant Asa Tribe I
+    + [sports] Australia XI For Boxing Day Test Vs New Zealand: Pat Cummins, Josh Hazlewood Ret
     + [sports] India Set For 2,000th International Match: How Many Tests, ODIs And T20Is Have T
     + [sports] Stokes snapped up for $1.52m as Pathirana sold for IPL record
     → 100 items: 5 accepted, 95 too old, 0 no-date
   [    sports] fetching https://www.espncricinfo.com/rss/content/story/feeds/0.xml
-    OK  (90,941 bytes)
-    + [sports] 'Probably more resilience and character' - Latham reflects on 100-Test journey
+    OK  (90,974 bytes)
+    + [sports] Shreyanka Patil scores the most runs in an over in women's List-A cricket
     + [sports] South Africa bank on T20I pedigree to challenge strong India
-    + [sports] Can upbeat England breach South Africa's fortress?
+    + [sports] 'Probably more resilience and character' - Latham reflects on 100-Test journey
     → 100 items: 3 accepted, 0 too old, 0 no-date
   [    sports] SKIP (section full) https://www.cricbuzz.com/rss-feeds/cricket-news
   [    sports] SKIP (section full) https://news.google.com/rss/search?q=football+soccer+Premier+League+UEFA+Champions+League&hl=en&gl=IN&ceid=IN:en
@@ -131,92 +131,88 @@ Cutoff: 2026-12-15 14:07 UTC  (MAX_AGE_HOURS=240)
   [    sports] SKIP (section full) https://feeds.bbci.co.uk/sport/football/rss.xml
   [    sports] SKIP (section full) https://timesofindia.indiatimes.com/rss/4719148.cms
   [   opinion] fetching https://news.google.com/rss/search?q=India+opinion+editorial+analysis&hl=en&gl=US&ceid=US:en
-    OK  (115,089 bytes)
+    OK  (115,354 bytes)
     + [opinion] India’s hidden gold economy: The wealth that sits inside family cupboards
-    → 79 items: 1 accepted, 78 too old, 0 no-date
+    → 78 items: 1 accepted, 77 too old, 0 no-date
   [   opinion] fetching https://scroll.in/rss
     HTTP 404 — skipping  https://scroll.in/rss
   [   opinion] fetching https://thewire.in/feed
     OK  (12,119 bytes)
   WARN parse: syntax error: line 1, column 0
   [   opinion] fetching https://economictimes.indiatimes.com/opinion/rssfeeds/897228639.cms
-    OK  (53,256 bytes)
+    OK  (53,981 bytes)
+    + [opinion] Options trading: Each exchange should maintain a minimum number of strikes near 
+    + [opinion] Decision Intelligence Advantage: Why India's digital firms must rethink data-led
+    + [opinion] All that glitter is still gold: Gold lost lustre in 2026, but China’s betting bi
+    + [opinion] Wisdom from the South
     + [opinion] A UPI ecommerce saga: When seamless banking becomes a bottomless pit
     + [opinion] Xmaximise wishes: To unlock FTAs, India must rationalise & liberalise its tariff
     + [opinion] Bigger Lok Sabha: But now make it better with more accountable MPs
-    + [opinion] Tourism: Judge top destinations by core visitor-nights and spending rather than 
-    + [opinion] Deserving attention
-    + [opinion] Productivity is also pulmonary: How winter air pollution impacts workplace perfo
-    + [opinion] Whose Muse is it anyway? Meta's new AI agent raises questions of consent, accoun
     → 50 items: 7 accepted, 0 too old, 0 no-date
   [   opinion] SKIP (section full) https://www.thehindu.com/opinion/feeder/default.rss
   [   opinion] SKIP (section full) https://theprint.in/category/opinion/feed/
 
 ── Page fetch (42 stories, 8 workers) ─────────────────────────────
+   ✗ [  business] Budget 2027: 10 expectations for the Indian economy and capi: no og:image/twitter:image tag found
+   ✗ [  business] Flashback 2026: Trade Deals, Oil Shock, IPO Boom - The Busin: no og:image/twitter:image tag found
    ✗ [  business] Stocks in news: NSE, BSE, L&T, Vedanta Aluminium, Jio Financ: no og:image/twitter:image tag found
    ✗ [  business] 'The first bank to bet on me was Kotak': Swatantra's founder: no og:image/twitter:image tag found
-   ✗ [  business] Corporate India returns to double-digit revenue growth in FY: no og:image/twitter:image tag found
    ✗ [  business] Sampark India Logis. Cash Flow, Financial Statements: no og:image/twitter:image tag found
-   ✗ [  reliance] Stocks in news: NSE, BSE, L&T, Vedanta Aluminium, Jio Financ: no og:image/twitter:image tag found
    ✗ [  business] ROX Hi-Tech Cash Flow, Financial Statements: no og:image/twitter:image tag found
+   ✗ [  business] Corporate India returns to double-digit revenue growth in FY: no og:image/twitter:image tag found
    ✗ [  business] KKR-backed InCred Holdings shares make a muted start, list f: no og:image/twitter:image tag found
-   ✗ [  business] Stock market holiday: Are BSE, NSE closed on December 25 for: no og:image/twitter:image tag found
-   ✗ [  business] Ananya Birla's Svatantra Microfin shares list at 2% premium : no og:image/twitter:image tag found
-   ✗ [  reliance] In 2021, Indian billionaire Mukesh Ambani’s company paid £57: no og:image/twitter:image tag found
+   ✗ [  reliance] Stocks in news: NSE, BSE, L&T, Vedanta Aluminium, Jio Financ: no og:image/twitter:image tag found
    ✗ [  reliance] Ambani’s next ‘Jio moment’ will call for ingenuity: no og:image/twitter:image tag found
+   ✗ [  reliance] In 2021, Indian billionaire Mukesh Ambani’s company paid £57: no og:image/twitter:image tag found
    ✗ [  reliance] Indian Billionaire Mukesh Ambani’s Reliance, Partners To Dev: no og:image/twitter:image tag found
+   ✓ [     legal] Cyril Amarchand Mangaldas advises Platinum Invictus B 2025 R
+   ✓ [     legal] National Anti-Doping (Amendment) Bill, 2026: up to five year
+   ✓ [     legal] S&R Associates represents Citigroup in three simultaneous op
    ✗ [  reliance] RIL shareholding: Did you know Mukesh Ambani, Nita Ambani, c: no og:image/twitter:image tag found
+   ✓ [     legal] Semicon 2.0 Demands “Innovate in India”, Not Only “Make in I
    ✗ [  reliance] Reliance in 2027: Can green energy and artificial intelligen: no og:image/twitter:image tag found
-   ✓ [      tech] India's AI Revolution: 1 Million GPUs, Data & the Future of 
    ✓ [     world] Pope Leo XIV laments suffering of children in Ukraine, Gaza 
    ✓ [     world] Trump says he will sign a bill curbing China's access to adv
-   ✓ [     world] Greetings from Nairobi's Machakos 'airport,' a hub for holid
-   ✓ [     world] Holiday travel faces major chaos. And, temporary ceasefire b
-   ✓ [     world] Russia and Ukraine accuse each other of violating Christmas 
-   ✓ [     legal] Semicon 2.0 Demands “Innovate in India”, Not Only “Make in I
    ✓ [     world] Catherine Pollard to become first female UN secretary genera
+   ✓ [     world] Greetings from Nairobi's Machakos 'airport,' a hub for holid
+   ✓ [     legal] WhatsApp account disabled without reasons or hearing: Bombay
+   ✓ [     world] Russia and Ukraine accuse each other of violating Christmas 
+   ✓ [      tech] India's AI Revolution: 1 Million GPUs, Data & the Future of 
+   ✓ [     legal] Delhi High Court appoints Local Commissioners to inspect Lor
    ✓ [     world] Suicide bomber kills 27 people, wounds about 20 at a funeral
-   ✓ [     legal] S&R Associates represents Citigroup in three simultaneous op
    ✓ [     world] Taliban just ousted female polio vaccinators. One woman's re
-   ✗ [    sports] Cricket in 2026: India makes history, RCB dominate IPL, UAE : no og:image/twitter:image tag found
-   ✗ [    sports] Top 10 most attended cricket matches in India & worldwide: no og:image/twitter:image tag found
+   ✓ [     legal] Delhi HC grants Kuldeep Singh Sengar 1-week custody parole f
+   ✗ [    sports] Australia XI For Boxing Day Test Vs New Zealand: Pat Cummins: no og:image/twitter:image tag found
+   ✓ [     world] Holiday travel faces major chaos. And, temporary ceasefire b
    ✗ [    sports] England Face Fresh Virus Threat Ahead Of South Africa Test, : no og:image/twitter:image tag found
    ✗ [    sports] India Set For 2,000th International Match: How Many Tests, O: no og:image/twitter:image tag found
    ✗ [    sports] Stokes snapped up for $1.52m as Pathirana sold for IPL recor: no og:image/twitter:image tag found
+   ✗ [    sports] Cricket in 2026: India makes history, RCB dominate IPL, UAE : no og:image/twitter:image tag found
    ✗ [   opinion] India’s hidden gold economy: The wealth that sits inside fam: no og:image/twitter:image tag found
-   ✓ [     legal] WhatsApp account disabled without reasons or hearing: Bombay
-   images: 12 found, 20 not found  |  page text: 10 stories
+   images: 16 found, 20 not found  |  page text: 9 stories
 
-── AI notes (14 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
-   ✓ [groq] Madras High Court orders police protection for Chidambaram t
-   ✓ [groq] J&K High Court to examine LG’s Power to frame rules without 
-   ✓ [groq] Bombay High Court restrains 100 entities from selling fake P
-   ✓ [groq] Calcutta High Court grants bail to TMC MP Abhishek Banerjee'
-   ✓ [groq] Utmost commendation: Allahabad High Court praises Noida DM M
-   ✓ [groq] In 2021, Indian billionaire Mukesh Ambani’s company paid £57
-   ✓ [groq] WhatsApp account disabled without reasons or hearing: Bombay
-   ✓ [groq] Semicon 2.0 Demands “Innovate in India”, Not Only “Make in I
-   ✓ [groq] Pope Leo XIV laments suffering of children in Ukraine, Gaza 
-   ✓ [groq] Trump says he will sign a bill curbing China's access to adv
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Catherine Pollard to become first female UN secretary genera
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] KKR-backed InCred Holdings shares make a muted start, list f
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Stock market holiday: Are BSE, NSE closed on December 25 for
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Ananya Birla's Svatantra Microfin shares list at 2% premium 
+── AI notes (10 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
+   ✓ [groq] Delhi riots: Karkardooma court acquits six accused in riotin
+   ✓ [groq] Cyril Amarchand Mangaldas advises Platinum Invictus B 2025 R
+   ✓ [groq] National Anti-Doping (Amendment) Bill, 2026: up to five year
+   ✓ [groq] Delhi HC grants Kuldeep Singh Sengar 1-week custody parole f
+   ✓ [groq] Budget 2027: 10 expectations for the Indian economy and capi
+   ✓ [groq] Flashback 2026: Trade Deals, Oil Shock, IPO Boom - The Busin
+   ✓ [groq] Options trading: Each exchange should maintain a minimum num
+   ✓ [groq] Decision Intelligence Advantage: Why India's digital firms m
+   ✓ [groq] All that glitter is still gold: Gold lost lustre in 2026, bu
+   ✓ [groq] Wisdom from the South
 
-   Enrichment: 64 stories | reused 41 | native brief 1 | AI 14 (groq=14; 14 calls) | kept stale 0 | key points 0 | no brief 0
-   ~77,000 tokens not spent vs. enriching every story with AI
-   Accuracy check: 14 provider answers | 0 rejected (invented figure, hedging or restated headline) | 0 accepted with a minor flaw after trying a stronger provider
+   Enrichment: 64 stories | reused 44 | native brief 2 | AI 10 (groq=10; 10 calls) | kept stale 0 | key points 0 | no brief 0
+   ~82,200 tokens not spent vs. enriching every story with AI
+   Accuracy check: 10 provider answers | 0 rejected (invented figure, hedging or restated headline) | 0 accepted with a minor flaw after trying a stronger provider
 
 ────────────────────────────────────────────────────────────
 Feeds:   15 OK  /  4 failed
 Stories: 64 total  |  legal: 8, business: 8, reliance: 8, retail: 8, tech: 8, world: 8, sports: 8, opinion: 8
-Edition: 2026-12-25   Hero: legal-6e788e9a
+Edition: 2026-12-26   Hero: legal-69448e65
 ────────────────────────────────────────────────────────────
 
 Wrote stories.json  (64 stories) ✓
 Wrote stories.fallback.json ✓  (fallback updated)
-Archive: 104 stories for 2026-12-25 | 9 stories continue an earlier one
+Archive: 64 stories for 2026-12-26 | 10 stories continue an earlier one
