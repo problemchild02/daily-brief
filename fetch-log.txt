@@ -1,11 +1,12 @@
 Daily Brief — RSS Fetcher
 
-Cutoff: 2026-12-16 13:31 UTC  (MAX_AGE_HOURS=240)
+Cutoff: 2026-12-16 17:46 UTC  (MAX_AGE_HOURS=240)
   [     legal] fetching https://www.livelaw.in/rss/top-stories
     HTTP 404 — skipping  https://www.livelaw.in/rss/top-stories
   [     legal] fetching https://www.barandbench.com/feed
-    OK  (831 bytes)
-    → 0 items: 0 accepted, 0 too old, 0 no-date
+    OK  (6,443 bytes)
+    + [legal] Delhi High Court refuses to order removal of Netflix documentary on Sukesh Chand
+    → 1 items: 1 accepted, 0 too old, 0 no-date
   [     legal] fetching https://www.scconline.com/blog/feed/
     OK  (135,839 bytes)
     + [legal] Delhi High Court: Article 227 not available against NCDRC’s original-jurisdictio
@@ -15,65 +16,59 @@ Cutoff: 2026-12-16 13:31 UTC  (MAX_AGE_HOURS=240)
     + [legal] WhatsApp account disabled without reasons or hearing: Bombay High Court issues n
     + [legal] Semicon 2.0 Demands “Innovate in India”, Not Only “Make in India”
     + [legal] S&R Associates represents Citigroup in three simultaneous open offers by RHI Mag
-    + [legal] Delhi High Court appoints Local Commissioners to inspect Lord of the Drinks outl
-    → 10 items: 8 accepted, 0 too old, 0 no-date
+    → 10 items: 7 accepted, 0 too old, 0 no-date
   [     legal] SKIP (section full) https://feeds.feedburner.com/ndtvnews-law
   [     legal] SKIP (section full) https://theprint.in/category/judiciary/feed/
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=Supreme+Court+India+OR+High+Court+India&hl=en&gl=US&ceid=US:en
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=India+law+legal+court+judgment&hl=en&gl=US&ceid=US:en
   [  business] fetching https://news.google.com/rss/search?q=India+business+economy+market&hl=en&gl=US&ceid=US:en
-    HTTP 429 — skipping  https://news.google.com/rss/search?q=India+business+economy+market&hl=en&gl=US&ceid=US:en
+    OK  (145,503 bytes)
+    + [business] Budget 2027: 10 expectations for the Indian economy and capital markets
+    → 78 items: 1 accepted, 77 too old, 0 no-date
   [  business] fetching https://news.google.com/rss/search?q=India+economy+finance+corporate+BSE+NSE&hl=en&gl=US&ceid=US:en
-    HTTP 429 — skipping  https://news.google.com/rss/search?q=India+economy+finance+corporate+BSE+NSE&hl=en&gl=US&ceid=US:en
-  [  business] fetching https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms
-    OK  (47,840 bytes)
-    + [business] Adani Beats Tata & Reliance in 2026: What Went Right?
-    ↳ dual-tag [reliance] Adani Beats Tata & Reliance in 2026: What Went Right?
-    + [business] Cheers to the new year! 3 alcohol stocks to buy before welcoming 2027
-    + [business] Dalal Street Week Ahead: Can bulls regain control in final week of 2026?
-    + [business] TCS and Infosys among 5 stocks with highest dividend yield. Check these income g
-    + [business] D-Street's defence darlings! These 8 stocks rally up to 400% returns in 2026
-    + [business] Concurrent Gainers: 4 stocks gain for 5 days in a row
-    + [business] Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchm
-    + [business] Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 202
-    ↳ dual-tag [reliance] Adani Group steals the Dalal Street show, leaves Tata and Reliance beh
-    → 50 items: 8 accepted, 0 too old, 0 no-date
+    OK  (111,928 bytes)
+    + [business] India's market cap rises fivefold in 10 years, investor base quadruples: Sebi ch
+    + [business] Stocks in news: NSE, BSE, L&T, Vedanta Aluminium, Jio Financial, Maruti Suzuki, 
+    ↳ dual-tag [reliance] Stocks in news: NSE, BSE, L&T, Vedanta Aluminium, Jio Financial, Marut
+    + [business] 'The first bank to bet on me was Kotak': Swatantra's founder Ananya Birla recall
+    + [business] JMG Corporation Cash Flow, Financial Statements
+    + [business] ROX Hi-Tech Cash Flow, Financial Statements
+    + [business] Top Losers Today - NSE Top Losers Stocks Live, BSE Top Losers Shares Today
+    + [business] NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updat
+    → 69 items: 7 accepted, 26 too old, 0 no-date
+  [  business] SKIP (section full) https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms
   [  business] SKIP (section full) https://economictimes.indiatimes.com/industry/rssfeeds/13352306.cms
   [  business] SKIP (section full) https://www.thehindubusinessline.com/feeder/default.rss
   [  business] SKIP (section full) https://www.business-standard.com/rss/home_page_top_stories.rss
   [  business] SKIP (section full) https://www.livemint.com/rss/companies
   [  business] SKIP (section full) https://www.indiatoday.in/rss/1206514
   [  reliance] fetching https://news.google.com/rss/search?q=Reliance+Industries+OR+Jio+OR+Mukesh+Ambani&hl=en&gl=US&ceid=US:en
-    HTTP 429 — skipping  https://news.google.com/rss/search?q=Reliance+Industries+OR+Jio+OR+Mukesh+Ambani&hl=en&gl=US&ceid=US:en
-  [  reliance] fetching https://economictimes.indiatimes.com/topic/reliance-industries/rssfeeds/52857114.cms
-    OK  (1,347 bytes)
-    → 1 items: 0 accepted, 1 too old, 0 no-date
-  [  reliance] fetching https://retail.economictimes.indiatimes.com/rss/topstories
-    OK  (11,261 bytes)
-    + [reliance] India's retail sector is chasing 10 pc growth in 2027, but shoppers may have oth
-    + [reliance] Phones take 28 per cent Of Flipkart’s AI order value
-    + [reliance] Xmaximise wishes: To unlock FTAs, India must rationalise & liberalise its tariff
-    + [reliance] Food safety wing inspects 220 bakeries across Karnataka, imposes Rs 74,000 fine
-    + [reliance] Indian tax agency summonses Samsung's Southwest Asia CEO and others, sources say
-    + [reliance] Wearable devices move beyond step counts with push into women's health
-    → 10 items: 6 accepted, 0 too old, 0 no-date
+    OK  (187,917 bytes)
+    + [reliance] Ambani’s next ‘Jio moment’ will call for ingenuity
+    + [reliance] Indian Billionaire Mukesh Ambani’s Reliance, Partners To Develop Oilfield In Ven
+    + [reliance] RIL shareholding: Did you know Mukesh Ambani, Nita Ambani, children own just 0.1
+    + [reliance] Mukesh Ambani hands over the reins of Reliance Jio to his son Akash.
+    + [reliance] Reliance in 2027: Can green energy and artificial intelligence unlock the next b
+    + [reliance] Reliance Industries acquires 50.94% stake in Network18 for ₹1,779 crore
+    + [reliance] Mukesh Ambani, family attend Anil Kapoor's birthday bash; Aishwarya-Abhishek, Re
+    → 100 items: 7 accepted, 37 too old, 0 no-date
+  [  reliance] SKIP (section full) https://economictimes.indiatimes.com/topic/reliance-industries/rssfeeds/52857114.cms
+  [  reliance] SKIP (section full) https://retail.economictimes.indiatimes.com/rss/topstories
   [    retail] fetching https://news.google.com/rss/search?q=India+retail+FMCG+ecommerce+consumer&hl=en&gl=US&ceid=US:en
-    OK  (153,206 bytes)
+    OK  (153,622 bytes)
     → 77 items: 0 accepted, 77 too old, 0 no-date
   [    retail] fetching https://retail.economictimes.indiatimes.com/rss/topstories
     OK  (11,261 bytes)
+    + [retail] India's retail sector is chasing 10 pc growth in 2027, but shoppers may have oth
+    + [retail] Phones take 28 per cent Of Flipkart’s AI order value
+    + [retail] Xmaximise wishes: To unlock FTAs, India must rationalise & liberalise its tariff
+    + [retail] Food safety wing inspects 220 bakeries across Karnataka, imposes Rs 74,000 fine
+    + [retail] Indian tax agency summonses Samsung's Southwest Asia CEO and others, sources say
+    + [retail] Wearable devices move beyond step counts with push into women's health
     + [retail] Nykaa records over 200 million beauty product sales in 2026, Tier II and III cit
     + [retail] Zepto Unpacked 2026: Milk tops 44.5 crore orders as platform records 44,000 petr
-    + [retail] 50 pc drop in customer footfall, sales as fog disrupts Delhi trade: CTI
-    + [retail] LEGXI, backed by Arshdeep Singh crosses Rs 1.75 crore revenue in first year, bui
-    → 10 items: 4 accepted, 0 too old, 0 no-date
-  [    retail] fetching https://www.thehindubusinessline.com/feeder/default.rss
-    OK  (49,287 bytes)
-    + [retail] How the new US Farm Act will impact India’s over $6 billion worth global basmati
-    + [retail] Think. Over the week
-    + [retail] EU trade pact opens doors for Indian exporters, but tough standards pose challen
-    + [retail] Centre summons Meta on Monday to discuss on takedown notices
-    → 60 items: 4 accepted, 0 too old, 0 no-date
+    → 10 items: 8 accepted, 0 too old, 0 no-date
+  [    retail] SKIP (section full) https://www.thehindubusinessline.com/feeder/default.rss
   [    retail] SKIP (section full) https://www.livemint.com/rss/industry
   [      tech] fetching https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms
     OK  (47,026 bytes)
@@ -93,10 +88,11 @@ Cutoff: 2026-12-16 13:31 UTC  (MAX_AGE_HOURS=240)
   [      tech] SKIP (section full) https://techcrunch.com/feed/
   [      tech] SKIP (section full) https://www.ndtv.com/feed/tech-gadgets
   [     world] fetching https://feeds.voanews.com/rss/english/news
-    OK  (49,313 bytes)
+    OK  (49,314 bytes)
   WARN parse: not well-formed (invalid token): line 6, column 154
   [     world] fetching https://feeds.npr.org/1004/rss.xml
-    OK  (14,266 bytes)
+    OK  (14,279 bytes)
+    + [world] Israeli fire kills at least 4 people in Gaza, and other Mideast news
     + [world] UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage li
     + [world] Boko Haram attack kills dozens of Chadian soldiers
     + [world] Russia hits Kyiv with missiles after Christmas truce ends
@@ -104,7 +100,6 @@ Cutoff: 2026-12-16 13:31 UTC  (MAX_AGE_HOURS=240)
     + [world] Trump says he will sign a bill curbing China's access to advanced U.S. computing
     + [world] Catherine Pollard to become first female UN secretary general, but only temporar
     + [world] Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel
-    + [world] Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce v
     → 10 items: 8 accepted, 0 too old, 0 no-date
   [     world] SKIP (section full) https://news.google.com/rss/search?q=India+world+news+international&hl=en&gl=US&ceid=US:en
   [     world] SKIP (section full) https://news.google.com/rss/search?q=world+news+geopolitics&hl=en&gl=US&ceid=US:en
@@ -113,19 +108,19 @@ Cutoff: 2026-12-16 13:31 UTC  (MAX_AGE_HOURS=240)
   [     world] SKIP (section full) https://feeds.reuters.com/reuters/topNews
   [     world] SKIP (section full) https://www.theguardian.com/world/rss
   [    sports] fetching https://news.google.com/rss/search?q=cricket+India+IPL+Test+match&hl=en&gl=US&ceid=US:en
-    OK  (156,383 bytes)
+    OK  (155,789 bytes)
     + [sports] Jofra Archer Responds To Islamabad United Buzz Amid IPL-PSL Tug Of War
-    + [sports] England Face Fresh Virus Threat Ahead Of South Africa Test, Debutant Asa Tribe I
     + [sports] Australia XI For Boxing Day Test Vs New Zealand: Pat Cummins, Josh Hazlewood Ret
     + [sports] India Set For 2,000th International Match: How Many Tests, ODIs And T20Is Have T
-    → 100 items: 4 accepted, 95 too old, 0 no-date
+    → 100 items: 3 accepted, 96 too old, 0 no-date
   [    sports] fetching https://www.espncricinfo.com/rss/content/story/feeds/0.xml
-    OK  (91,273 bytes)
-    + [sports] Bavuma fifty but England break fifth-wicket stand before tea
-    + [sports] Davies, Dwarshuis star as Sixers do the double over Heat
-    + [sports] South Africa bat, bring in Bedingham, de Zorzi and Paterson
-    + [sports] Milestone a testament to Jamieson's 'character, resilience, work ethic'
-    → 100 items: 4 accepted, 0 too old, 0 no-date
+    OK  (91,306 bytes)
+    + [sports] Scan gives Root all-clear following fielding injury scare
+    + [sports] England make start strong despite Temba Bavuma 84
+    + [sports] Ghosh becomes second-youngest Indian woman to 100 T20Is in series-opener in Beno
+    + [sports] PSL spending 'not sustainable' says ECB chief Richard Gould
+    + [sports] Sri Lanka seek to fix power game as India chase another milestone
+    → 100 items: 5 accepted, 0 too old, 0 no-date
   [    sports] SKIP (section full) https://www.cricbuzz.com/rss-feeds/cricket-news
   [    sports] SKIP (section full) https://news.google.com/rss/search?q=football+soccer+Premier+League+UEFA+Champions+League&hl=en&gl=IN&ceid=IN:en
   [    sports] SKIP (section full) https://news.google.com/rss/search?q=Indian+Super+League+ISL+Indian+football+soccer&hl=en&gl=US&ceid=US:en
@@ -153,85 +148,90 @@ Cutoff: 2026-12-16 13:31 UTC  (MAX_AGE_HOURS=240)
   [   opinion] SKIP (section full) https://www.thehindu.com/opinion/feeder/default.rss
   [   opinion] SKIP (section full) https://theprint.in/category/opinion/feed/
 
-── Page fetch (36 stories, 8 workers) ─────────────────────────────
-   ✓ [     legal] Semicon 2.0 Demands “Innovate in India”, Not Only “Make in I
-   ✓ [     legal] S&R Associates represents Citigroup in three simultaneous op
-   ✓ [  business] Adani Beats Tata & Reliance in 2026: What Went Right?
-   ✓ [     legal] Shardul Amarchand Mangaldas & Co advises ICICI Prudential Of
-   ✓ [     legal] S&R Associates provides pro bono legislative drafting assist
-   ✓ [  reliance] Adani Beats Tata & Reliance in 2026: What Went Right?
-   ✓ [     legal] “Mental fatigue of officer not a valid ground to violate lif
-   ✓ [     legal] Delhi High Court: Article 227 not available against NCDRC’s 
-   ✓ [     legal] Delhi High Court appoints Local Commissioners to inspect Lor
-   ✓ [      tech] India's AI Revolution: 1 Million GPUs, Data & the Future of 
-   ✓ [     world] Boko Haram attack kills dozens of Chadian soldiers
-   ✓ [     world] Russia hits Kyiv with missiles after Christmas truce ends
-   ✓ [     world] UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, 
+── Page fetch (43 stories, 8 workers) ─────────────────────────────
+   ✗ [  business] Budget 2027: 10 expectations for the Indian economy and capi: no og:image/twitter:image tag found
+   ✗ [  business] India's market cap rises fivefold in 10 years, investor base: no og:image/twitter:image tag found
+   ✗ [  business] Stocks in news: NSE, BSE, L&T, Vedanta Aluminium, Jio Financ: no og:image/twitter:image tag found
+   ✗ [  business] 'The first bank to bet on me was Kotak': Swatantra's founder: no og:image/twitter:image tag found
+   ✗ [  business] JMG Corporation Cash Flow, Financial Statements: no og:image/twitter:image tag found
+   ✗ [  business] ROX Hi-Tech Cash Flow, Financial Statements: no og:image/twitter:image tag found
+   ✗ [  business] Top Losers Today - NSE Top Losers Stocks Live, BSE Top Loser: no og:image/twitter:image tag found
+   ✗ [  business] NSE - National Stock Exchange of India Ltd: Live Share/Stock: no og:image/twitter:image tag found
+   ✗ [  reliance] Stocks in news: NSE, BSE, L&T, Vedanta Aluminium, Jio Financ: no og:image/twitter:image tag found
+   ✗ [  reliance] Ambani’s next ‘Jio moment’ will call for ingenuity: no og:image/twitter:image tag found
    ✓ [     legal] WhatsApp account disabled without reasons or hearing: Bombay
-   ✓ [     world] Pope Leo XIV laments suffering of children in Ukraine, Gaza 
+   ✗ [  reliance] Indian Billionaire Mukesh Ambani’s Reliance, Partners To Dev: no og:image/twitter:image tag found
+   ✗ [  reliance] RIL shareholding: Did you know Mukesh Ambani, Nita Ambani, c: no og:image/twitter:image tag found
+   ✗ [  reliance] Mukesh Ambani hands over the reins of Reliance Jio to his so: no og:image/twitter:image tag found
+   ✓ [     legal] Shardul Amarchand Mangaldas & Co advises ICICI Prudential Of
+   ✓ [     legal] Semicon 2.0 Demands “Innovate in India”, Not Only “Make in I
+   ✓ [     legal] Delhi High Court: Article 227 not available against NCDRC’s 
+   ✗ [  reliance] Reliance in 2027: Can green energy and artificial intelligen: no og:image/twitter:image tag found
+   ✗ [  reliance] Mukesh Ambani, family attend Anil Kapoor's birthday bash; Ai: no og:image/twitter:image tag found
+   ✗ [  reliance] Reliance Industries acquires 50.94% stake in Network18 for ₹: no og:image/twitter:image tag found
+   ✓ [     legal] S&R Associates provides pro bono legislative drafting assist
+   ✓ [     world] Israeli fire kills at least 4 people in Gaza, and other Mide
+   ✓ [     legal] S&R Associates represents Citigroup in three simultaneous op
+   ✓ [     world] UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, 
+   ✓ [     world] Boko Haram attack kills dozens of Chadian soldiers
+   ✓ [      tech] India's AI Revolution: 1 Million GPUs, Data & the Future of 
+   ✓ [     world] Russia hits Kyiv with missiles after Christmas truce ends
+   ✓ [     world] Greetings from Nairobi's Machakos 'airport,' a hub for holid
+   ✓ [     world] Catherine Pollard to become first female UN secretary genera
    ✓ [     world] Trump says he will sign a bill curbing China's access to adv
+   ✓ [     world] Pope Leo XIV laments suffering of children in Ukraine, Gaza 
    ✗ [    sports] Jofra Archer Responds To Islamabad United Buzz Amid IPL-PSL : no og:image/twitter:image tag found
    ✗ [    sports] Australia XI For Boxing Day Test Vs New Zealand: Pat Cummins: no og:image/twitter:image tag found
    ✗ [    sports] India Set For 2,000th International Match: How Many Tests, O: no og:image/twitter:image tag found
-   ✓ [     world] Greetings from Nairobi's Machakos 'airport,' a hub for holid
-   ✓ [     world] Catherine Pollard to become first female UN secretary genera
-   ✓ [     world] Russian attack kills 2 as Moscow and Kyiv trade accusations 
-   ✗ [   opinion] A Bridge That Divides: The Palk Strait Link Between India An: HTTP 429
-   ✗ [    sports] England Face Fresh Virus Threat Ahead Of South Africa Test, : HTTP 429
-   images: 19 found, 5 not found  |  page text: 21 stories
+   ✓ [     legal] “Mental fatigue of officer not a valid ground to violate lif
+   ✗ [   opinion] A Bridge That Divides: The Palk Strait Link Between India An: no og:image/twitter:image tag found
+   images: 16 found, 20 not found  |  page text: 10 stories
 
-── AI notes (25 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
-   ✓ [groq] Adani Beats Tata & Reliance in 2026: What Went Right?
-   ~ [groq] Adani Group steals the Dalal Street show, leaves Tata and Re  (names no court, regulator or statute)
-   ✓ [gemini] Adani Group steals the Dalal Street show, leaves Tata and Re
-   ✓ [groq] Delhi High Court: Article 227 not available against NCDRC’s 
-   ✓ [groq] S&R Associates provides pro bono legislative drafting assist
-   ✓ [groq] “Mental fatigue of officer not a valid ground to violate lif
-   ✓ [groq] Shardul Amarchand Mangaldas & Co advises ICICI Prudential Of
+── AI notes (23 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
+   ✓ [groq] Delhi High Court refuses to order removal of Netflix documen
+   ✓ [groq] Ambani’s next ‘Jio moment’ will call for ingenuity
+   ✓ [groq] Indian Billionaire Mukesh Ambani’s Reliance, Partners To Dev
+   ✓ [groq] RIL shareholding: Did you know Mukesh Ambani, Nita Ambani, c
+   ✓ [groq] Mukesh Ambani hands over the reins of Reliance Jio to his so
+   ✓ [groq] Reliance in 2027: Can green energy and artificial intelligen
+   ✓ [groq] Reliance Industries acquires 50.94% stake in Network18 for ₹
+   ~ [groq] Mukesh Ambani, family attend Anil Kapoor's birthday bash; Ai  (names no court, regulator or statute)
+   ✓ [gemini] Mukesh Ambani, family attend Anil Kapoor's birthday bash; Ai
+   ✓ [groq] Stocks in news: NSE, BSE, L&T, Vedanta Aluminium, Jio Financ
+   ✓ [groq] Budget 2027: 10 expectations for the Indian economy and capi
+   ✓ [groq] India's retail sector is chasing 10 pc growth in 2027, but s
+   ✓ [groq] Phones take 28 per cent Of Flipkart’s AI order value
+   ✓ [groq] Xmaximise wishes: To unlock FTAs, India must rationalise & l
    ✓ [groq] Food safety wing inspects 220 bakeries across Karnataka, imp
+      [groq] rate limited; waiting 6s then retrying
    ✓ [groq] Indian tax agency summonses Samsung's Southwest Asia CEO and
+      [groq] rate limited; waiting 6s then retrying
    ✓ [groq] Wearable devices move beyond step counts with push into wome
-   ✓ [groq] Adani Beats Tata & Reliance in 2026: What Went Right?
-   ✓ [groq] Cheers to the new year! 3 alcohol stocks to buy before welco
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Dalal Street Week Ahead: Can bulls regain control in final w
+   ✓ [groq] Israeli fire kills at least 4 people in Gaza, and other Mide
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] TCS and Infosys among 5 stocks with highest dividend yield. 
+   ✓ [groq] Stocks in news: NSE, BSE, L&T, Vedanta Aluminium, Jio Financ
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] D-Street's defence darlings! These 8 stocks rally up to 400%
+   ✓ [groq] 'The first bank to bet on me was Kotak': Swatantra's founder
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Concurrent Gainers: 4 stocks gain for 5 days in a row
+   ✓ [groq] JMG Corporation Cash Flow, Financial Statements
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others tha
+   ✓ [groq] ROX Hi-Tech Cash Flow, Financial Statements
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Adani Group steals the Dalal Street show, leaves Tata and Re
+   ✓ [groq] Top Losers Today - NSE Top Losers Stocks Live, BSE Top Loser
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Buying a laptop above ₹1 lakh? Here’s why Snapdragon deserve
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, 
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Boko Haram attack kills dozens of Chadian soldiers
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Russia hits Kyiv with missiles after Christmas truce ends
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] How the new US Farm Act will impact India’s over $6 billion 
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Think. Over the week
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] EU trade pact opens doors for Indian exporters, but tough st
-      [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Centre summons Meta on Monday to discuss on takedown notices
+   ✓ [groq] NSE - National Stock Exchange of India Ltd: Live Share/Stock
 
-   Enrichment: 64 stories | reused 29 | native brief 2 | AI 25 (groq=24, gemini=1; 26 calls) | kept stale 0 | key points 0 | no brief 0
-   ~62,700 tokens not spent vs. enriching every story with AI
-   Accuracy check: 26 provider answers | 0 rejected (invented figure, hedging or restated headline) | 1 accepted with a minor flaw after trying a stronger provider
+   Enrichment: 64 stories | reused 31 | native brief 2 | AI 23 (groq=22, gemini=1; 24 calls) | kept stale 0 | key points 0 | no brief 0
+   ~65,300 tokens not spent vs. enriching every story with AI
+   Accuracy check: 24 provider answers | 0 rejected (invented figure, hedging or restated headline) | 1 accepted with a minor flaw after trying a stronger provider
 
 ────────────────────────────────────────────────────────────
-Feeds:   14 OK  /  7 failed
+Feeds:   13 OK  /  4 failed
 Stories: 64 total  |  legal: 8, business: 8, reliance: 8, retail: 8, tech: 8, world: 8, sports: 8, opinion: 8
-Edition: 2026-12-26   Hero: business-9744c1cb
+Edition: 2026-12-26   Hero: legal-7431d1be
 ────────────────────────────────────────────────────────────
 
 Wrote stories.json  (64 stories) ✓
 Wrote stories.fallback.json ✓  (fallback updated)
-Archive: 115 stories for 2026-12-26 | 7 stories continue an earlier one
+Archive: 128 stories for 2026-12-26 | 8 stories continue an earlier one
