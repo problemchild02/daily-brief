@@ -54,9 +54,9 @@ FEEDS = [
     # entirely on runs where Google News alone returned 8+ items.
     # The optional 5th element caps how many stories one feed may contribute, so no single
     # source (or the regulator feeds as a group) crowds the courts out of a section.
-    ("https://www.livelaw.in/rss/top-stories",
+    ("https://www.livelaw.in/google_feeds.xml",
      "legal", ["courts", "litigation", "India"], "high", 3),
-    ("https://www.barandbench.com/feed",
+    ("https://news.google.com/rss/search?q=site:barandbench.com&hl=en&gl=IN&ceid=IN:en",
      "legal", ["bar-and-bench", "India"], "high", 2),
     # Official regulator feeds — verified live 2026-12-27. Tagged "official" (the Legal page's
     # "Official" chip reads that tag). Direct publisher feeds, so og:image scraping works.
@@ -68,17 +68,21 @@ FEEDS = [
      "legal", ["SEBI", "securities", "regulatory", "official", "India"], "high", 2),
     ("https://indiacorplaw.in/feed/",
      "legal", ["IndiaCorpLaw", "corporate", "M&A", "India"], "high", 1),
-    ("https://spicyip.com/feed/",
+    ("https://news.google.com/rss/search?q=site:spicyip.com&hl=en&gl=IN&ceid=IN:en",
      "legal", ["SpicyIP", "IP", "tech", "India"], "medium", 1),
     # SCC Online latest
     ("https://www.scconline.com/blog/feed/",
      "legal", ["SCC", "India", "courts"], "medium", 1),
-    # NDTV Law — extra fallback
-    ("https://feeds.feedburner.com/ndtvnews-law",
-     "legal", ["NDTV", "law", "India"], "low"),
-    # The Print — law & policy
-    ("https://theprint.in/category/judiciary/feed/",
-     "legal", ["the-print", "judiciary", "India"], "medium", 1),
+    # Courts / insolvency / corporate-law publishers — verified live in the feed audit. Small
+    # per-feed limits so none of them crowds out the courts or the regulators.
+    ("https://www.verdictum.in/feed",
+     "legal", ["Verdictum", "courts", "India"], "medium", 3),
+    ("https://ibclaw.in/feed/",
+     "legal", ["IBCLaw", "insolvency", "NCLT", "India"], "medium", 2),
+    ("https://corporate.cyrilamarchandblogs.com/feed/",
+     "legal", ["CyrilAmarchand", "corporate", "AI", "India"], "medium", 2),
+    ("https://www.indialaw.in/feed",
+     "legal", ["IndiaLaw", "regulatory", "India"], "medium", 2),
     # Google News (India edition) for regulators with no usable RSS of their own — breadth
     # after the direct feeds. All verified live 2026-12-27. The income-tax portal's own feeds
     # fail TLS verification and prsindia.org/rss.xml is a 404, so neither is used.
@@ -116,6 +120,10 @@ FEEDS = [
      "business", ["labour-codes", "EPFO", "regulatory", "google-news"], "medium", 1),
     ("https://news.google.com/rss/search?q=TRAI+OR+IRDAI+OR+IFSCA+circular+OR+regulation+India&hl=en&gl=IN&ceid=IN:en",
      "business", ["TRAI", "IRDAI", "IFSCA", "regulatory", "google-news"], "medium", 1),
+    ("https://www.taxguru.in/feed/",
+     "business", ["TaxGuru", "tax", "GST", "India"], "medium", 2),
+    ("https://www.taxscan.in/feed/",
+     "business", ["Taxscan", "tax", "India"], "medium", 2),
     ("https://www.thehindubusinessline.com/feeder/default.rss",
      "business", ["business-line", "India"], "medium", 1),
     ("https://www.business-standard.com/rss/home_page_top_stories.rss",
@@ -131,8 +139,6 @@ FEEDS = [
     # Google News with US locale — most reliable from cloud IPs
     ("https://news.google.com/rss/search?q=Reliance+Industries+OR+Jio+OR+Mukesh+Ambani&hl=en&gl=US&ceid=US:en",
      "reliance", ["reliance", "RIL", "google-news"], "high"),
-    ("https://economictimes.indiatimes.com/topic/reliance-industries/rssfeeds/52857114.cms",
-     "reliance", ["reliance", "RIL", "Jio"], "high"),
     ("https://retail.economictimes.indiatimes.com/rss/topstories",
      "reliance", ["reliance-retail", "retail", "JioMart"], "medium"),
 
@@ -170,13 +176,9 @@ FEEDS = [
      "tech", ["yourstory", "India-startup"], "medium"),
     ("https://techcrunch.com/feed/",
      "tech", ["techcrunch", "startups"], "medium"),
-    ("https://www.ndtv.com/feed/tech-gadgets",
-     "tech", ["NDTV", "India-tech"], "low"),
 
     # ── World ─────────────────────────────────────────────────────────────────
     # VOA + NPR: public broadcasters, no bot-blocking, designed for aggregation
-    ("https://feeds.voanews.com/rss/english/news",
-     "world", ["VOA", "world"], "high"),
     ("https://feeds.npr.org/1004/rss.xml",
      "world", ["NPR", "world"], "high"),
     # Google News world — US locale works from cloud IPs
@@ -189,8 +191,6 @@ FEEDS = [
      "world", ["BBC", "India"], "medium"),
     ("https://www.aljazeera.com/xml/rss/all.xml",
      "world", ["Al-Jazeera", "geopolitics"], "medium"),
-    ("https://feeds.reuters.com/reuters/topNews",
-     "world", ["Reuters", "world"], "medium"),
     ("https://www.theguardian.com/world/rss",
      "world", ["Guardian", "world"], "low"),
 
@@ -200,8 +200,6 @@ FEEDS = [
      "sports", ["cricket", "India", "google-news"], "high"),
     ("https://www.espncricinfo.com/rss/content/story/feeds/0.xml",
      "sports", ["cricket", "espncricinfo"], "high"),
-    ("https://www.cricbuzz.com/rss-feeds/cricket-news",
-     "sports", ["cricket", "cricbuzz"], "medium"),
     # Football / Soccer — international and India
     ("https://news.google.com/rss/search?q=football+soccer+Premier+League+UEFA+Champions+League&hl=en&gl=IN&ceid=IN:en",
      "sports", ["football", "soccer", "Premier-League"], "high"),
@@ -210,25 +208,16 @@ FEEDS = [
     ("https://feeds.bbci.co.uk/sport/football/rss.xml",
      "sports", ["football", "BBC-sport"], "medium"),
     # General India sports
-    ("https://timesofindia.indiatimes.com/rss/4719148.cms",
-     "sports", ["sports", "TOI", "India"], "low"),
 
     # ── Opinion ───────────────────────────────────────────────────────────────
     # Google News opinion — reliable from cloud IPs
     ("https://news.google.com/rss/search?q=India+opinion+editorial+analysis&hl=en&gl=US&ceid=US:en",
      "opinion", ["opinion", "India", "google-news"], "high"),
     # Scroll.in and The Wire — independent Indian outlets, tend to be accessible
-    ("https://scroll.in/rss",
-     "opinion", ["scroll", "India", "opinion"], "high"),
-    ("https://thewire.in/feed",
-     "opinion", ["the-wire", "India", "opinion"], "high"),
     ("https://economictimes.indiatimes.com/opinion/rssfeeds/897228639.cms",
      "opinion", ["ET-opinion"], "low"),
     ("https://www.thehindu.com/opinion/feeder/default.rss",
      "opinion", ["the-hindu", "opinion"], "medium"),
-    # The Print opinion
-    ("https://theprint.in/category/opinion/feed/",
-     "opinion", ["the-print", "opinion"], "medium"),
 ]
 
 # Canonical section order — mirrors the UI tab order
@@ -253,7 +242,7 @@ MAX_PER_SECTION  = 8    # max stories kept per section (default)
 # Sections that carry the regulator feeds get more room; per-feed limits (5th element of a FEEDS
 # entry) keep any one source from using it up. The paper paginates by measurement, so a longer
 # section just means another page.
-SECTION_CAPS     = {"legal": 18, "business": 12, "tech": 14}
+SECTION_CAPS     = {"legal": 24, "business": 14, "tech": 14}
 MAX_AGE_HOURS    = 240  # 10 days — survives long weekends, holidays, feed outages
 FEED_TIMEOUT_SEC = 20   # per-feed HTTP timeout
 FEED_DELAY_SEC   = 0.3  # pause between feed fetches
@@ -280,6 +269,12 @@ SOURCE_MAP = {
     "spicyip":               "SpicyIP",
     "livelaw":               "Live Law",
     "barandbench":           "Bar & Bench",
+    "verdictum":             "Verdictum",
+    "ibclaw":                "IBC Laws",
+    "taxguru":               "TaxGuru",
+    "taxscan":               "Taxscan",
+    "cyrilamarchandblogs":   "Cyril Amarchand Blog",
+    "indialaw":              "IndiaLaw",
     "scconline":             "SCC Online",
     "retail.economictimes":  "ET Retail",
     "economictimes":         "Economic Times",
@@ -1011,8 +1006,13 @@ def parse_date(item):
             break
     if not raw:
         return None
+    # SEBI writes "24 Dec, 2026 +0530" (comma straight after the month, no weekday/seconds)
+    raw = re.sub(r"^(\d{1,2} [A-Za-z]{3,9}),\s*(\d{4})", r"\1 \2", raw)
     for fmt in [
         "%a, %d %b %Y %H:%M:%S %z",
+        "%d %b %Y %H:%M:%S %z",
+        "%d %b %Y %z",
+        "%d %b %Y %H:%M %z",
         "%a, %d %b %Y %H:%M:%S GMT",
         "%Y-%m-%dT%H:%M:%S%z",
         "%Y-%m-%dT%H:%M:%SZ",
@@ -1025,6 +1025,11 @@ def parse_date(item):
         except ValueError:
             continue
     return None
+
+
+def is_paywalled_title(headline):
+    """WordPress password-protected posts (IBC Laws) appear as "Protected: …" with no readable body."""
+    return headline.lstrip().lower().startswith("protected:")
 
 
 def date_label(dt):
@@ -1495,6 +1500,8 @@ def build_stories():
                 continue
 
             if is_junk_headline(headline):
+                continue
+            if is_paywalled_title(headline):
                 continue
             if "official" in tags and _OFFICIAL_NOISE_RE.search(headline):
                 continue

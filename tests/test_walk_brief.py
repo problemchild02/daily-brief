@@ -89,11 +89,46 @@ class FeedTableTests(unittest.TestCase):
         urls = " ".join(e[0] for e in self.fs.FEEDS)
         self.assertNotIn("incometaxindia.gov.in", urls)
         self.assertNotIn("prsindia.org/rss.xml", urls)
+        for dead in ("livelaw.in/rss/top-stories", "barandbench.com/feed", "ndtvnews-law", "tech-gadgets",
+                     "cricbuzz.com/rss-feeds", "4719148", "scroll.in/rss", "thewire.in/feed", "voanews.com",
+                     "feeds.reuters.com", "52857114", "theprint.in/category"):
+            self.assertNotIn(dead, urls, dead)
+
+    def test_new_corporate_feeds_are_present_with_modest_limits_and_sources(self):
+        by_host = {e[0]: e for e in self.fs.FEEDS}
+        for host, section in (("verdictum.in", "legal"), ("ibclaw.in", "legal"), ("taxguru.in", "business"),
+                              ("taxscan.in", "business"), ("cyrilamarchandblogs.com", "legal"), ("indialaw.in", "legal")):
+            entry = next(e for u, e in by_host.items() if host in u)
+            self.assertEqual(entry[1], section, host)
+            self.assertLessEqual(entry[4], 3, host)
+        for url, name in (("https://www.verdictum.in/feed", "Verdictum"), ("https://ibclaw.in/feed/", "IBC Laws"),
+                          ("https://www.taxguru.in/feed/", "TaxGuru"), ("https://www.taxscan.in/feed/", "Taxscan"),
+                          ("https://corporate.cyrilamarchandblogs.com/feed/", "Cyril Amarchand Blog"),
+                          ("https://www.indialaw.in/feed", "IndiaLaw"),
+                          ("https://news.google.com/rss/search?q=site:barandbench.com&hl=en&gl=IN&ceid=IN:en", "Bar & Bench"),
+                          ("https://news.google.com/rss/search?q=site:spicyip.com&hl=en&gl=IN&ceid=IN:en", "SpicyIP"),
+                          ("https://www.livelaw.in/google_feeds.xml", "Live Law")):
+            self.assertEqual(self.fs.build_story("legal", url, "https://e.com/a", None, "Headline here", "h", "s", [], "high")["source"], name)
+
+    def test_sebi_and_rfc822_dates_parse_accurately(self):
+        from xml.etree import ElementTree as ET
+        item = lambda d: ET.fromstring(f"<item><pubDate>{d}</pubDate></item>")
+        sebi = self.fs.parse_date(item("24 Dec, 2026 +0530"))
+        self.assertEqual(sebi.isoformat(), "2026-12-24T00:00:00+05:30")
+        rfc = self.fs.parse_date(item("Thu, 24 Dec 2026 10:15:30 +0530"))
+        self.assertEqual(rfc.isoformat(), "2026-12-24T10:15:30+05:30")
+        self.assertEqual(self.fs.parse_date(item("Thu, 24 Dec 2026 04:45:30 GMT")).isoformat(), "2026-12-24T04:45:30+00:00")
+        self.assertIsNone(self.fs.parse_date(item("not a date")))
+
+    def test_password_protected_titles_are_skipped(self):
+        self.assertTrue(self.fs.is_paywalled_title("Protected: NCLT order on resolution plan"))
+        self.assertTrue(self.fs.is_paywalled_title("  protected: lower case"))
+        self.assertFalse(self.fs.is_paywalled_title("NCLAT upholds resolution plan; protected creditors unaffected"))
 
     def test_direct_regulator_feeds_come_before_google_news_in_legal(self):
         legal = [e[0] for e in self.fs.FEEDS if e[1] == "legal"]
-        first_gn = min(i for i, u in enumerate(legal) if "news.google" in u)
-        for host in ("rbi.org.in/pressreleases", "sebi.gov.in", "indiacorplaw.in", "spicyip.com"):
+        first_gn = min(i for i, u in enumerate(legal) if "news.google" in u and "q=site:barandbench" not in u and "q=site:spicyip" not in u)
+        for host in ("rbi.org.in/pressreleases", "sebi.gov.in", "indiacorplaw.in", "verdictum.in", "ibclaw.in"):
             self.assertLess(next(i for i, u in enumerate(legal) if host in u), first_gn, host)
 
     def test_regulator_feeds_cannot_fill_the_legal_section_alone(self):
