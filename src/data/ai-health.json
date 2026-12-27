@@ -1,23 +1,32 @@
 {
-  "updatedAt": "2026-12-27T06:17:56+00:00",
-  "stories": 64,
+  "updatedAt": "2026-12-27T12:50:45+00:00",
+  "stories": 92,
   "notes": {
-    "reused": 44,
-    "native_note": 0,
-    "ai_note": 12,
+    "reused": 29,
+    "native_note": 12,
+    "ai_note": 43,
     "stale": 0,
     "extract": 0,
     "no_note": 0
   },
   "providers": {
-    "groq": {
-      "answered": 12,
+    "gemini": {
+      "answered": 1,
       "rejected": 0,
       "minorFlaws": 0,
       "errors": 0,
       "dead": null,
       "lastError": null,
-      "lastAnsweredAt": "2026-12-27T06:17:56+00:00"
+      "lastAnsweredAt": "2026-12-27T12:50:45+00:00"
+    },
+    "groq": {
+      "answered": 43,
+      "rejected": 1,
+      "minorFlaws": 0,
+      "errors": 0,
+      "dead": null,
+      "lastError": null,
+      "lastAnsweredAt": "2026-12-27T12:50:45+00:00"
     }
   }
 }
