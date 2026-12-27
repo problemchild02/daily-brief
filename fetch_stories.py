@@ -27,6 +27,7 @@ from html import unescape
 
 import analysis_engine as ae   # native (zero-token) summary / facts / why-it-matters
 import story_threads as threads   # daily archive + "Previously…" trails (zero tokens)
+import walk_brief                  # spoken-sentence "walk brief" for the audio listen (zero tokens)
 
 DEBUG_MODE = "--debug" in sys.argv
 
@@ -51,19 +52,44 @@ FEEDS = [
     # cap after these direct sources have had their turn — previously they were
     # listed first and were crowding LiveLaw/Bar & Bench/etc. out of the section
     # entirely on runs where Google News alone returned 8+ items.
+    # The optional 5th element caps how many stories one feed may contribute, so no single
+    # source (or the regulator feeds as a group) crowds the courts out of a section.
     ("https://www.livelaw.in/rss/top-stories",
-     "legal", ["courts", "litigation", "India"], "high"),
+     "legal", ["courts", "litigation", "India"], "high", 3),
     ("https://www.barandbench.com/feed",
-     "legal", ["bar-and-bench", "India"], "high"),
+     "legal", ["bar-and-bench", "India"], "high", 2),
+    # Official regulator feeds — verified live 2026-12-27. Tagged "official" (the Legal page's
+    # "Official" chip reads that tag). Direct publisher feeds, so og:image scraping works.
+    ("https://rbi.org.in/pressreleases_rss.xml",
+     "legal", ["RBI", "banking", "regulatory", "official", "India"], "high", 2),
+    ("https://rbi.org.in/notifications_rss.xml",
+     "legal", ["RBI", "circular", "regulatory", "official", "India"], "high", 1),
+    ("https://www.sebi.gov.in/sebirss.xml",
+     "legal", ["SEBI", "securities", "regulatory", "official", "India"], "high", 2),
+    ("https://indiacorplaw.in/feed/",
+     "legal", ["IndiaCorpLaw", "corporate", "M&A", "India"], "high", 1),
+    ("https://spicyip.com/feed/",
+     "legal", ["SpicyIP", "IP", "tech", "India"], "medium", 1),
     # SCC Online latest
     ("https://www.scconline.com/blog/feed/",
-     "legal", ["SCC", "India", "courts"], "medium"),
+     "legal", ["SCC", "India", "courts"], "medium", 1),
     # NDTV Law — extra fallback
     ("https://feeds.feedburner.com/ndtvnews-law",
      "legal", ["NDTV", "law", "India"], "low"),
     # The Print — law & policy
     ("https://theprint.in/category/judiciary/feed/",
-     "legal", ["the-print", "judiciary", "India"], "medium"),
+     "legal", ["the-print", "judiciary", "India"], "medium", 1),
+    # Google News (India edition) for regulators with no usable RSS of their own — breadth
+    # after the direct feeds. All verified live 2026-12-27. The income-tax portal's own feeds
+    # fail TLS verification and prsindia.org/rss.xml is a 404, so neither is used.
+    ("https://news.google.com/rss/search?q=IBBI+OR+NCLT+OR+NCLAT+insolvency+India&hl=en&gl=IN&ceid=IN:en",
+     "legal", ["IBBI", "NCLT", "insolvency", "regulatory", "google-news"], "medium", 1),
+    ("https://news.google.com/rss/search?q=%22Competition+Commission+of+India%22+CCI+order+OR+merger&hl=en&gl=IN&ceid=IN:en",
+     "legal", ["CCI", "competition", "regulatory", "google-news"], "medium", 1),
+    ("https://news.google.com/rss/search?q=MCA+%22Ministry+of+Corporate+Affairs%22+notification+OR+circular&hl=en&gl=IN&ceid=IN:en",
+     "legal", ["MCA", "companies-act", "regulatory", "google-news"], "medium", 1),
+    ("https://news.google.com/rss/search?q=site:prsindia.org+OR+site:egazette.gov.in+Bill+OR+Act+OR+Rules&hl=en&gl=IN&ceid=IN:en",
+     "legal", ["PRS", "eGazette", "legislation", "google-news"], "medium", 1),
     # Google News — works reliably from cloud IPs (US locale avoids geo-mismatch),
     # fills whatever's left of the section after the direct feeds above.
     ("https://news.google.com/rss/search?q=Supreme+Court+India+OR+High+Court+India&hl=en&gl=US&ceid=US:en",
@@ -74,17 +100,26 @@ FEEDS = [
     # ── Business (general) ────────────────────────────────────────────────────
     # Google News first — US locale works from GitHub Actions cloud IPs
     ("https://news.google.com/rss/search?q=India+business+economy+market&hl=en&gl=US&ceid=US:en",
-     "business", ["business", "India", "google-news"], "high"),
+     "business", ["business", "India", "google-news"], "high", 2),
     ("https://news.google.com/rss/search?q=India+economy+finance+corporate+BSE+NSE&hl=en&gl=US&ceid=US:en",
-     "business", ["business", "India", "google-news"], "medium"),
+     "business", ["business", "India", "google-news"], "medium", 1),
     ("https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms",
-     "business", ["markets", "India"], "high"),
+     "business", ["markets", "India"], "high", 2),
     ("https://economictimes.indiatimes.com/industry/rssfeeds/13352306.cms",
-     "business", ["industry", "India"], "medium"),
+     "business", ["industry", "India"], "medium", 1),
+    # Tax / indirect-tax / labour / sectoral regulators (Google News India, verified live 2026-12-27)
+    ("https://news.google.com/rss/search?q=CBIC+OR+GST+Council+notification+OR+circular+India&hl=en&gl=IN&ceid=IN:en",
+     "business", ["CBIC", "GST", "tax", "regulatory", "google-news"], "medium", 1),
+    ("https://news.google.com/rss/search?q=CBDT+OR+%22Income+Tax%22+circular+OR+notification+India&hl=en&gl=IN&ceid=IN:en",
+     "business", ["CBDT", "income-tax", "regulatory", "google-news"], "medium", 1),
+    ("https://news.google.com/rss/search?q=%22Labour+Codes%22+OR+EPFO+India+notification+OR+rules&hl=en&gl=IN&ceid=IN:en",
+     "business", ["labour-codes", "EPFO", "regulatory", "google-news"], "medium", 1),
+    ("https://news.google.com/rss/search?q=TRAI+OR+IRDAI+OR+IFSCA+circular+OR+regulation+India&hl=en&gl=IN&ceid=IN:en",
+     "business", ["TRAI", "IRDAI", "IFSCA", "regulatory", "google-news"], "medium", 1),
     ("https://www.thehindubusinessline.com/feeder/default.rss",
-     "business", ["business-line", "India"], "medium"),
+     "business", ["business-line", "India"], "medium", 1),
     ("https://www.business-standard.com/rss/home_page_top_stories.rss",
-     "business", ["business-standard", "India"], "medium"),
+     "business", ["business-standard", "India"], "medium", 1),
     # Mint top stories
     ("https://www.livemint.com/rss/companies",
      "business", ["mint", "India"], "medium"),
@@ -103,9 +138,11 @@ FEEDS = [
 
     # ── Retail (broader) ──────────────────────────────────────────────────────
     ("https://news.google.com/rss/search?q=India+retail+FMCG+ecommerce+consumer&hl=en&gl=US&ceid=US:en",
-     "retail", ["retail", "India", "google-news"], "high"),
+     "retail", ["retail", "India", "google-news"], "high", 3),
     ("https://retail.economictimes.indiatimes.com/rss/topstories",
-     "retail", ["retail", "India"], "high"),
+     "retail", ["retail", "India"], "high", 3),
+    ("https://news.google.com/rss/search?q=CCPA+%22consumer+protection%22+OR+%22dark+pattern%22+India&hl=en&gl=IN&ceid=IN:en",
+     "retail", ["CCPA", "consumer", "dark-patterns", "regulatory", "google-news"], "medium", 2),
     ("https://www.thehindubusinessline.com/feeder/default.rss",
      "retail", ["business-line", "retail"], "low"),
     # Livemint retail
@@ -115,11 +152,18 @@ FEEDS = [
     # ── Tech ──────────────────────────────────────────────────────────────────
     # India-focused: startup, policy, regulation (DPDP, MeitY, fintech)
     ("https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms",
-     "tech", ["ET-tech", "India-tech"], "high"),
-    ("https://news.google.com/rss/search?q=India+tech+DPDP+MeitY+startup+AI+regulation&hl=en&gl=US&ceid=US:en",
-     "tech", ["India-tech", "DPDP", "MeitY", "google-news"], "high"),
+     "tech", ["ET-tech", "India-tech"], "high", 3),
     ("https://www.medianama.com/feed/",
-     "tech", ["medianama", "India-tech-policy"], "high"),
+     "tech", ["medianama", "India-tech-policy"], "high", 3),
+    ("https://news.google.com/rss/search?q=India+tech+DPDP+MeitY+startup+AI+regulation&hl=en&gl=US&ceid=US:en",
+     "tech", ["India-tech", "DPDP", "MeitY", "google-news"], "high", 1),
+    # Data / AI / cyber regulators (Google News India, verified live 2026-12-27)
+    ("https://news.google.com/rss/search?q=MeitY+OR+DPDP+OR+DPBI+OR+%22India+AI+Governance%22&hl=en&gl=IN&ceid=IN:en",
+     "tech", ["MeitY", "DPDP", "DPBI", "regulatory", "google-news"], "high", 2),
+    ("https://news.google.com/rss/search?q=India+%22AI+regulation%22+OR+%22synthetic+media%22+OR+%22IT+Rules%22+deepfake&hl=en&gl=IN&ceid=IN:en",
+     "tech", ["AI-law", "synthetic-media", "IT-Rules", "regulatory", "google-news"], "high", 2),
+    ("https://news.google.com/rss/search?q=CERT-In+advisory+OR+directive+cybersecurity+India&hl=en&gl=IN&ceid=IN:en",
+     "tech", ["CERT-In", "cybersecurity", "regulatory", "google-news"], "medium", 2),
     ("https://inc42.com/feed/",
      "tech", ["inc42", "India-startup"], "medium"),
     ("https://yourstory.com/feed",
@@ -205,13 +249,21 @@ CONTEXT_TEMPLATES = {
     "opinion":  "Editorial perspective — useful for understanding the direction of regulatory discourse and anticipating legislative or policy shifts.",
 }
 
-MAX_PER_SECTION  = 8    # max stories kept per section
+MAX_PER_SECTION  = 8    # max stories kept per section (default)
+# Sections that carry the regulator feeds get more room; per-feed limits (5th element of a FEEDS
+# entry) keep any one source from using it up. The paper paginates by measurement, so a longer
+# section just means another page.
+SECTION_CAPS     = {"legal": 18, "business": 12, "tech": 14}
 MAX_AGE_HOURS    = 240  # 10 days — survives long weekends, holidays, feed outages
 FEED_TIMEOUT_SEC = 20   # per-feed HTTP timeout
 FEED_DELAY_SEC   = 0.3  # pause between feed fetches
 FEED_RETRIES     = 2    # number of retry attempts on network errors
 FALLBACK_FILE    = "stories.fallback.json"  # used if 0 stories fetched
 IST = timezone(timedelta(hours=5, minutes=30))
+
+
+def section_cap(section):
+    return SECTION_CAPS.get(section, MAX_PER_SECTION)
 
 # Keywords that mark a Business-feed story as also Reliance-relevant
 RELIANCE_KEYWORDS = [
@@ -221,6 +273,11 @@ RELIANCE_KEYWORDS = [
 ]
 
 SOURCE_MAP = {
+    "rbi.org.in/notifications": "RBI Notification",
+    "rbi.org.in":            "RBI",
+    "sebi.gov.in":           "SEBI",
+    "indiacorplaw":          "IndiaCorpLaw",
+    "spicyip":               "SpicyIP",
     "livelaw":               "Live Law",
     "barandbench":           "Bar & Bench",
     "scconline":             "SCC Online",
@@ -342,6 +399,14 @@ _JUNK_HEADLINE_RE = re.compile(
     r"memorial day sale|best .* deals? .*(weekend|today)|"
     r"\d+ deals? (we recommend|under \$))",
     re.IGNORECASE,
+)
+
+# Routine treasury / recovery / statistical notices that the RBI and SEBI feeds carry among the
+# rulings and circulars a lawyer wants. Applied only to feeds tagged "official".
+_OFFICIAL_NOISE_RE = re.compile(
+    r"(?i)\b(auction of|weekly statistical supplement|rbi bulletin|reserve money and money supply|fortnight ended|treasury bills?|money market operations?|"
+    r"remittance advice|demand notice|recovery certificate|attachment (and|of)|ways and means|"
+    r"result of (the )?auction|sale of (government )?securities)\b"
 )
 
 def is_junk_headline(headline):
@@ -1355,8 +1420,9 @@ def build_stories():
     feeds_ok   = 0
     feeds_fail = 0
 
-    for (feed_url, primary_section, tags, priority) in FEEDS:
-        if len(sections[primary_section]) >= MAX_PER_SECTION:
+    for (feed_url, primary_section, tags, priority, *_limit) in FEEDS:
+        feed_limit = _limit[0] if _limit else None
+        if len(sections[primary_section]) >= section_cap(primary_section):
             print(f"  [{primary_section:>10}] SKIP (section full) {feed_url}", file=sys.stderr)
             continue
 
@@ -1389,7 +1455,9 @@ def build_stories():
         items_accepted = 0
 
         for item in items:
-            if len(sections[primary_section]) >= MAX_PER_SECTION:
+            if len(sections[primary_section]) >= section_cap(primary_section):
+                break
+            if feed_limit is not None and items_accepted >= feed_limit:
                 break
 
             link_el = item.find("link")
@@ -1427,6 +1495,8 @@ def build_stories():
                 continue
 
             if is_junk_headline(headline):
+                continue
+            if "official" in tags and _OFFICIAL_NOISE_RE.search(headline):
                 continue
 
             desc_el = item.find("description")
@@ -1485,7 +1555,7 @@ def build_stories():
                 if primary_section == "business" and is_reliance_story(headline, summary):
                     rel_url_key = url + "::reliance"
                     if (
-                        len(sections["reliance"]) < MAX_PER_SECTION
+                        len(sections["reliance"]) < section_cap("reliance")
                         and rel_url_key not in seen
                     ):
                         rel_tags = list(dict.fromkeys(["reliance", "RIL"] + tags))
@@ -1501,7 +1571,7 @@ def build_stories():
                 if primary_section == "reliance":
                     biz_url_key = url + "::business"
                     if (
-                        len(sections["business"]) < MAX_PER_SECTION
+                        len(sections["business"]) < section_cap("business")
                         and biz_url_key not in seen
                     ):
                         biz_tags = list(dict.fromkeys(["reliance", "business"] + tags))
@@ -1640,6 +1710,13 @@ if __name__ == "__main__":
 
     print(f"\nWrote stories.json  ({total} stories) ✓", file=sys.stderr)
     print(f"Wrote {FALLBACK_FILE} ✓  (fallback updated)", file=sys.stderr)
+
+    # The audio walk brief — another extra that must never cost the refresh its stories.
+    try:
+        wb = walk_brief.write([s for sec in data["sections"].values() for s in sec])
+        print(f"Walk brief: {wb['count']} stories, ~{wb['estimatedMinutes']} min spoken ✓", file=sys.stderr)
+    except Exception as e:
+        print(f"! walk brief skipped: {e}", file=sys.stderr)
 
     # Archive today's edition and thread it against the earlier ones. Strictly an extra:
     # a failure here must never cost the refresh its stories.

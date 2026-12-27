@@ -1,8 +1,9 @@
 import { Link } from 'react-router-dom'
-import { Bookmark, BookmarkCheck, ExternalLink } from 'lucide-react'
+import { Bookmark, BookmarkCheck, Download, ExternalLink, ShieldCheck } from 'lucide-react'
 import { CATEGORIES } from '../lib/categories'
 import { useAppContext } from '../contexts/AppContext'
 import type { BookmarkMeta } from '../hooks/useBookmarks'
+import { downloadMarkdown } from '../lib/exportMarkdown'
 
 const BUCKETS = ['Today', 'This week', 'Earlier this month', 'Older'] as const
 type Bucket = (typeof BUCKETS)[number]
@@ -48,10 +49,31 @@ export function SavedPage() {
           Saved
         </h1>
         {bookmarksList.length > 0 && (
-          <p className="text-[13px] text-ink-3 mt-1" style={{ fontFamily: 'var(--font-sans)' }}>
-            {bookmarksList.length} {bookmarksList.length === 1 ? 'story' : 'stories'} bookmarked
-          </p>
+          <div className="mt-1 flex flex-wrap items-center justify-between gap-3">
+            <p className="text-[13px] text-ink-3" style={{ fontFamily: 'var(--font-sans)' }}>
+              {bookmarksList.length} {bookmarksList.length === 1 ? 'story' : 'stories'} bookmarked
+            </p>
+            <button
+              type="button"
+              onClick={() => downloadMarkdown(bookmarksList)}
+              className="inline-flex items-center gap-2 rounded-lg border border-rule bg-surface-2 text-[13px] font-medium text-ink-2 transition-colors hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
+              style={{ minHeight: 44, padding: '0 16px', fontFamily: 'var(--font-sans)' }}
+            >
+              <Download size={15} aria-hidden />
+              Export Markdown
+            </button>
+          </div>
         )}
+        <p
+          className="mt-3 flex items-start gap-2 rounded-lg border border-rule bg-surface-2 text-[13px] leading-relaxed text-ink-2"
+          style={{ padding: '10px 12px', fontFamily: 'var(--font-sans)' }}
+        >
+          <ShieldCheck size={16} className="mt-0.5 shrink-0 text-ink-3" aria-hidden />
+          <span>
+            Saved stories live only in this browser, with no account or login. On a shared or public computer, export them
+            to a Markdown file and clear this browser's site data when you finish.
+          </span>
+        </p>
       </div>
 
       {bookmarksList.length === 0 ? (

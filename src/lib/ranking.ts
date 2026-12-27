@@ -14,6 +14,8 @@ const RETAIL_LENS: Record<string, number> = {
   'Tax & GST': 1.1, 'Securities (SEBI)': 1.0, 'Companies Act & M&A': 0.9, 'Labour & employment': 0.8,
   'Intellectual property': 0.8, 'Telecom & tech regulation': 0.8, 'Constitutional law': 0.6, 'Real estate': 0.5,
   'Insolvency': 0.7, 'Banking & payments (RBI)': 0.8, 'High Courts': 0.5, 'Arbitration': 0.6, 'Criminal law': 0.2,
+  'AI law & synthetic media': 1.2, 'Cybersecurity (CERT-In)': 1.0, 'Insurance (IRDAI)': 0.6, 'GIFT City (IFSCA)': 0.5,
+  'ESG & CSR': 0.5, 'Contracts & indemnity': 0.7,
 }
 const BALANCED_LENS: Record<string, number> = {
   'Supreme Court': 1.4, 'High Courts': 0.8, 'Securities (SEBI)': 1.1, 'Banking & payments (RBI)': 1.1,
@@ -21,6 +23,8 @@ const BALANCED_LENS: Record<string, number> = {
   'FDI & foreign exchange': 1.0, 'Constitutional law': 0.9, 'Arbitration': 0.8, 'Consumer protection': 0.9,
   'Intellectual property': 0.8, 'Labour & employment': 0.8, 'Reliance & Jio': 0.8, 'Retail & e-commerce': 0.6,
   'Telecom & tech regulation': 0.7, 'Real estate': 0.5, 'FMCG & food safety': 0.4, 'Criminal law': 0.4,
+  'AI law & synthetic media': 1.2, 'Cybersecurity (CERT-In)': 1.1, 'Insurance (IRDAI)': 0.9, 'GIFT City (IFSCA)': 0.8,
+  'ESG & CSR': 0.8, 'Contracts & indemnity': 1.0,
 }
 const SECTION_BASE: Record<Lens, Record<CategoryKey, number>> = {
   retail:   { legal: 1.0, reliance: 1.0, retail: 0.8, business: 0.4, tech: 0.2, world: -0.2, sports: -0.6, opinion: 0 },

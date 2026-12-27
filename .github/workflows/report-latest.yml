@@ -31,11 +31,18 @@ jobs:
           KEY: ${{ secrets.KEYSTONE_LATEST_KEY }}
           CENTRAL: https://keystone-central.vercel.app
         run: |
+          # Central answers 503 "Storage is busy, try later." now and then; that is transient, so
+          # retry 5xx / network failures up to 3 times (5s, 10s backoff). A 4xx fails straight away.
           post() {
-            code=$(printf 'x-latest-key: %s\r\n' "$KEY" | curl -sS -o resp.json -w '%{http_code}' --max-time 30 \
-              -X POST "$CENTRAL/api/latest" -H 'content-type: application/json' -H @- --data-binary @"$1")
-            echo "Keystone Central answered $code: $(cat resp.json)"
-            [ "$code" = "200" ] || { echo "::error::Keystone Central did not accept the report ($code)."; exit 1; }
+            for attempt in 1 2 3; do
+              code=$(printf 'x-latest-key: %s\r\n' "$KEY" | curl -sS -o resp.json -w '%{http_code}' --max-time 30 \
+                -X POST "$CENTRAL/api/latest" -H 'content-type: application/json' -H @- --data-binary @"$1") || code=000
+              echo "Keystone Central answered $code (attempt $attempt/3): $(cat resp.json 2>/dev/null)"
+              [ "$code" = "200" ] && return 0
+              case "$code" in 5??|000) [ "$attempt" -lt 3 ] && sleep $((attempt * 5)) || true ;; *) break ;; esac
+            done
+            echo "::error::Keystone Central did not accept the report ($code)."
+            exit 1
           }
           if [ -z "$KEY" ]; then echo "::notice::KEYSTONE_LATEST_KEY is not set, so nothing was reported."; exit 0; fi
           git log -30 --format=%H > shas.txt

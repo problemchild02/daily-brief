@@ -5,6 +5,8 @@ import { SkeletonCard, SkeletonListRow } from '../cards/SkeletonCard'
 import { ListRow } from '../cards/ListRow'
 import { SectionHeader } from './SectionHeader'
 import { useAppContext } from '../../contexts/AppContext'
+import { RegulatorChips } from './RegulatorChips'
+import { filterByChip, type ChipId } from '../../lib/regulator'
 
 interface SectionDeckProps {
   section: CategoryKey
@@ -30,6 +32,11 @@ export function SectionDeck({
     setViewMode(density === 'dense' ? 'list' : 'grid')
   }, [density])
 
+  // Legal & Regulatory only: narrow the longer list to one regulator or topic.
+  const [chip, setChip] = useState<ChipId>('all')
+  const filtered = section === 'legal' ? filterByChip(stories, chip) : stories
+  const chipsShown = section === 'legal' && !loading && stories.length > 0
+
   const isEmpty = !loading && stories.length === 0
 
   return (
@@ -41,6 +48,8 @@ export function SectionDeck({
         viewMode={viewMode}
         onToggleView={() => setViewMode(v => (v === 'grid' ? 'list' : 'grid'))}
       />
+
+      {chipsShown && <RegulatorChips stories={stories} value={chip} onChange={setChip} />}
 
       {loading ? (
         viewMode === 'list' ? (
@@ -77,9 +86,11 @@ export function SectionDeck({
         <p className="font-mono text-step--1 text-ink-3 py-6">
           Nothing new in this section — check back after the next refresh.
         </p>
+      ) : filtered.length === 0 ? (
+        <p className="font-mono text-step--1 text-ink-3 py-6">Nothing under this filter right now.</p>
       ) : viewMode === 'list' ? (
         <div className="flex flex-col">
-          {stories.map(story => (
+          {filtered.map(story => (
             <ListRow
               key={story.id}
               story={story}
@@ -90,7 +101,7 @@ export function SectionDeck({
         </div>
       ) : (
         <div className="grid grid-cols-1 gap-[var(--grid-gap)] md:grid-cols-2">
-          {stories.map((story, idx) => (
+          {filtered.map((story, idx) => (
             <Card
               key={story.id}
               story={story}

@@ -30,6 +30,27 @@ test('topics: recognises the regimes and ignores noise', () => {
   assert.ok(topicsOf(story({ headline: 'Jio Platforms lists', section: 'business' })).includes('Reliance & Jio'))
 })
 
+test('topics: the corporate-law, tech and AI regimes are recognised', () => {
+  const has = (headline: string, topic: string) => topicsOf(story({ headline, section: 'tech' })).includes(topic)
+  assert.ok(has('MeitY drafts rules on deepfake labelling and synthetic media', 'AI law & synthetic media'))
+  assert.ok(has('CERT-In orders incident reporting within six hours', 'Cybersecurity (CERT-In)'))
+  assert.ok(has('IRDAI eases norms for insurers on policyholder claims', 'Insurance (IRDAI)'))
+  assert.ok(has('IFSCA opens GIFT City window for fund managers', 'GIFT City (IFSCA)'))
+  assert.ok(has('SEBI tweaks BRSR disclosures, flags greenwashing', 'ESG & CSR'))
+  assert.ok(has('Court limits indemnity under force majeure clause', 'Contracts & indemnity'))
+  // word-boundaries: "nda" inside another word must not match, nor "csr" inside "csrf"
+  assert.ok(!has('Agenda for the board meeting finalised', 'Contracts & indemnity'))
+  assert.ok(!has('Developers patch CSRF flaw in login form', 'ESG & CSR'))
+})
+
+test('lens: an AI-law story outranks an equal generic one under both lenses', () => {
+  for (const lens of ['retail', 'balanced'] as const) {
+    const ai = scoreStory(story({ headline: 'MeitY notifies AI governance guidelines on deepfakes', section: 'tech' }), ctx({ lens }))
+    const gen = scoreStory(story({ headline: 'Municipal bond issue opens next week', section: 'tech' }), ctx({ lens }))
+    assert.ok(ai.score > gen.score + 0.8, `${lens}: ${ai.score} vs ${gen.score}`)
+  }
+})
+
 test('lens: with the Retail/Reliance emphasis a Reliance story outranks an equal generic one', () => {
   const rel = scoreStory(story({ headline: 'Reliance Retail opens 200 stores', section: 'business' }), ctx())
   const gen = scoreStory(story({ headline: 'Municipal bond issue opens next week', section: 'business' }), ctx())

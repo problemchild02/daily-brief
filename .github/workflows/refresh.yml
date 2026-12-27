@@ -160,6 +160,7 @@ jobs:
           git add stories.json stories.fallback.json fetch-log.txt src/data/meta.json src/data/briefing.json src/data/markets.json
           [ -f src/data/ai-health.json ] && git add src/data/ai-health.json || true
           [ -f src/data/threads.json ] && git add src/data/threads.json || true
+          [ -f src/data/walk-brief.json ] && git add src/data/walk-brief.json || true
           [ -d archive ] && git add archive || true
           git diff --cached --quiet && echo "No changes to commit." || \
             git commit -m "chore: refresh $(date -u '+%Y-%m-%d %H:%M UTC')"
