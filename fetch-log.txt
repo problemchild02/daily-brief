@@ -1,22 +1,21 @@
 Daily Brief — RSS Fetcher
 
-Cutoff: 2026-12-17 18:10 UTC  (MAX_AGE_HOURS=240)
+Cutoff: 2026-12-18 07:10 UTC  (MAX_AGE_HOURS=240)
   [     legal] fetching https://www.livelaw.in/google_feeds.xml
-    OK  (41,904 bytes)
-    + [legal] Rubel Sheikh 'Encounter' Killing: Calcutta High Court Rejects Second Post-Mortem
-    + [legal] J&K&L High Court Encourages Virtual Hearings Tomorrow Amid Inclement Weather; As
-    + [legal] Punjab & Haryana High Court Reserves Order On Govt Plea Challenging MP Amritpal'
-    → 49 items: 3 accepted, 0 too old, 0 no-date
+    OK  (39,262 bytes)
+    + [legal] Lawyers Can't Walk Out Of Court In Anger Or Frustration Over Disagreement With J
+    + [legal] BREAKING: Calcutta High Court Appoints DIG CID To Conduct Probe Into Rubel Sheik
+    + [legal] Supreme Court Stays Madras High Court Order For Removal Of 245 Houses In Chennai
+    → 45 items: 3 accepted, 0 too old, 0 no-date
   [     legal] fetching https://news.google.com/rss/search?q=site:barandbench.com&hl=en&gl=IN&ceid=IN:en
-    OK  (228,555 bytes)
-    + [legal] Calcutta High Court holds Sunday sitting to hear plea for SIT probe into truck d
-    + [legal] Bombay High Court quashes rape on false promise to marry case filed by lawyer ag
+    OK  (227,800 bytes)
+    + [legal] Punjab and Haryana High Court quashes trial court order allowing MP Amritpal Sin
+    + [legal] Truck driver's encounter killing: Calcutta High Court declines to pass orders to
     → 100 items: 2 accepted, 0 too old, 0 no-date
   [     legal] fetching https://rbi.org.in/pressreleases_rss.xml
-    OK  (100,148 bytes)
-    + [legal] Scheme for writing books originally in Hindi on Economics/Banking/Financial subj
-    + [legal] Government Stock - Full Auction Results
-    → 10 items: 2 accepted, 0 too old, 7 no-date
+    OK  (93,104 bytes)
+    + [legal] Overseas Direct Investment for October 2026
+    → 10 items: 1 accepted, 0 too old, 10 no-date
   [     legal] fetching https://rbi.org.in/notifications_rss.xml
     OK  (276,000 bytes)
     + [legal] Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026
@@ -31,21 +30,24 @@ Cutoff: 2026-12-17 18:10 UTC  (MAX_AGE_HOURS=240)
     + [legal] Locked Collateral: Rethinking Pledged Non-Promoter Shares under India’s IPO Lock
     → 10 items: 1 accepted, 0 too old, 0 no-date
   [     legal] fetching https://news.google.com/rss/search?q=site:spicyip.com&hl=en&gl=IN&ceid=IN:en
-    OK  (111,370 bytes)
+    OK  (111,050 bytes)
     + [legal] Can Saregama v. Super Cassettes Correct Copyright’s Musical Missteps?
     → 100 items: 1 accepted, 0 too old, 0 no-date
   [     legal] fetching https://www.scconline.com/blog/feed/
-    OK  (195,845 bytes)
-    + [legal] Delhi High Court: Article 227 not available against NCDRC’s original-jurisdictio
+    OK  (213,474 bytes)
+    + [legal] Khaitan & Co advises Quadria Capital-backed Frontier Investment Holdings on ₹2,8
     → 10 items: 1 accepted, 0 too old, 0 no-date
   [     legal] fetching https://www.verdictum.in/feed
-    OK  (166,597 bytes)
-    + [legal] Apprentice (Law Executive) Vacancy At NHPC Limited
-    + [legal] Calcutta High Court Uses AI To Map Witnesses’ Homes & Illustrate Crime Scene; Up
-    + [legal] Clever Drafting To Evade SARFAESI Bar Impermissible: Calcutta High Court Dismiss
+    OK  (165,827 bytes)
+    + [legal] Computer-Generated Power Of Attorney Without Section 65B Certificate Inadmissibl
+    + [legal] Assessing Patients With Symptoms At Private Clinic Counted As COVID-19 Duty: Bom
+    + [legal] Civil Court Barred From Declaring Lapse Of Land Acquisition Proceedings Under 18
     → 24 items: 3 accepted, 0 too old, 0 no-date
   [     legal] fetching https://ibclaw.in/feed/
-    HTTP 415 — skipping  https://ibclaw.in/feed/
+    OK  (83,426 bytes)
+    + [legal] From debt free comfort to a billion-dollar bet: Sun Pharma’s Acquisition of Orga
+    + [legal] RERA Bulletin – Weekly Case Laws Digest: 21 December to 26 December, 2026
+    → 10 items: 2 accepted, 0 too old, 0 no-date
   [     legal] fetching https://corporate.cyrilamarchandblogs.com/feed/
     OK  (293,774 bytes)
     → 10 items: 0 accepted, 10 too old, 0 no-date
@@ -55,160 +57,154 @@ Cutoff: 2026-12-17 18:10 UTC  (MAX_AGE_HOURS=240)
     + [legal] Proposed Central Motor Vehicles (… Amendment) Rules, 2026: Regulatory Framework 
     → 12 items: 2 accepted, 0 too old, 0 no-date
   [     legal] fetching https://news.google.com/rss/search?q=IBBI+OR+NCLT+OR+NCLAT+insolvency+India&hl=en&gl=IN&ceid=IN:en
-    OK  (179,648 bytes)
-    + [legal] Personal Guarantor Insolvency And Natural Justice: NCLAT Chennai’s Decision In J
-    → 100 items: 1 accepted, 0 too old, 0 no-date
+    HTTP 429 — skipping  https://news.google.com/rss/search?q=IBBI+OR+NCLT+OR+NCLAT+insolvency+India&hl=en&gl=IN&ceid=IN:en
   [     legal] fetching https://news.google.com/rss/search?q=%22Competition+Commission+of+India%22+CCI+order+OR+merger&hl=en&gl=IN&ceid=IN:en
-    OK  (162,089 bytes)
+    OK  (160,924 bytes)
     + [legal] Invoked And Interpreted: The CCI And The Reach Of the Bharti Airtel Defence
     → 100 items: 1 accepted, 0 too old, 0 no-date
   [     legal] fetching https://news.google.com/rss/search?q=MCA+%22Ministry+of+Corporate+Affairs%22+notification+OR+circular&hl=en&gl=IN&ceid=IN:en
-    OK  (142,712 bytes)
+    OK  (143,664 bytes)
     + [legal] Latest Official Updates Under Company Law by the MCA Dept.
     → 100 items: 1 accepted, 0 too old, 0 no-date
   [     legal] fetching https://news.google.com/rss/search?q=site:prsindia.org+OR+site:egazette.gov.in+Bill+OR+Act+OR+Rules&hl=en&gl=IN&ceid=IN:en
-    OK  (112,253 bytes)
+    OK  (111,805 bytes)
     + [legal] The Banking Corporate Governance Reforms Bill, 2026
     → 100 items: 1 accepted, 0 too old, 0 no-date
   [     legal] fetching https://news.google.com/rss/search?q=Supreme+Court+India+OR+High+Court+India&hl=en&gl=US&ceid=US:en
-    OK  (165,975 bytes)
-    + [legal] Supreme Court: Written Request For Video Hearing In Faceless Assessment Cannot B
-    + [legal] A Montana mother died in 2014, leaving an estate for five children; with it stil
+    OK  (160,529 bytes)
+    + [legal] Adalat AI, Nyaay AI: Indian courts have more than 50 million pending cases - can
+    + [legal] Family Law at the Crossroads: Ten Significant Supreme Court Pronouncements of 20
     → 100 items: 2 accepted, 0 too old, 0 no-date
   [     legal] SKIP (section full) https://news.google.com/rss/search?q=India+law+legal+court+judgment&hl=en&gl=US&ceid=US:en
   [  business] fetching https://news.google.com/rss/search?q=India+business+economy+market&hl=en&gl=US&ceid=US:en
-    OK  (144,727 bytes)
-    + [business] Global Business Markets React to Recent Economic Policy Shifts
-    + [business] Spiritual Tourism in India: Market Growth & Business Opportunities
-    → 78 items: 2 accepted, 76 too old, 0 no-date
+    OK  (146,400 bytes)
+    + [business] I’ve watched emerging markets for three decades. India has an edge nobody talks 
+    + [business] India’s creator economy in 2026: The gap between monetised creators and sustaina
+    → 78 items: 2 accepted, 0 too old, 0 no-date
   [  business] fetching https://news.google.com/rss/search?q=India+economy+finance+corporate+BSE+NSE&hl=en&gl=US&ceid=US:en
-    OK  (104,492 bytes)
-    + [business] Top Losers Today - NSE Top Losers Stocks Live, BSE Top Losers Shares Today
-    → 67 items: 1 accepted, 3 too old, 0 no-date
+    OK  (109,163 bytes)
+    + [business] JMG Corporation Cash Flow, Financial Statements
+    → 69 items: 1 accepted, 4 too old, 0 no-date
   [  business] fetching https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms
-    OK  (47,520 bytes)
-    + [business] After a forgettable 2026 for Nifty, 10 ways investors could make money in 2027
-    + [business] Flat market, wild year: The lesson 2026 offers for 2027
+    OK  (48,452 bytes)
+    + [business] Year-end lull, oil risks curb India bond moves
+    ↳ dual-tag [reliance] Year-end lull, oil risks curb India bond moves
+    + [business] IPO mobilisation hits record Rs 1.97 lakh cr in 2026; Rs 3.56 lakh cr in pipelin
+    ↳ dual-tag [reliance] IPO mobilisation hits record Rs 1.97 lakh cr in 2026; Rs 3.56 lakh cr 
     → 50 items: 2 accepted, 0 too old, 0 no-date
   [  business] fetching https://economictimes.indiatimes.com/industry/rssfeeds/13352306.cms
-    OK  (54,688 bytes)
-    + [business] India's oil & gas sector in 2027: The big risks that haven't gone away
+    OK  (55,429 bytes)
+    + [business] Swan Defence to build four more tugs for Denmark's Svitzer
     → 50 items: 1 accepted, 0 too old, 0 no-date
   [  business] fetching https://news.google.com/rss/search?q=CBIC+OR+GST+Council+notification+OR+circular+India&hl=en&gl=IN&ceid=IN:en
-    OK  (105,218 bytes)
+    OK  (105,166 bytes)
     + [business] Latest GST Updates for Taxpayers and Companies (2026)
     → 72 items: 1 accepted, 0 too old, 0 no-date
   [  business] fetching https://news.google.com/rss/search?q=CBDT+OR+%22Income+Tax%22+circular+OR+notification+India&hl=en&gl=IN&ceid=IN:en
-    OK  (155,719 bytes)
-    → 100 items: 0 accepted, 100 too old, 0 no-date
+    HTTP 429 — skipping  https://news.google.com/rss/search?q=CBDT+OR+%22Income+Tax%22+circular+OR+notification+India&hl=en&gl=IN&ceid=IN:en
   [  business] fetching https://news.google.com/rss/search?q=%22Labour+Codes%22+OR+EPFO+India+notification+OR+rules&hl=en&gl=IN&ceid=IN:en
-    OK  (179,751 bytes)
+    OK  (179,006 bytes)
     + [business] EPFO New Rule 2027: Important Changes for Employees and Pensioners
     → 100 items: 1 accepted, 2 too old, 0 no-date
   [  business] fetching https://news.google.com/rss/search?q=TRAI+OR+IRDAI+OR+IFSCA+circular+OR+regulation+India&hl=en&gl=IN&ceid=IN:en
-    OK  (176,114 bytes)
+    OK  (181,600 bytes)
     + [business] Major Principles of Tariff Regulation in India
     → 100 items: 1 accepted, 1 too old, 0 no-date
   [  business] fetching https://www.taxguru.in/feed/
-    HTTP 415 — skipping  https://www.taxguru.in/feed/
+    OK  (110,080 bytes)
+    → 75 items: 0 accepted, 0 too old, 0 no-date
   [  business] fetching https://www.taxscan.in/feed/
-    OK  (41,395 bytes)
-    + [business] CESTAT Upholds Setting Aside of ₹1.29 Crore Penalty on Komatsu India, Holds Inco
-    + [business] Failure to Verify Email Address Used for Notice Service: ITAT Deletes ₹30,000 Pe
-    → 50 items: 2 accepted, 0 too old, 0 no-date
+    HTTP 403 — skipping  https://www.taxscan.in/feed/
   [  business] fetching https://www.thehindubusinessline.com/feeder/default.rss
-    OK  (50,148 bytes)
-    + [business] Ex-Citi banker Pramit Jhaveri onboards Akasa Air as minority investor
+    OK  (46,887 bytes)
+    + [business] India advises citizens in Bangladesh to restrict movement, avoid protest sites a
     → 60 items: 1 accepted, 0 too old, 0 no-date
   [  business] fetching https://www.business-standard.com/rss/home_page_top_stories.rss
-    OK  (13,996 bytes)
-    + [business] Yes Bank board to weigh equity fundraise amid reports of SMBC stake hike
-    → 9 items: 1 accepted, 0 too old, 0 no-date
+    OK  (15,533 bytes)
+    + [business] India urges citizens in Bangladesh to avoid protests amid security concerns
+    → 10 items: 1 accepted, 0 too old, 0 no-date
   [  business] fetching https://www.livemint.com/rss/companies
-    OK  (38,326 bytes)
-    + [business] Saraswat Bank’s digital channels, internet banking on hold amid cyber incident: 
-    → 35 items: 1 accepted, 0 too old, 0 no-date
+    OK  (37,983 bytes)
+    + [business] Healthtech firms are hiring at the top. Growth plans drive leadership changes.
+    + [business] Ultraviolette Automotive in talks with Fundamentum, Catamaran to raise ₹300 cror
+    + [business] Hexaware’s new CEO Vivek Jetley to get $2.4 million in first-year cash pay
+    → 35 items: 3 accepted, 0 too old, 0 no-date
   [  business] SKIP (section full) https://www.indiatoday.in/rss/1206514
   [  reliance] fetching https://news.google.com/rss/search?q=Reliance+Industries+OR+Jio+OR+Mukesh+Ambani&hl=en&gl=US&ceid=US:en
-    OK  (166,318 bytes)
+    OK  (168,848 bytes)
     + [reliance] Ambani’s next ‘Jio moment’ will call for ingenuity
-    + [reliance] Quote of the Day by Mukesh Ambani: 'Even today, we reinvent our business every t
     + [reliance] Indian Billionaire Mukesh Ambani’s Reliance, Partners To Develop Oilfield In Ven
-    + [reliance] In 2021, Indian billionaire Mukesh Ambani’s company paid £57 million for Stoke P
+    + [reliance] Quote of the Day by Mukesh Ambani: 'Even today, we reinvent our business every t
     + [reliance] RIL shareholding: Did you know Mukesh Ambani, Nita Ambani, children own just 0.1
     + [reliance] Reliance in 2027: Can green energy and artificial intelligence unlock the next b
     + [reliance] Mukesh Ambani hands over the reins of Reliance Jio to his son Akash.
-    + [reliance] Mukesh Ambani makes false claim that Reliance Jio has become the world's largest
-    → 100 items: 8 accepted, 60 too old, 0 no-date
+    → 100 items: 6 accepted, 51 too old, 0 no-date
   [  reliance] SKIP (section full) https://retail.economictimes.indiatimes.com/rss/topstories
   [    retail] fetching https://news.google.com/rss/search?q=India+retail+FMCG+ecommerce+consumer&hl=en&gl=US&ceid=US:en
-    OK  (151,080 bytes)
-    → 76 items: 0 accepted, 76 too old, 0 no-date
+    OK  (154,584 bytes)
+    → 77 items: 0 accepted, 77 too old, 0 no-date
   [    retail] fetching https://retail.economictimes.indiatimes.com/rss/topstories
-    OK  (11,261 bytes)
-    + [retail] India's retail sector is chasing 10 pc growth in 2027, but shoppers may have oth
-    + [retail] Phones take 28 per cent Of Flipkart’s AI order value
-    + [retail] Xmaximise wishes: To unlock FTAs, India must rationalise & liberalise its tariff
+    OK  (11,428 bytes)
+    + [retail] India’s consumer economy in 2027: Five shifts set to redefine the sector
+    + [retail] Penfolds bets on India’s luxury wine market, brings approx. Rs 60,000 Grange as 
+    + [retail] Govt to draw up action plan to boost FTA utilisation, plans month-long outreach 
     → 10 items: 3 accepted, 0 too old, 0 no-date
   [    retail] fetching https://news.google.com/rss/search?q=CCPA+%22consumer+protection%22+OR+%22dark+pattern%22+India&hl=en&gl=IN&ceid=IN:en
-    OK  (180,618 bytes)
-    + [retail] Declared dark pattern-free to CCPA, but still using them: 56% of firms fail audi
-    + [retail] India Urges Balance: E-commerce Growth vs. Consumer Protection
-    → 100 items: 2 accepted, 0 too old, 0 no-date
+    HTTP 429 — skipping  https://news.google.com/rss/search?q=CCPA+%22consumer+protection%22+OR+%22dark+pattern%22+India&hl=en&gl=IN&ceid=IN:en
   [    retail] fetching https://www.thehindubusinessline.com/feeder/default.rss
-    OK  (50,148 bytes)
-    + [retail] PM Modi urges states to adopt district-level strategies to leverage FTAs
-    + [retail] Letters to the Editor dated December 27, 2026
-    + [retail] SMBC eyes majority stake in Yes Bank
-    → 60 items: 3 accepted, 0 too old, 0 no-date
+    OK  (46,887 bytes)
+    + [retail] Bangladesh PM Rahman calls all-party meeting as Hasina reaches border
+    + [retail] Housing sales rise 1% to 3.99 lakh units in 2026 across seven major cities
+    + [retail] Saraswat Bank’s digital banking services likely to be restored by Monday evening
+    + [retail] Back-to-back earthquakes hit parts of Assam, Arunachal
+    + [retail] Centre proposes risk-based inspections of port facilities; stevedores seek clari
+    → 60 items: 5 accepted, 0 too old, 0 no-date
   [    retail] SKIP (section full) https://www.livemint.com/rss/industry
   [      tech] fetching https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms
-    OK  (47,026 bytes)
-    + [tech] Buying a laptop above ₹1 lakh? Here’s why Snapdragon deserves your attention
-    + [tech] Masayoshi Son’s $500 billion data centre bet tested by unit IPO pause
-    + [tech] Hackers stole payment data in cyber incident at Italy's Nexi, company blog says
+    OK  (46,740 bytes)
+    + [tech] SK Hynix starts HBM4E chip production as Samsung rivalry intensifies
+    + [tech] France's Mistral says security incident hit sandboxes
+    + [tech] Google rolls out Gemini safeguards to curb cryptography risks
     → 50 items: 3 accepted, 0 too old, 0 no-date
   [      tech] fetching https://www.medianama.com/feed/
-    OK  (90,321 bytes)
+    OK  (94,244 bytes)
+    + [tech] Who is liable for harms caused by AI agents? Here’s what India’s AI consultation
+    + [tech] Rajasthan shuts down over 100 government websites over ransomware threat, affect
     + [tech] MediaNama This Week: Top 10 Stories (19 December – 25 December 2026)
-    + [tech] MeitY’s online harms paper wants platforms to settle complaints first, then stat
-    + [tech] Off the record: How sexually explicit AI deepfakes of Indian celebrities are bei
     → 10 items: 3 accepted, 0 too old, 0 no-date
   [      tech] fetching https://news.google.com/rss/search?q=India+tech+DPDP+MeitY+startup+AI+regulation&hl=en&gl=US&ceid=US:en
-    OK  (78,434 bytes)
-    + [tech] AI That Improves Itself? Why India's Consultation Paper Flags 'Emergent' AI Risk
-    → 50 items: 1 accepted, 22 too old, 0 no-date
+    HTTP 429 — skipping  https://news.google.com/rss/search?q=India+tech+DPDP+MeitY+startup+AI+regulation&hl=en&gl=US&ceid=US:en
   [      tech] fetching https://news.google.com/rss/search?q=MeitY+OR+DPDP+OR+DPBI+OR+%22India+AI+Governance%22&hl=en&gl=IN&ceid=IN:en
-    OK  (181,895 bytes)
-    + [tech] No Remedy, No Autonomy:The Revocability Gap In India’s AI Governance (2026)
-    + [tech] Does India need an AI law? MeitY opens debate on safety, accountability and inno
+    OK  (183,482 bytes)
+    + [tech] DPDP Compliance Without Registered Consent Managers
+    + [tech] MeitY Advances India’s AI Roadmap with Trillion-Parameter Models, CERT-In Expans
     → 100 items: 2 accepted, 0 too old, 0 no-date
   [      tech] fetching https://news.google.com/rss/search?q=India+%22AI+regulation%22+OR+%22synthetic+media%22+OR+%22IT+Rules%22+deepfake&hl=en&gl=IN&ceid=IN:en
-    OK  (132,539 bytes)
+    OK  (131,421 bytes)
     + [tech] AI labels, three-hour takedowns and new deepfake rules: What India's 2026 IT Rul
     + [tech] No AI-Specific Law Yet, But Govt Has New Rules To Fight Deepfakes
-    → 76 items: 2 accepted, 72 too old, 0 no-date
+    → 75 items: 2 accepted, 71 too old, 0 no-date
   [      tech] fetching https://news.google.com/rss/search?q=CERT-In+advisory+OR+directive+cybersecurity+India&hl=en&gl=IN&ceid=IN:en
-    OK  (203,445 bytes)
-    + [tech] Cybersecurity agency CERT-In warns of multiple high-risk vulnerabilities in Appl
-    + [tech] CERT-In flags high-risk vulnerabilities across Apple devices and software
-    → 100 items: 2 accepted, 3 too old, 0 no-date
+    HTTP 429 — skipping  https://news.google.com/rss/search?q=CERT-In+advisory+OR+directive+cybersecurity+India&hl=en&gl=IN&ceid=IN:en
   [      tech] fetching https://inc42.com/feed/
-    OK  (513,329 bytes)
+    OK  (508,665 bytes)
+    + [tech] AI Firms Are Service Providers, Not Intermediaries: Ashwini Vaishnaw
+    + [tech] Axis Bank Joins Growing List Of Indian Banks Hit By Cyberattacks
+    + [tech] The Profit Report Card, India’s AI Epicentre & More…
     + [tech] Indian Startup IPO Tracker 2026
-    → 24 items: 1 accepted, 0 too old, 0 no-date
+    → 24 items: 4 accepted, 0 too old, 0 no-date
   [      tech] SKIP (section full) https://yourstory.com/feed
   [      tech] SKIP (section full) https://techcrunch.com/feed/
   [     world] fetching https://feeds.npr.org/1004/rss.xml
-    OK  (14,666 bytes)
+    OK  (15,133 bytes)
+    + [world] Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips
+    + [world] Indian nun who accused a bishop of rape launches a clothing brand
+    + [world] Lawmakers warn Trump not to attack Cuba as US flexes its muscle
+    + [world] The number of confirmed Ebola cases in Congo tops 14,000, government says
     + [world] Israel kills Hezbollah military chief in major attack in Lebanon
     + [world] Quiz: It's our good news in global health exam! Please, no peeking at your phone
     + [world] Serbia votes in presidential election in the wake of deadly factory blasts
     + [world] Israeli protest against new government turns violent as Eisenkot warns against i
-    + [world] A temporary Secretary-General to lead the U.N. at the start of 2027
-    + [world] Israeli fire kills at least 4 people in Gaza, and other Mideast news
-    + [world] UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage li
-    + [world] Boko Haram attack kills dozens of Chadian soldiers
     → 10 items: 8 accepted, 0 too old, 0 no-date
   [     world] SKIP (section full) https://news.google.com/rss/search?q=India+world+news+international&hl=en&gl=US&ceid=US:en
   [     world] SKIP (section full) https://news.google.com/rss/search?q=world+news+geopolitics&hl=en&gl=US&ceid=US:en
@@ -216,145 +212,195 @@ Cutoff: 2026-12-17 18:10 UTC  (MAX_AGE_HOURS=240)
   [     world] SKIP (section full) https://www.aljazeera.com/xml/rss/all.xml
   [     world] SKIP (section full) https://www.theguardian.com/world/rss
   [    sports] fetching https://news.google.com/rss/search?q=cricket+India+IPL+Test+match&hl=en&gl=US&ceid=US:en
-    OK  (149,001 bytes)
+    OK  (155,605 bytes)
     + [sports] Yashasvi Jaiswal Looks Forward To Testing Himself Against Australia: 'It Will Be
     + [sports] Joe Root Dives Onto Metal Peg During Fielding, Sparks Freak England Injury Scare
+    + [sports] Live Cricket Match Predictions & Win Probability
     + [sports] Jofra Archer Responds To Islamabad United Buzz Amid IPL-PSL Tug Of War
-    → 100 items: 3 accepted, 96 too old, 0 no-date
+    → 100 items: 4 accepted, 95 too old, 0 no-date
   [    sports] fetching https://www.espncricinfo.com/rss/content/story/feeds/0.xml
-    OK  (91,532 bytes)
-    + [sports] Sooryavanshi pips Shanaka as India clinch high-scoring thriller and whitewash Sr
-    + [sports] Bavuma to be assessed after experiencing 'discomfort' in right hand
-    + [sports] Gus Atkinson 75 gives England edge in see-sawing contest
-    + [sports] Markram issues apology after accidentally hitting fan with bat
-    + [sports] Uday Saharan smashes most sixes in an innings in Vijay Hazare Trophy
-    → 100 items: 5 accepted, 0 too old, 0 no-date
+    OK  (91,684 bytes)
+    + [sports] Blundell and Mitchell hit fifties to take New Zealand into the lead
+    + [sports] Sooryavanshi pips Shanaka as India survive sixer shower and whitewash Sri Lanka
+    + [sports] Green and Sams produce starring all-round roles in Sydney Thunder victory
+    + [sports] 'A rollercoaster ride' - Iyer on first year as full-time T20I captain
+    → 100 items: 4 accepted, 0 too old, 0 no-date
   [    sports] SKIP (section full) https://news.google.com/rss/search?q=football+soccer+Premier+League+UEFA+Champions+League&hl=en&gl=IN&ceid=IN:en
   [    sports] SKIP (section full) https://news.google.com/rss/search?q=Indian+Super+League+ISL+Indian+football+soccer&hl=en&gl=US&ceid=US:en
   [    sports] SKIP (section full) https://feeds.bbci.co.uk/sport/football/rss.xml
   [   opinion] fetching https://news.google.com/rss/search?q=India+opinion+editorial+analysis&hl=en&gl=US&ceid=US:en
-    OK  (114,185 bytes)
-    + [opinion] Girish Bharadwaj: The engineer who connected India’s forgotten villages
-    + [opinion] A Bridge That Divides: The Palk Strait Link Between India And Sri Lanka – Analys
-    → 78 items: 2 accepted, 76 too old, 0 no-date
+    HTTP 429 — skipping  https://news.google.com/rss/search?q=India+opinion+editorial+analysis&hl=en&gl=US&ceid=US:en
   [   opinion] fetching https://economictimes.indiatimes.com/opinion/rssfeeds/897228639.cms
-    OK  (53,621 bytes)
+    OK  (53,841 bytes)
+    + [opinion] Eat slowly, silently
+    + [opinion] Desi show, DC remote? Trump's latest plan and AI could expose the fragility of I
     + [opinion] India's AI and online safety rules need clear accountability, not overregulation
     + [opinion] Rang Sari Gulabi Chunariya
     + [opinion] You thought film criticism was a ‘khat khat’ job: Good film writing helps create
     + [opinion] How was your year? Don't ask - the less said about it the better
     + [opinion] Options trading: Each exchange should maintain a minimum number of strikes near 
     + [opinion] Decision Intelligence Advantage: Why India's digital firms must rethink data-led
-    → 50 items: 6 accepted, 0 too old, 0 no-date
+    → 50 items: 8 accepted, 0 too old, 0 no-date
   [   opinion] SKIP (section full) https://www.thehindu.com/opinion/feeder/default.rss
 
-── Page fetch (76 stories, 8 workers) ─────────────────────────────
-   ✗ [     legal] Bombay High Court quashes rape on false promise to marry cas: no og:image/twitter:image tag found
-   ✗ [     legal] Calcutta High Court holds Sunday sitting to hear plea for SI: no og:image/twitter:image tag found
-   ✓ [     legal] Locked Collateral: Rethinking Pledged Non-Promoter Shares un
+── Page fetch (73 stories, 8 workers) ─────────────────────────────
+   ✗ [     legal] Punjab and Haryana High Court quashes trial court order allo: no og:image/twitter:image tag found
+   ✗ [     legal] Truck driver's encounter killing: Calcutta High Court declin: no og:image/twitter:image tag found
    ✗ [     legal] Can Saregama v. Super Cassettes Correct Copyright’s Musical : no og:image/twitter:image tag found
-   ✓ [     legal] Apprentice (Law Executive) Vacancy At NHPC Limited
-   ✗ [     legal] Exemption Order in the matter of Naga Dhunseri Group Limited: no og:image/twitter:image tag found
+   ✓ [     legal] Locked Collateral: Rethinking Pledged Non-Promoter Shares un
    ✗ [     legal] Final Order in respect of Mr. Jyotiranjan Panda in the matte: no og:image/twitter:image tag found
-   ✓ [     legal] Calcutta High Court Uses AI To Map Witnesses’ Homes & Illust
-   ✗ [     legal] Personal Guarantor Insolvency And Natural Justice: NCLAT Che: no og:image/twitter:image tag found
-   ✗ [     legal] Scheme for writing books originally in Hindi on Economics/Ba: no og:image/twitter:image tag found
+   ✗ [     legal] Exemption Order in the matter of Naga Dhunseri Group Limited: no og:image/twitter:image tag found
+   ✓ [     legal] Computer-Generated Power Of Attorney Without Section 65B Cer
+   ✗ [     legal] Reserve Bank of India (Payment Systems – Miscellaneous) Dire: no og:image/twitter:image tag found
+   ✓ [     legal] Assessing Patients With Symptoms At Private Clinic Counted A
+   ✗ [     legal] Overseas Direct Investment for October 2026: no og:image/twitter:image tag found
+   ✓ [     legal] Khaitan & Co advises Quadria Capital-backed Frontier Investm
    ✗ [     legal] Invoked And Interpreted: The CCI And The Reach Of the Bharti: no og:image/twitter:image tag found
-   ✗ [     legal] Government Stock - Full Auction Results: no og:image/twitter:image tag found
+   ✓ [     legal] Civil Court Barred From Declaring Lapse Of Land Acquisition 
    ✗ [     legal] Latest Official Updates Under Company Law by the MCA Dept.: no og:image/twitter:image tag found
    ✗ [     legal] The Banking Corporate Governance Reforms Bill, 2026: no og:image/twitter:image tag found
-   ✓ [     legal] Clever Drafting To Evade SARFAESI Bar Impermissible: Calcutt
-   ✗ [     legal] A Montana mother died in 2014, leaving an estate for five ch: no og:image/twitter:image tag found
-   ✗ [  business] Global Business Markets React to Recent Economic Policy Shif: no og:image/twitter:image tag found
-   ✗ [     legal] Supreme Court: Written Request For Video Hearing In Faceless: no og:image/twitter:image tag found
-   ✗ [     legal] Reserve Bank of India (Payment Systems – Miscellaneous) Dire: no og:image/twitter:image tag found
-   ✗ [  business] Spiritual Tourism in India: Market Growth & Business Opportu: no og:image/twitter:image tag found
-   ✗ [  business] Top Losers Today - NSE Top Losers Stocks Live, BSE Top Loser: no og:image/twitter:image tag found
-   ✗ [  business] EPFO New Rule 2027: Important Changes for Employees and Pens: no og:image/twitter:image tag found
+   ✗ [     legal] Adalat AI, Nyaay AI: Indian courts have more than 50 million: no og:image/twitter:image tag found
+   ✗ [     legal] Family Law at the Crossroads: Ten Significant Supreme Court : no og:image/twitter:image tag found
+   ✗ [  business] I’ve watched emerging markets for three decades. India has a: no og:image/twitter:image tag found
+   ✗ [  business] India’s creator economy in 2026: The gap between monetised c: no og:image/twitter:image tag found
+   ✗ [  business] JMG Corporation Cash Flow, Financial Statements: no og:image/twitter:image tag found
    ✗ [  business] Latest GST Updates for Taxpayers and Companies (2026): no og:image/twitter:image tag found
    ✗ [  business] Major Principles of Tariff Regulation in India: no og:image/twitter:image tag found
-   ✓ [  business] CESTAT Upholds Setting Aside of ₹1.29 Crore Penalty on Komat
-   ✓ [  business] Failure to Verify Email Address Used for Notice Service: ITA
-   ✓ [     legal] Delhi High Court: Article 227 not available against NCDRC’s 
+   ✗ [  business] EPFO New Rule 2027: Important Changes for Employees and Pens: no og:image/twitter:image tag found
+   ✓ [  business] India urges citizens in Bangladesh to avoid protests amid se
+   ✓ [     legal] RERA Bulletin – Weekly Case Laws Digest: 21 December to 26 D
+   ✓ [     legal] From debt free comfort to a billion-dollar bet: Sun Pharma’s
    ✗ [  reliance] Ambani’s next ‘Jio moment’ will call for ingenuity: no og:image/twitter:image tag found
-   ✗ [  reliance] In 2021, Indian billionaire Mukesh Ambani’s company paid £57: no og:image/twitter:image tag found
    ✗ [  reliance] Quote of the Day by Mukesh Ambani: 'Even today, we reinvent : no og:image/twitter:image tag found
-   ✓ [  business] Yes Bank board to weigh equity fundraise amid reports of SMB
+   ✗ [  reliance] Indian Billionaire Mukesh Ambani’s Reliance, Partners To Dev: HTTP 429
+   ✓ [     legal] Responsible AI in Finance: Understanding the RBI’s RAAI Guid
    ✗ [  reliance] RIL shareholding: Did you know Mukesh Ambani, Nita Ambani, c: no og:image/twitter:image tag found
-   ✗ [  reliance] Indian Billionaire Mukesh Ambani’s Reliance, Partners To Dev: no og:image/twitter:image tag found
    ✗ [  reliance] Reliance in 2027: Can green energy and artificial intelligen: no og:image/twitter:image tag found
    ✗ [  reliance] Mukesh Ambani hands over the reins of Reliance Jio to his so: no og:image/twitter:image tag found
-   ✗ [  reliance] Mukesh Ambani makes false claim that Reliance Jio has become: no og:image/twitter:image tag found
-   ✓ [    retail] Letters to the Editor dated December 27, 2026
-   ✗ [    retail] Declared dark pattern-free to CCPA, but still using them: 56: no og:image/twitter:image tag found
-   ✗ [    retail] India Urges Balance: E-commerce Growth vs. Consumer Protecti: no og:image/twitter:image tag found
-   ✗ [      tech] AI That Improves Itself? Why India's Consultation Paper Flag: no og:image/twitter:image tag found
-   ✗ [      tech] Does India need an AI law? MeitY opens debate on safety, acc: no og:image/twitter:image tag found
-   ✗ [      tech] No Remedy, No Autonomy:The Revocability Gap In India’s AI Go: no og:image/twitter:image tag found
+   ✓ [      tech] Rajasthan shuts down over 100 government websites over ranso
+   ✓ [     legal] Proposed Central Motor Vehicles (… Amendment) Rules, 2026: R
+   ✗ [      tech] DPDP Compliance Without Registered Consent Managers: no og:image/twitter:image tag found
+   ✗ [      tech] MeitY Advances India’s AI Roadmap with Trillion-Parameter Mo: no og:image/twitter:image tag found
    ✗ [      tech] AI labels, three-hour takedowns and new deepfake rules: What: no og:image/twitter:image tag found
    ✗ [      tech] No AI-Specific Law Yet, But Govt Has New Rules To Fight Deep: no og:image/twitter:image tag found
-   ✗ [      tech] Cybersecurity agency CERT-In warns of multiple high-risk vul: no og:image/twitter:image tag found
-   ✗ [      tech] CERT-In flags high-risk vulnerabilities across Apple devices: no og:image/twitter:image tag found
-   ✓ [     legal] Proposed Central Motor Vehicles (… Amendment) Rules, 2026: R
+   ✓ [     world] Singapore charges Megaspeed over alleged illegal transfers o
+   ✓ [     world] Indian nun who accused a bishop of rape launches a clothing 
+   ✓ [     world] The number of confirmed Ebola cases in Congo tops 14,000, go
+   ✓ [     world] Lawmakers warn Trump not to attack Cuba as US flexes its mus
    ✓ [     world] Israel kills Hezbollah military chief in major attack in Leb
-   ✓ [     legal] Responsible AI in Finance: Understanding the RBI’s RAAI Guid
-   ✓ [     world] Serbia votes in presidential election in the wake of deadly 
    ✓ [     world] Quiz: It's our good news in global health exam! Please, no p
+   ✓ [     world] Serbia votes in presidential election in the wake of deadly 
+   ✓ [      tech] MediaNama This Week: Top 10 Stories (19 December – 25 Decemb
    ✓ [     world] Israeli protest against new government turns violent as Eise
-   ✓ [     world] A temporary Secretary-General to lead the U.N. at the start 
-   ✓ [     world] Israeli fire kills at least 4 people in Gaza, and other Mide
-   ✓ [     world] UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, 
-   ✓ [     world] Boko Haram attack kills dozens of Chadian soldiers
+   ✓ [      tech] Who is liable for harms caused by AI agents? Here’s what Ind
    ✗ [    sports] Yashasvi Jaiswal Looks Forward To Testing Himself Against Au: no og:image/twitter:image tag found
    ✗ [    sports] Joe Root Dives Onto Metal Peg During Fielding, Sparks Freak : no og:image/twitter:image tag found
    ✗ [    sports] Jofra Archer Responds To Islamabad United Buzz Amid IPL-PSL : no og:image/twitter:image tag found
-   ✓ [      tech] Off the record: How sexually explicit AI deepfakes of Indian
-   ✓ [      tech] MeitY’s online harms paper wants platforms to settle complai
-   ✗ [   opinion] Girish Bharadwaj: The engineer who connected India’s forgott: no og:image/twitter:image tag found
-   ✗ [   opinion] A Bridge That Divides: The Palk Strait Link Between India An: no og:image/twitter:image tag found
-   ✓ [      tech] MediaNama This Week: Top 10 Stories (19 December – 25 Decemb
-   images: 22 found, 42 not found  |  page text: 21 stories
+   ✗ [    sports] Live Cricket Match Predictions & Win Probability: HTTP 429
+   images: 21 found, 32 not found  |  page text: 28 stories
 
-── AI notes (19 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
-   ✓ [groq] Rubel Sheikh 'Encounter' Killing: Calcutta High Court Reject
-   ✓ [groq] J&K&L High Court Encourages Virtual Hearings Tomorrow Amid I
-   ✓ [groq] Punjab & Haryana High Court Reserves Order On Govt Plea Chal
-   ✓ [groq] Calcutta High Court holds Sunday sitting to hear plea for SI
-   ✓ [groq] Supreme Court: Written Request For Video Hearing In Faceless
-   ~ [groq] A Montana mother died in 2014, leaving an estate for five ch  (names no court, regulator or statute)
-   ✓ [gemini] A Montana mother died in 2014, leaving an estate for five ch
-   ✓ [groq] Mukesh Ambani makes false claim that Reliance Jio has become
-   ✓ [groq] Apprentice (Law Executive) Vacancy At NHPC Limited
-   ✓ [groq] Global Business Markets React to Recent Economic Policy Shif
-   ✓ [groq] No Remedy, No Autonomy:The Revocability Gap In India’s AI Go
-   ✓ [groq] Israel kills Hezbollah military chief in major attack in Leb
-   ✓ [groq] Ex-Citi banker Pramit Jhaveri onboards Akasa Air as minority
+── AI notes (49 stories without a native/reused brief; providers: anthropic, gemini, openai, github, groq; cap 80 calls) ──
+   ✓ [groq] Lawyers Can't Walk Out Of Court In Anger Or Frustration Over
+   ✓ [groq] BREAKING: Calcutta High Court Appoints DIG CID To Conduct Pr
+   ✓ [groq] Supreme Court Stays Madras High Court Order For Removal Of 2
+   ✓ [groq] Punjab and Haryana High Court quashes trial court order allo
+   ✓ [groq] Truck driver's encounter killing: Calcutta High Court declin
+   ✓ [groq] Adalat AI, Nyaay AI: Indian courts have more than 50 million
+   ✓ [groq] Family Law at the Crossroads: Ten Significant Supreme Court 
+   ✓ [groq] Year-end lull, oil risks curb India bond moves
+   ✓ [groq] IPO mobilisation hits record Rs 1.97 lakh cr in 2026; Rs 3.5
+   ✓ [groq] Khaitan & Co advises Quadria Capital-backed Frontier Investm
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Yes Bank board to weigh equity fundraise amid reports of SMB
+   ✓ [groq] Computer-Generated Power Of Attorney Without Section 65B Cer
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Saraswat Bank’s digital channels, internet banking on hold a
+   ✓ [groq] Assessing Patients With Symptoms At Private Clinic Counted A
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] PM Modi urges states to adopt district-level strategies to l
+   ✓ [groq] Civil Court Barred From Declaring Lapse Of Land Acquisition 
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Letters to the Editor dated December 27, 2026
+   ✓ [groq] From debt free comfort to a billion-dollar bet: Sun Pharma’s
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] SMBC eyes majority stake in Yes Bank
+   ✓ [groq] RERA Bulletin – Weekly Case Laws Digest: 21 December to 26 D
       [groq] rate limited; waiting 6s then retrying
-   ✓ [groq] Indian Startup IPO Tracker 2026
+   ✓ [groq] I’ve watched emerging markets for three decades. India has a
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] India’s creator economy in 2026: The gap between monetised c
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Year-end lull, oil risks curb India bond moves
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] IPO mobilisation hits record Rs 1.97 lakh cr in 2026; Rs 3.5
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] India’s consumer economy in 2027: Five shifts set to redefin
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Penfolds bets on India’s luxury wine market, brings approx. 
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Govt to draw up action plan to boost FTA utilisation, plans 
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] SK Hynix starts HBM4E chip production as Samsung rivalry int
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] France's Mistral says security incident hit sandboxes
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Google rolls out Gemini safeguards to curb cryptography risk
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Who is liable for harms caused by AI agents? Here’s what Ind
+      [groq] rate limited; waiting 6s then retrying
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Rajasthan shuts down over 100 government websites over ranso
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Singapore charges Megaspeed over alleged illegal transfers o
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Indian nun who accused a bishop of rape launches a clothing 
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Lawmakers warn Trump not to attack Cuba as US flexes its mus
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] The number of confirmed Ebola cases in Congo tops 14,000, go
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] JMG Corporation Cash Flow, Financial Statements
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Swan Defence to build four more tugs for Denmark's Svitzer
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] India advises citizens in Bangladesh to restrict movement, a
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] India urges citizens in Bangladesh to avoid protests amid se
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Healthtech firms are hiring at the top. Growth plans drive l
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Ultraviolette Automotive in talks with Fundamentum, Catamara
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Hexaware’s new CEO Vivek Jetley to get $2.4 million in first
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Bangladesh PM Rahman calls all-party meeting as Hasina reach
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Housing sales rise 1% to 3.99 lakh units in 2026 across seve
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Saraswat Bank’s digital banking services likely to be restor
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Back-to-back earthquakes hit parts of Assam, Arunachal
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Centre proposes risk-based inspections of port facilities; s
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] AI Firms Are Service Providers, Not Intermediaries: Ashwini 
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Axis Bank Joins Growing List Of Indian Banks Hit By Cyberatt
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] The Profit Report Card, India’s AI Epicentre & More…
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Eat slowly, silently
+      [groq] rate limited; waiting 6s then retrying
+   ✓ [groq] Desi show, DC remote? Trump's latest plan and AI could expos
       [groq] rate limited; waiting 6s then retrying
    ✓ [groq] India's AI and online safety rules need clear accountability
 
-   Enrichment: 92 stories | reused 52 | native brief 13 | AI 19 (groq=18, gemini=1; 21 calls) | kept stale 0 | key points 0 | no brief 0
-   ~116,700 tokens not spent vs. enriching every story with AI
-   Accuracy check: 20 provider answers | 0 rejected (invented figure, hedging or restated headline) | 1 accepted with a minor flaw after trying a stronger provider
+   Enrichment: 92 stories | reused 26 | native brief 9 | AI 49 (groq=49; 50 calls) | kept stale 0 | key points 0 | no brief 0
+   ~77,700 tokens not spent vs. enriching every story with AI
+   Accuracy check: 49 provider answers | 0 rejected (invented figure, hedging or restated headline) | 0 accepted with a minor flaw after trying a stronger provider
 
 ────────────────────────────────────────────────────────────
-Feeds:   45 OK  /  2 failed
+Feeds:   40 OK  /  7 failed
 Stories: 92 total  |  legal: 24, business: 14, reliance: 8, retail: 8, tech: 14, world: 8, sports: 8, opinion: 8
-Edition: 2026-12-27   Hero: legal-bd050686
+Edition: 2026-12-28   Hero: legal-6c114208
 ────────────────────────────────────────────────────────────
 
 Wrote stories.json  (92 stories) ✓
 Wrote stories.fallback.json ✓  (fallback updated)
-Walk brief: 8 stories, ~1.3 min spoken ✓
-Archive: 158 stories for 2026-12-27 | 5 stories continue an earlier one
+Walk brief: 8 stories, ~1.1 min spoken ✓
+Archive: 92 stories for 2026-12-28 | 15 stories continue an earlier one
