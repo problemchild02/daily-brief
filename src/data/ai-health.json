@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-29T15:23:40+00:00",
+  "updatedAt": "2026-12-29T20:23:35+00:00",
   "stories": 92,
   "notes": {
     "reused": 26,
-    "native_note": 17,
-    "ai_note": 41,
+    "native_note": 19,
+    "ai_note": 39,
     "stale": 0,
     "extract": 0,
     "no_note": 0
@@ -20,13 +20,13 @@
       "lastAnsweredAt": null
     },
     "gemini": {
-      "answered": 0,
+      "answered": 3,
       "rejected": 0,
       "minorFlaws": 0,
       "errors": 1,
       "dead": null,
-      "lastError": "The read operation timed out",
-      "lastAnsweredAt": null
+      "lastError": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a",
+      "lastAnsweredAt": "2026-12-29T20:23:35+00:00"
     },
     "github": {
       "answered": 0,
@@ -38,22 +38,22 @@
       "lastAnsweredAt": null
     },
     "groq": {
-      "answered": 41,
+      "answered": 39,
       "rejected": 0,
-      "minorFlaws": 1,
+      "minorFlaws": 4,
       "errors": 0,
       "dead": null,
       "lastError": null,
-      "lastAnsweredAt": "2026-12-29T15:23:40+00:00"
+      "lastAnsweredAt": "2026-12-29T20:23:35+00:00"
     },
     "openai": {
       "answered": 1,
       "rejected": 0,
-      "minorFlaws": 1,
+      "minorFlaws": 0,
       "errors": 0,
       "dead": null,
       "lastError": null,
-      "lastAnsweredAt": "2026-12-29T15:23:40+00:00"
+      "lastAnsweredAt": "2026-12-29T20:23:35+00:00"
     }
   }
 }
