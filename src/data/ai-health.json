@@ -1,33 +1,15 @@
 {
-  "updatedAt": "2026-12-30T19:56:15+00:00",
+  "updatedAt": "2026-12-31T07:08:33+00:00",
   "stories": 92,
   "notes": {
-    "reused": 39,
-    "native_note": 19,
-    "ai_note": 26,
+    "reused": 29,
+    "native_note": 21,
+    "ai_note": 34,
     "stale": 0,
     "extract": 0,
     "no_note": 0
   },
   "providers": {
-    "anthropic": {
-      "answered": 0,
-      "rejected": 0,
-      "minorFlaws": 0,
-      "errors": 1,
-      "dead": "quota",
-      "lastError": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to u",
-      "lastAnsweredAt": null
-    },
-    "gemini": {
-      "answered": 4,
-      "rejected": 0,
-      "minorFlaws": 0,
-      "errors": 6,
-      "dead": "quota",
-      "lastError": "{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error,",
-      "lastAnsweredAt": "2026-12-30T19:56:15+00:00"
-    },
     "github": {
       "answered": 0,
       "rejected": 0,
@@ -38,22 +20,13 @@
       "lastAnsweredAt": null
     },
     "groq": {
-      "answered": 20,
+      "answered": 34,
       "rejected": 0,
-      "minorFlaws": 1,
-      "errors": 1,
-      "dead": "quota",
-      "lastError": "{\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m624fffse3h84bds9ckk78df` service tier `on_demand` on requests pe",
-      "lastAnsweredAt": "2026-12-30T19:56:15+00:00"
-    },
-    "openai": {
-      "answered": 3,
-      "rejected": 1,
       "minorFlaws": 0,
       "errors": 0,
       "dead": null,
       "lastError": null,
-      "lastAnsweredAt": "2026-12-30T19:56:15+00:00"
+      "lastAnsweredAt": "2026-12-31T07:08:33+00:00"
     }
   }
 }
