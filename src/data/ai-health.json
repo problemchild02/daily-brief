@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2027-01-01T20:16:29+00:00",
+  "updatedAt": "2027-01-02T07:02:13+00:00",
   "stories": 92,
   "notes": {
-    "reused": 51,
-    "native_note": 16,
-    "ai_note": 17,
+    "reused": 33,
+    "native_note": 13,
+    "ai_note": 38,
     "stale": 0,
     "extract": 0,
     "no_note": 0
@@ -25,7 +25,7 @@
       "minorFlaws": 0,
       "errors": 1,
       "dead": null,
-      "lastError": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a",
+      "lastError": "The read operation timed out",
       "lastAnsweredAt": null
     },
     "github": {
@@ -38,22 +38,22 @@
       "lastAnsweredAt": null
     },
     "groq": {
-      "answered": 17,
+      "answered": 38,
       "rejected": 0,
       "minorFlaws": 1,
       "errors": 0,
       "dead": null,
       "lastError": null,
-      "lastAnsweredAt": "2027-01-01T20:16:29+00:00"
+      "lastAnsweredAt": "2027-01-02T07:02:13+00:00"
     },
     "openai": {
       "answered": 1,
       "rejected": 0,
-      "minorFlaws": 1,
+      "minorFlaws": 0,
       "errors": 0,
       "dead": null,
       "lastError": null,
-      "lastAnsweredAt": "2027-01-01T20:16:29+00:00"
+      "lastAnsweredAt": "2027-01-02T07:02:13+00:00"
     }
   }
 }
