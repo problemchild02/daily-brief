@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2027-01-02T07:02:13+00:00",
+  "updatedAt": "2027-01-02T14:01:23+00:00",
   "stories": 92,
   "notes": {
-    "reused": 33,
-    "native_note": 13,
-    "ai_note": 38,
+    "reused": 42,
+    "native_note": 14,
+    "ai_note": 28,
     "stale": 0,
     "extract": 0,
     "no_note": 0
@@ -25,7 +25,7 @@
       "minorFlaws": 0,
       "errors": 1,
       "dead": null,
-      "lastError": "The read operation timed out",
+      "lastError": "bad JSON: Unterminated string starting at: line 1 column 17 (char 16)",
       "lastAnsweredAt": null
     },
     "github": {
@@ -38,22 +38,22 @@
       "lastAnsweredAt": null
     },
     "groq": {
-      "answered": 38,
+      "answered": 28,
       "rejected": 0,
       "minorFlaws": 1,
       "errors": 0,
       "dead": null,
       "lastError": null,
-      "lastAnsweredAt": "2027-01-02T07:02:13+00:00"
+      "lastAnsweredAt": "2027-01-02T14:01:23+00:00"
     },
     "openai": {
       "answered": 1,
       "rejected": 0,
-      "minorFlaws": 0,
+      "minorFlaws": 1,
       "errors": 0,
       "dead": null,
       "lastError": null,
-      "lastAnsweredAt": "2027-01-02T07:02:13+00:00"
+      "lastAnsweredAt": "2027-01-02T14:01:23+00:00"
     }
   }
 }
